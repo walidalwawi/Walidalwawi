@@ -26,14 +26,14 @@
   "fs": 12,
   "fsM": 15,
   "gap": 0,
-  "gapM": 0,
+  "gapM": "",
   "header": true,
   "indent": 50,
   "indentM": 0,
   "labelW": 100,
   "labelWM": 88,
   "lh": 20,
-  "lhM": 20,
+  "lhM": "",
   "master": {
    "space": 50,
    "spaceM": 50,
@@ -210,7 +210,7 @@
   "mlM": 20,
   "mono": "IBM Plex Mono",
   "ms": 15,
-  "msM": 15,
+  "msM": "",
   "name": "Walid Al Wawi",
   "nav": {
    "icon": "text",
@@ -228,8 +228,8 @@
    "font": "sans",
    "size": 0,
    "lh": 0,
-   "sizeM": 0,
-   "lhM": 0,
+   "sizeM": "",
+   "lhM": "",
    "color": "",
    "navCase": "none",
    "tracking": 0,
@@ -271,8 +271,8 @@
     "font": "sans",
     "size": 12,
     "lh": 18,
-    "sizeM": 12,
-    "lhM": 18,
+    "sizeM": "",
+    "lhM": "",
     "weight": "400",
     "italic": false,
     "textCase": "none",
@@ -283,8 +283,8 @@
     "font": "sans",
     "size": 12,
     "lh": 18,
-    "sizeM": 12,
-    "lhM": 18,
+    "sizeM": "",
+    "lhM": "",
     "weight": 400,
     "italic": false,
     "textCase": "none",
@@ -295,8 +295,8 @@
     "font": "sans",
     "size": 12,
     "lh": 18,
-    "sizeM": 12,
-    "lhM": 18,
+    "sizeM": "",
+    "lhM": "",
     "weight": 400,
     "italic": false,
     "textCase": "none",
@@ -307,8 +307,8 @@
     "font": "mono",
     "size": 15,
     "lh": 20,
-    "sizeM": 15,
-    "lhM": 20,
+    "sizeM": "",
+    "lhM": "",
     "weight": 400,
     "italic": false,
     "textCase": "none",
@@ -660,7 +660,7 @@
      "mt": "",
      "mb": "95%",
      "mtM": "0",
-     "mbM": "95%",
+     "mbM": "",
      "mlM": "0",
      "mrM": "0"
     },
@@ -677,10 +677,10 @@
     "vr": 1,
     "pin": "wt3x1lay",
     "radius": 0,
-    "vcM": 0,
-    "vrM": 1,
-    "mainM": "wt3x1lay",
-    "axisM": "y",
+    "vcM": "",
+    "vrM": "",
+    "mainM": "",
+    "axisM": "",
     "rim": {
      "shape": ""
     }
@@ -728,7 +728,7 @@
     "arrive": "slide",
     "main": "blgart01",
     "hover": "",
-    "mainM": "blgart01",
+    "mainM": "",
     "rim": {
      "shape": ""
     }
@@ -779,7 +779,7 @@
     "rim": {
      "shape": ""
     },
-    "mainM": "blgcom01"
+    "mainM": ""
    }
   ],
   "pinV1": true,
@@ -798,7 +798,7 @@
   },
   "postGo": {
    "side": "top",
-   "sideM": "top"
+   "sideM": ""
   },
   "postLayout": {
    "cols": 2,
@@ -1033,7 +1033,7 @@
     "spans": [
      12
     ],
-    "colsM": 1,
+    "colsM": "",
     "gutter": 30,
     "gutterM": 20
    }
@@ -1159,9 +1159,9 @@
        }
       ],
       "cols": 1,
-      "colsM": 1,
+      "colsM": "",
       "gutter": 10,
-      "gutterM": 10,
+      "gutterM": "",
       "ratio": "auto",
       "align": "start",
       "rowH": 220,
@@ -1221,7 +1221,7 @@
     "spans": [
      12
     ],
-    "colsM": 1,
+    "colsM": "",
     "gutter": 30,
     "gutterM": 20
    }
@@ -1393,7 +1393,7 @@
     "spans": [
      12
     ],
-    "colsM": 1,
+    "colsM": "",
     "gutter": 30,
     "gutterM": 20
    },
@@ -1559,9 +1559,9 @@
        }
       ],
       "cols": 1,
-      "colsM": 1,
+      "colsM": "",
       "gutter": 10,
-      "gutterM": 10,
+      "gutterM": "",
       "ratio": "auto",
       "align": "start",
       "rowH": 220,
@@ -1621,7 +1621,7 @@
     "spans": [
      12
     ],
-    "colsM": 1,
+    "colsM": "",
     "gutter": 30,
     "gutterM": 20
    }
@@ -1826,9 +1826,9 @@
        }
       ],
       "cols": 1,
-      "colsM": 1,
+      "colsM": "",
       "gutter": 10,
-      "gutterM": 10,
+      "gutterM": "",
       "ratio": "auto",
       "align": "start",
       "rowH": 220,
@@ -1921,7 +1921,7 @@
     "spans": [
      12
     ],
-    "colsM": 1,
+    "colsM": "",
     "gutter": 30,
     "gutterM": 20
    }
@@ -2042,7 +2042,7 @@
        }
       ],
       "cols": 1,
-      "colsM": 1,
+      "colsM": "",
       "gutter": 16,
       "gutterM": 10,
       "ratio": "auto",
@@ -2104,7 +2104,7 @@
     "spans": [
      12
     ],
-    "colsM": 1,
+    "colsM": "",
     "gutter": 30,
     "gutterM": 20
    }
@@ -2239,7 +2239,7 @@
     "spans": [
      12
     ],
-    "colsM": 1,
+    "colsM": "",
     "gutter": 30,
     "gutterM": 20
    }
@@ -2372,7 +2372,7 @@
        }
       ],
       "cols": 1,
-      "colsM": 1,
+      "colsM": "",
       "gutter": 16,
       "gutterM": 10,
       "ratio": "auto",
@@ -2434,7 +2434,7 @@
     "spans": [
      12
     ],
-    "colsM": 1,
+    "colsM": "",
     "gutter": 30,
     "gutterM": 20
    }
@@ -2572,9 +2572,9 @@
        }
       ],
       "cols": 1,
-      "colsM": 1,
+      "colsM": "",
       "gutter": 10,
-      "gutterM": 10,
+      "gutterM": "",
       "ratio": "auto",
       "align": "start",
       "rowH": 220,
@@ -2634,7 +2634,7 @@
     "spans": [
      12
     ],
-    "colsM": 1,
+    "colsM": "",
     "gutter": 30,
     "gutterM": 20
    }
@@ -2815,9 +2815,9 @@
        }
       ],
       "cols": 1,
-      "colsM": 1,
+      "colsM": "",
       "gutter": 10,
-      "gutterM": 10,
+      "gutterM": "",
       "ratio": "auto",
       "align": "start",
       "rowH": 220,
@@ -2877,7 +2877,7 @@
     "spans": [
      12
     ],
-    "colsM": 1,
+    "colsM": "",
     "gutter": 30,
     "gutterM": 20
    }
@@ -2976,7 +2976,7 @@
     "spans": [
      12
     ],
-    "colsM": 1,
+    "colsM": "",
     "gutter": 30,
     "gutterM": 20
    }
@@ -3351,7 +3351,7 @@
     "spans": [
      12
     ],
-    "colsM": 1,
+    "colsM": "",
     "gutter": 30,
     "gutterM": 20
    }
@@ -3451,7 +3451,7 @@
     "spans": [
      12
     ],
-    "colsM": 1,
+    "colsM": "",
     "gutter": 30,
     "gutterM": 20
    }
@@ -3587,7 +3587,7 @@
        }
       ],
       "cols": 1,
-      "colsM": 1,
+      "colsM": "",
       "gutter": 16,
       "gutterM": 10,
       "ratio": "auto",
@@ -3649,7 +3649,7 @@
     "spans": [
      12
     ],
-    "colsM": 1,
+    "colsM": "",
     "gutter": 30,
     "gutterM": 20
    }
@@ -3770,7 +3770,7 @@
        }
       ],
       "cols": 1,
-      "colsM": 1,
+      "colsM": "",
       "gutter": 16,
       "gutterM": 10,
       "ratio": "auto",
@@ -3832,7 +3832,7 @@
     "spans": [
      12
     ],
-    "colsM": 1,
+    "colsM": "",
     "gutter": 30,
     "gutterM": 20
    }
@@ -3988,7 +3988,7 @@
        }
       ],
       "cols": 1,
-      "colsM": 1,
+      "colsM": "",
       "gutter": 20,
       "gutterM": 10,
       "ratio": "auto",
@@ -4050,7 +4050,7 @@
     "spans": [
      12
     ],
-    "colsM": 1,
+    "colsM": "",
     "gutter": 30,
     "gutterM": 20
    }
@@ -4149,7 +4149,7 @@
     "spans": [
      12
     ],
-    "colsM": 1,
+    "colsM": "",
     "gutter": 30,
     "gutterM": 20
    }
@@ -4291,9 +4291,9 @@
        }
       ],
       "cols": 1,
-      "colsM": 1,
+      "colsM": "",
       "gutter": 10,
-      "gutterM": 10,
+      "gutterM": "",
       "ratio": "auto",
       "align": "start",
       "rowH": 220,
@@ -4353,7 +4353,7 @@
     "spans": [
      12
     ],
-    "colsM": 1,
+    "colsM": "",
     "gutter": 30,
     "gutterM": 20
    }
@@ -4532,7 +4532,7 @@
     "spans": [
      12
     ],
-    "colsM": 1,
+    "colsM": "",
     "gutter": 30,
     "gutterM": 20
    },
@@ -4658,7 +4658,7 @@
     "spans": [
      12
     ],
-    "colsM": 1,
+    "colsM": "",
     "gutter": 30,
     "gutterM": 20
    },
@@ -4708,7 +4708,7 @@
     }
    ],
    "box": {
-    "mbM": "0",
+    "mbM": "",
     "mb": "0"
    },
    "kind": "page",
@@ -4731,7 +4731,7 @@
     "spans": [
      12
     ],
-    "colsM": 1,
+    "colsM": "",
     "gutter": 30,
     "gutterM": 20
    }
