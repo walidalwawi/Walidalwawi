@@ -880,8 +880,8 @@
     "z-right-pad": 16,
     "d-well": "#000000",
     "d-z-left-row": 36,
-    "row": 26,
-    "gap": 0
+    "gap": 0,
+    "row": 26
    }
   },
   "layOrderV1": true,
@@ -911,7 +911,7 @@
   },
   "seeV1": true,
   "cssTidyV1": true,
-  "pubDot": 1
+  "pubDot": 2
  },
  "order": [
   "mnu0sh01",
