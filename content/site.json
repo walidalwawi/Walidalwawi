@@ -40,7 +40,7 @@
    "headX": 2,
    "headXM": 1,
    "headSpace": 30,
-   "headSpaceM": 40,
+   "headSpaceM": 16,
    "types": {
     "text": {
      "x": 0,
@@ -4723,7 +4723,18 @@
     "gap": "",
     "gapM": ""
    },
-   "mode": "sheet"
+   "mode": "sheet",
+   "ownLayout": true,
+   "colset": {
+    "cols": 1,
+    "align": "spread",
+    "spans": [
+     12
+    ],
+    "colsM": 1,
+    "gutter": 30,
+    "gutterM": 20
+   }
   },
   "hnb4ahmi": {
    "css": "",
