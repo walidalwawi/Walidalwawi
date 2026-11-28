@@ -1,4 +1,4 @@
-/* PUBLISHED mx0ewnv0 */
+/* PUBLISHED mx0f8cf7 */
 /* FONTS */
 @import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;1,400&display=swap");
 
@@ -2099,10 +2099,14 @@ box-sizing: border-box;
 padding-top: max(0px, min(max(calc(100vh - 95vh), var(--k-pl, 0px)), calc(100vh - 48px)));
 }
 #bd-ly .bd-ly-k[data-k="menu"] .bd-ly-pane[data-page="wt3x1lay"] {
-transform: translate3d(calc(var(--k-sx, 0px) * -1 * max(calc(clamp(-1, calc(var(--i) - 1), 1) * clamp(-1, calc(var(--i) - 1), 1)), var(--k-hold, 0))), calc(var(--k-sy, 0px) * -1 * max(calc(clamp(-1, calc(var(--i) - 1), 1) * clamp(-1, calc(var(--i) - 1), 1)), var(--k-hold, 0))), 0);
+transform: translate3d(calc(var(--k-sx, 0px) * -1 * max(calc(clamp(-1, calc(var(--i) - 1), 1) * clamp(-1, calc(var(--i) - 1), 1)), var(--k-hold, 0))), 0, 0);
 }
 #bd-ly .bd-ly-k[data-k="menu"] .bd-ly-pane[data-page="wt3x1lay"] {
 overflow: visible;
+}
+#bd-ly .bd-ly-k[data-k="menu"] .bd-ly-pane[data-page="wt3x1lay"] > .bd-ly-paper {
+flex: 0 0 auto;
+min-height: max(0px, calc(100vh - 95vh));
 }
 #bd-ly .bd-ly-k[data-k="menu"],
 #bd-ly .bd-ly-k[data-k="menu"] .bd-ly-pane {
@@ -3325,10 +3329,14 @@ box-sizing: border-box;
 padding-top: max(0px, min(max(calc(100vh - 95vh), var(--k-pl, 0px)), calc(100vh - 48px)));
 }
 #bd-ly .bd-ly-k[data-k="menu"] .bd-ly-pane[data-page="wt3x1lay"] {
-transform: translate3d(calc(var(--k-sx, 0px) * -1 * max(calc(clamp(-1, calc(var(--i) - 1), 1) * clamp(-1, calc(var(--i) - 1), 1)), var(--k-hold, 0))), calc(var(--k-sy, 0px) * -1 * max(calc(clamp(-1, calc(var(--i) - 1), 1) * clamp(-1, calc(var(--i) - 1), 1)), var(--k-hold, 0))), 0);
+transform: translate3d(calc(var(--k-sx, 0px) * -1 * max(calc(clamp(-1, calc(var(--i) - 1), 1) * clamp(-1, calc(var(--i) - 1), 1)), var(--k-hold, 0))), 0, 0);
 }
 #bd-ly .bd-ly-k[data-k="menu"] .bd-ly-pane[data-page="wt3x1lay"] {
 overflow: visible;
+}
+#bd-ly .bd-ly-k[data-k="menu"] .bd-ly-pane[data-page="wt3x1lay"] > .bd-ly-paper {
+flex: 0 0 auto;
+min-height: max(0px, calc(100vh - 95vh));
 }
 #bd-ly .bd-ly-k[data-k="menu"],
 #bd-ly .bd-ly-k[data-k="menu"] .bd-ly-pane {
