@@ -648,8 +648,8 @@
     "covers": "all",
     "coverPages": [],
     "color": "linear-gradient(180deg, #d6d6d6, #ffffff)",
-    "alpha": 45,
-    "blur": 24,
+    "alpha": 30,
+    "blur": 20,
     "shadow": "none",
     "grain": 0,
     "nudge": 0,
@@ -703,8 +703,8 @@
     "covers": "all",
     "coverPages": [],
     "color": "linear-gradient(180deg, #ffffff, #d6d6d6)",
-    "alpha": 43,
-    "blur": 24,
+    "alpha": 30,
+    "blur": 20,
     "shadow": "none",
     "grain": 0,
     "nudge": 0,
@@ -751,8 +751,8 @@
     "covers": "all",
     "coverPages": [],
     "color": "linear-gradient(180deg, #ffffff, #d6d6d6)",
-    "alpha": 44,
-    "blur": 24,
+    "alpha": 30,
+    "blur": 20,
     "shadow": "soft",
     "grain": 0,
     "nudge": 0,
@@ -911,7 +911,7 @@
   },
   "seeV1": true,
   "cssTidyV1": true,
-  "pubDot": 2
+  "pubDot": 0
  },
  "order": [
   "mnu0sh01",
@@ -4039,7 +4039,10 @@
     "gap": "",
     "gapM": ""
    },
-   "box": {},
+   "box": {
+    "cardA": 0,
+    "blur": 0
+   },
    "parent": "blgart01",
    "date": "",
    "excerpt": "",
