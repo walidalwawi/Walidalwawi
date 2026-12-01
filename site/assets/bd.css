@@ -1,4 +1,4 @@
-/* PUBLISHED mx4j5g5f */
+/* PUBLISHED mx4jjxes */
 /* FONTS */
 @import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;1,400&display=swap");
 
@@ -1396,7 +1396,7 @@ z-index: 2147483000;
 width: 8px;
 height: 8px;
 border-radius: 50%;
-background: #8c8c8c;
+background: #000000;
 box-shadow: 0 0 0 1px rgba(128, 128, 128, 0.55);
 pointer-events: none;
 }
@@ -2600,7 +2600,7 @@ clip-path: inset(0 -60px -60px -60px);
 --pm-b: calc(var(--bd-vh, 1vh) * 90);
 }
 .bd-ly-pane[data-page="wt3x1lay"] > .bd-ly-paper {
-background: linear-gradient(180deg, rgba(214, 214, 214, 0.7), rgba(255, 255, 255, 0.7)) 0 100% / 100% 200% local;
+background: repeating-linear-gradient(180deg, transparent 0, transparent 27px, rgba(0, 0, 0, 0.14) 27px, rgba(0, 0, 0, 0.14) 28px) local, linear-gradient(90deg, transparent 63px, rgba(0, 0, 0, 0.14) 63px, rgba(0, 0, 0, 0.14) 64px, transparent 64px) local, linear-gradient(180deg, rgba(214, 214, 214, 0.7), rgba(255, 255, 255, 0.7)) 0 100% / 100% 200% local;
 }
 .bd-ly-pane[data-page="wt3x1lay"] > .bd-ly-paper > .bd-panel {
 padding-top: var(--bd-wt);

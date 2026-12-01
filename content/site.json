@@ -909,7 +909,7 @@
   },
   "seeV1": true,
   "cssTidyV1": true,
-  "pubDot": 2,
+  "pubDot": 0,
   "home": "blgart01"
  },
  "order": [
@@ -4739,7 +4739,8 @@
     "colsM": 1,
     "gutter": 30,
     "gutterM": 20
-   }
+   },
+   "pattern": "ruled"
   },
   "hnb4ahmi": {
    "css": "",
