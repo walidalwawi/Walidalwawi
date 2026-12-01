@@ -658,7 +658,7 @@
      "ml": "",
      "mr": "",
      "mt": "",
-     "mb": "90%",
+     "mb": "75%",
      "mtM": "0",
      "mbM": "",
      "mlM": "0",
@@ -911,7 +911,7 @@
   },
   "seeV1": true,
   "cssTidyV1": true,
-  "pubDot": 2,
+  "pubDot": 1,
   "home": "blgart01"
  },
  "order": [
@@ -4716,7 +4716,8 @@
    "box": {
     "mbM": "",
     "mb": "",
-    "mr": ""
+    "mr": "",
+    "mt": ""
    },
    "kind": "page",
    "stack": [],
