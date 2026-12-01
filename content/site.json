@@ -682,7 +682,7 @@
     "mainM": "",
     "axisM": "",
     "rim": {
-     "shape": ""
+     "shape": "line"
     }
    },
    {
@@ -911,7 +911,7 @@
   },
   "seeV1": true,
   "cssTidyV1": true,
-  "pubDot": 2,
+  "pubDot": 0,
   "home": "blgart01"
  },
  "order": [
