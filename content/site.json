@@ -658,7 +658,7 @@
      "ml": "",
      "mr": "",
      "mt": "",
-     "mb": "75%",
+     "mb": "90%",
      "mtM": "0",
      "mbM": "",
      "mlM": "0",
@@ -911,7 +911,7 @@
   },
   "seeV1": true,
   "cssTidyV1": true,
-  "pubDot": 1,
+  "pubDot": 2,
   "home": "blgart01"
  },
  "order": [
