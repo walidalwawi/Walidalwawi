@@ -660,7 +660,7 @@
      "mt": "",
      "mb": "90%",
      "mtM": "0",
-     "mbM": "",
+     "mbM": "85%",
      "mlM": "0",
      "mrM": "0"
     },
@@ -679,7 +679,7 @@
     "radius": 0,
     "vcM": "",
     "vrM": "",
-    "mainM": "",
+    "mainM": "wt3x1lay",
     "axisM": "",
     "rim": {}
    },
@@ -909,7 +909,7 @@
   },
   "seeV1": true,
   "cssTidyV1": true,
-  "pubDot": 1,
+  "pubDot": 2,
   "home": "blgart01"
  },
  "order": [
