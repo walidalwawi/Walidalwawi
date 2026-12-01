@@ -650,7 +650,7 @@
     "color": "linear-gradient(180deg, #d6d6d6, #ffffff)",
     "alpha": 30,
     "blur": 20,
-    "shadow": "none",
+    "shadow": "soft",
     "grain": 0,
     "nudge": 0,
     "dur": "",
@@ -681,9 +681,7 @@
     "vrM": "",
     "mainM": "",
     "axisM": "",
-    "rim": {
-     "shape": "line"
-    }
+    "rim": {}
    },
    {
     "id": "3mdr5syo",
@@ -911,7 +909,7 @@
   },
   "seeV1": true,
   "cssTidyV1": true,
-  "pubDot": 0,
+  "pubDot": 1,
   "home": "blgart01"
  },
  "order": [
@@ -4731,7 +4729,6 @@
     "gap": "",
     "gapM": ""
    },
-   "mode": "sheet",
    "ownLayout": true,
    "colset": {
     "cols": 1,

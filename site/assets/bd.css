@@ -1,4 +1,4 @@
-/* PUBLISHED mx4hn9t4 */
+/* PUBLISHED mx4hyole */
 /* FONTS */
 @import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;1,400&display=swap");
 
@@ -1396,7 +1396,7 @@ z-index: 2147483000;
 width: 8px;
 height: 8px;
 border-radius: 50%;
-background: #000000;
+background: #ffffff;
 box-shadow: 0 0 0 1px rgba(128, 128, 128, 0.55);
 pointer-events: none;
 }
@@ -2573,23 +2573,8 @@ backdrop-filter: blur(22.4px);
 .bd-ly-pane[data-page="mnu0sh01"] > .bd-ly-paper {
 margin: 0px 0 0 0;
 min-height: calc(100% - 0px - 0px);
-box-shadow: none;
-}
-.bd-ly-pane[data-page="mnu0sh01"] > .bd-ly-paper {
-position: relative;
--webkit-mask: none;
-mask: none;
-}
-.bd-ly-pane[data-page="mnu0sh01"] > .bd-ly-paper::before {
-content: "";
-position: absolute;
-inset: 0;
-z-index: 2;
-pointer-events: none;
-border-style: solid;
-border-color: currentColor;
-border-width: 1px 1px 0 1px;
-border-radius: inherit;
+box-shadow: 0 0 28px rgba(0, 0, 0, 0.16);
+clip-path: inset(-60px -60px 0 -60px);
 }
 .bd-ly-pane[data-page="mnu0sh01"] {
 --pm-b: 0px;
@@ -2608,23 +2593,8 @@ padding-left: var(--bd-wl);
 .bd-ly-pane[data-page="wt3x1lay"] > .bd-ly-paper {
 margin: 0px 0px 0 0px;
 min-height: calc(100% - 0px - calc(var(--bd-vh, 1vh) * 90));
-box-shadow: none;
-}
-.bd-ly-pane[data-page="wt3x1lay"] > .bd-ly-paper {
-position: relative;
--webkit-mask: none;
-mask: none;
-}
-.bd-ly-pane[data-page="wt3x1lay"] > .bd-ly-paper::before {
-content: "";
-position: absolute;
-inset: 0;
-z-index: 2;
-pointer-events: none;
-border-style: solid;
-border-color: currentColor;
-border-width: 0 1px 1px 1px;
-border-radius: inherit;
+box-shadow: 0 0 28px rgba(0, 0, 0, 0.16);
+clip-path: inset(0 -60px -60px -60px);
 }
 .bd-ly-pane[data-page="wt3x1lay"] {
 --pm-b: calc(var(--bd-vh, 1vh) * 90);
@@ -3632,26 +3602,8 @@ padding-top: calc(78px + var(--bd-wt));
 .bd-ly-pane[data-page="mnu0sh01"] > .bd-ly-paper {
 margin: 0px 0 0 0;
 min-height: calc(100% - 0px - 0px);
-box-shadow: none;
-}
-.bd-ly-pane[data-page="mnu0sh01"] > .bd-ly-paper {
-position: relative;
--webkit-mask: none;
-mask: none;
-}
-.bd-ly-pane[data-page="mnu0sh01"] {
-filter: none;
-}
-.bd-ly-pane[data-page="mnu0sh01"] > .bd-ly-paper::before {
-content: "";
-position: absolute;
-inset: 0;
-z-index: 2;
-pointer-events: none;
-border-style: solid;
-border-color: currentColor;
-border-width: 1px 1px 0 1px;
-border-radius: inherit;
+box-shadow: 0 0 28px rgba(0, 0, 0, 0.16);
+clip-path: inset(-60px -60px 0 -60px);
 }
 .bd-ly-pane[data-page="mnu0sh01"] {
 --pm-b: 0px;
@@ -3669,26 +3621,8 @@ padding-left: var(--bd-wl);
 .bd-ly-pane[data-page="wt3x1lay"] > .bd-ly-paper {
 margin: 0px 0px 0 0px;
 min-height: calc(100% - 0px - calc(var(--bd-vh, 1vh) * 90));
-box-shadow: none;
-}
-.bd-ly-pane[data-page="wt3x1lay"] > .bd-ly-paper {
-position: relative;
--webkit-mask: none;
-mask: none;
-}
-.bd-ly-pane[data-page="wt3x1lay"] {
-filter: none;
-}
-.bd-ly-pane[data-page="wt3x1lay"] > .bd-ly-paper::before {
-content: "";
-position: absolute;
-inset: 0;
-z-index: 2;
-pointer-events: none;
-border-style: solid;
-border-color: currentColor;
-border-width: 0 1px 1px 1px;
-border-radius: inherit;
+box-shadow: 0 0 28px rgba(0, 0, 0, 0.16);
+clip-path: inset(0 -60px -60px -60px);
 }
 .bd-ly-pane[data-page="wt3x1lay"] {
 --pm-b: calc(var(--bd-vh, 1vh) * 90);
