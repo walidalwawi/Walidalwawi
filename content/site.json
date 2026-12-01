@@ -671,7 +671,7 @@
     "out": "peek",
     "lv": "",
     "arrive": "slide",
-    "main": "mnu0sh01",
+    "main": "wt3x1lay",
     "hover": "",
     "vc": 0,
     "vr": 1,
@@ -911,8 +911,8 @@
   },
   "seeV1": true,
   "cssTidyV1": true,
-  "pubDot": 1,
-  "home": "mnu0sh01"
+  "pubDot": 2,
+  "home": "blgart01"
  },
  "order": [
   "mnu0sh01",
@@ -4368,7 +4368,7 @@
    "title": "",
    "h1": "",
    "num": "",
-   "slug": "",
+   "slug": "page",
    "section": "",
    "desc": "",
    "layout": "master",
@@ -4436,7 +4436,7 @@
    "title": "Art",
    "h1": "",
    "num": "",
-   "slug": "art",
+   "slug": "",
    "section": "a",
    "desc": "Works.",
    "layout": "master",
