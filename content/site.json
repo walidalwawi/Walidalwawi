@@ -642,8 +642,6 @@
     "rest": "still",
     "peek": 200,
     "peekM": 52,
-    "sliver": 44,
-    "sliverM": 14,
     "axis": "y",
     "covers": "all",
     "coverPages": [],
@@ -668,7 +666,7 @@
     "patColor": "#000000",
     "patSize": 28,
     "patAlpha": 14,
-    "out": "peek",
+    "out": "hide",
     "lv": "",
     "arrive": "slide",
     "main": "wt3x1lay",
@@ -695,8 +693,6 @@
     "rest": "open",
     "peek": 200,
     "peekM": 52,
-    "sliver": 20,
-    "sliverM": 10,
     "axis": "y",
     "covers": "all",
     "coverPages": [],
@@ -721,12 +717,12 @@
     "patColor": "#000000",
     "patSize": 28,
     "patAlpha": 14,
-    "out": "posts",
+    "out": "hide",
     "lv": "",
     "arrive": "slide",
     "main": "blgart01",
     "hover": "",
-    "mainM": "",
+    "mainM": "blgart01",
     "rim": {
      "shape": ""
     }
@@ -743,8 +739,6 @@
     "rest": "open",
     "peek": 200,
     "peekM": 52,
-    "sliver": 20,
-    "sliverM": 10,
     "axis": "y",
     "covers": "all",
     "coverPages": [],
@@ -769,7 +763,7 @@
     "patColor": "#000000",
     "patSize": 28,
     "patAlpha": 14,
-    "out": "posts",
+    "out": "hide",
     "lv": "",
     "arrive": "slide",
     "main": "blgcom01",
@@ -777,7 +771,7 @@
     "rim": {
      "shape": ""
     },
-    "mainM": ""
+    "mainM": "blgcom01"
    }
   ],
   "pinV1": true,
@@ -909,8 +903,8 @@
   },
   "seeV1": true,
   "cssTidyV1": true,
-  "pubDot": 1,
-  "home": "blgart01"
+  "pubDot": 0,
+  "home": "mnu0sh01"
  },
  "order": [
   "mnu0sh01",
@@ -4366,7 +4360,7 @@
    "title": "",
    "h1": "",
    "num": "",
-   "slug": "page",
+   "slug": "",
    "section": "",
    "desc": "",
    "layout": "master",
@@ -4434,7 +4428,7 @@
    "title": "Art",
    "h1": "",
    "num": "",
-   "slug": "",
+   "slug": "art",
    "section": "a",
    "desc": "Works.",
    "layout": "master",
@@ -4739,8 +4733,7 @@
     "colsM": 1,
     "gutter": 30,
     "gutterM": 20
-   },
-   "pattern": "none"
+   }
   },
   "hnb4ahmi": {
    "css": "",
