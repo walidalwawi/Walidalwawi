@@ -104,10 +104,33 @@ function hitAll() {
 model.forEach(function (m) { (m.hit || []).forEach(hitClip); });
 pinLen();
 }
+/* THE WIDTH A PAPER'S CONTENT NEEDS WHEN IT DOES NOT FIT: FROM ITS LEFTMOST TO ITS RIGHTMOST ELEMENT, PLUS THE PAPER'S OWN SPACE AROUND THE PANEL'S CONTENT BOX; 0 WHEN IT FITS */
+function paperNeed(pp) {
+var pn = pp.querySelector(".bd-panel") || pp;
+var L = Infinity, R = -Infinity;
+pn.querySelectorAll("*").forEach(function (e) {
+var b = e.getBoundingClientRect();
+if (!b.width && !b.height) return;
+if (b.left < L) L = b.left;
+if (b.right > R) R = b.right;
+});
+var pr = pp.getBoundingClientRect();
+/* ONLY CONTENT THAT REALLY RUNS PAST THE PAPER'S EDGE ASKS FOR MORE; THEN IT GETS ITS OWN SPACE ON BOTH SIDES TOO */
+if (!(R > L) || (R <= pr.right + 0.5 && L >= pr.left - 0.5)) return 0;
+var cs = getComputedStyle(pn), nr = pn.getBoundingClientRect();
+var cl = nr.left + (parseFloat(cs.borderLeftWidth) || 0) + (parseFloat(cs.paddingLeft) || 0);
+var cr = nr.right - (parseFloat(cs.borderRightWidth) || 0) - (parseFloat(cs.paddingRight) || 0);
+return Math.ceil(R - L + (cl - pr.left) + (pr.right - cr));
+}
 /* PAGES SIDE BY SIDE ON ONE SHEET END ON THE SAME LINE: EVERY PAPER IS AS LONG AS THE LONGEST PAGE AND GROWS WITH IT */
 function pinLen() {
 /* A PINNED STRIP IS AS BIG AS ITS PAGE REALLY IS (HEIGHT ON A VERTICAL SHEET, WIDTH ON A HORIZONTAL ONE): THE SHEET, THE OPEN PAGE AND EVERYTHING UNDER IT USE THAT, NOT THE DRAWN MARGIN ALONE */
 var pg = { top: 0, bottom: 0, left: 0, right: 0 };
+/* A TRACK THAT IS NOT A ROW ON THIS SCREEN KEEPS NO LINED-UP HEIGHTS FROM THE OTHER LAYOUT (a desktop row resized to a phone column kept its papers as tall as the longest page, so the menu strip covered the whole window) */
+model.forEach(function (m) {
+if (getComputedStyle(m.track).flexDirection === "row") return;
+m.track.querySelectorAll(".bd-ly-pane > .bd-ly-paper").forEach(function (x) { if (x.style.minHeight) x.style.minHeight = ""; });
+});
 model.forEach(function (m) {
 if (m.pin < 0) return;
 var kid = m.track.children[m.pin];
@@ -120,8 +143,11 @@ var h = Math.ceil(r.height);
 m.el.style.setProperty("--k-pl", h + "px");
 pg[m.pin === 0 ? "bottom" : "top"] += h;
 } else {
+/* SIDE BY SIDE: MEASURED AT ITS DRAWN WIDTH; WHEN ITS CONTENT NEEDS MORE (a nowrap menu on a narrow window), --k-pl = WHAT IT NEEDS, AT MOST THE WINDOW */
 m.el.style.removeProperty("--k-pl");
-pg[m.pin === 0 ? "right" : "left"] += Math.ceil(r.width);
+var need = Math.min(paperNeed(pp), root.clientWidth || window.innerWidth);
+if (need > pp.getBoundingClientRect().width + 1) m.el.style.setProperty("--k-pl", need + "px");
+pg[m.pin === 0 ? "right" : "left"] += Math.ceil(pp.getBoundingClientRect().width);
 }
 });
 ["top", "bottom", "left", "right"].forEach(function (e) { root.style.setProperty("--bd-pin-" + e, pg[e] + "px"); });
@@ -609,13 +635,35 @@ if (cls[1] === "top") { pn.scrollTop = pn.scrollHeight - pn.clientHeight; pn.bdK
 };
 endUp();
 window.addEventListener("load", endUp);
+/* CROSSING THE PHONE LINE WITHOUT A RELOAD (iPad split view, turning the iPad, a resized window): THE PHONE HAS ITS OWN ★ PAGE, PIN AND PAGE ORDER, SO EVERY SHEET IS PLACED AGAIN FOR THE PAGE THAT IS OPEN */
+var mqP = window.matchMedia ? window.matchMedia("(max-width: 760px)") : null;
+var reMq = function () {
+var ph = mqP.matches;
+model.forEach(function (m, x) {
+var at = function (a) { return ph && m.el.hasAttribute(a + "-m") ? a + "-m" : a; };
+m.main = parseInt(m.el.getAttribute(at("data-main")), 10) || 0;
+var pi = parseInt(m.el.getAttribute(at("data-pin")), 10);
+m.pin = isNaN(pi) ? -1 : pi;
+if (m.rev && cur[x]) {
+m.track.classList.add("is-snap");
+m.track.style.setProperty("--i", vis(m, cur[x].i));
+void m.track.offsetWidth;
+m.track.classList.remove("is-snap");
+}
+});
+go(F, true);
+hitAll();
+setTimeout(hitAll, 60);
+};
+if (mqP && mqP.addEventListener) mqP.addEventListener("change", reMq);
+else if (mqP && mqP.addListener) mqP.addListener(reMq);
 }
 document.addEventListener("DOMContentLoaded", function () {
 bdLayers(document, !!window.BD_PREVIEW);
 });
 
 /* DATA */
-var BD_DATA = {"site":"Walid Al Wawi","menu":false,"groups":[{"label":"","items":[{"title":"Art","slug":""},
+var BD_DATA = {"site":"Walid Al Wawi","menu":false,"groups":[{"label":"","items":[{"title":"Art","slug":"art"},
 {"title":"Commentary","slug":"commentary"},
 {"title":"Biography","slug":"biography"},
 {"title":"Resume","slug":"resume"},
@@ -623,7 +671,7 @@ var BD_DATA = {"site":"Walid Al Wawi","menu":false,"groups":[{"label":"","items"
 {"title":"","url":"#","ext":false}]}],"pager":false,"nav":{"icon":"text","label":"index;","openLabel":"","corner":"right","headings":true,"accordion":true,"current":"dim","title":"hide"},"sections":[{"key":"a","label":"a. art"},
 {"key":"b","label":"b. biography"},
 {"key":"c","label":"c. commentary"},
-{"key":"e","label":"e. external"}],"pages":[{"section":"","slug":"page","num":"","title":"–"},
+{"key":"e","label":"e. external"}],"pages":[{"section":"","slug":"","num":"","title":""},
 {"section":"a","slug":"eoup","num":"","title":"EOUP"},
 {"section":"","slug":"forbidden-fruit","num":"","title":"Forbidden Fruit"},
 {"section":"","slug":"eternity-of-silence","num":"","title":"Eternity Of Silence"},
@@ -636,7 +684,7 @@ var BD_DATA = {"site":"Walid Al Wawi","menu":false,"groups":[{"label":"","items"
 {"section":"","slug":"thobe","num":"","title":"Thobe"},
 {"section":"","slug":"grasshopper","num":"","title":"Grasshopper"},
 {"section":"","slug":"hiding","num":"","title":"Hiding"},
-{"section":"a","slug":"","num":"","title":"Art"},
+{"section":"a","slug":"art","num":"","title":"Art"},
 {"section":"c","slug":"commentary","num":"","title":"Commentary"},
 {"section":"b","slug":"biography","num":"","title":"Biography"},
 {"section":"b","slug":"resume","num":"","title":"Resume"},

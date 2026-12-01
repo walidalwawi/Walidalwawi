@@ -1,6 +1,6 @@
 {
  "pages": [
-  "site/page.html",
+  "site/index.html",
   "site/eoup.html",
   "site/forbidden-fruit.html",
   "site/eternity-of-silence.html",
@@ -13,7 +13,7 @@
   "site/thobe.html",
   "site/grasshopper.html",
   "site/hiding.html",
-  "site/index.html",
+  "site/art.html",
   "site/commentary.html",
   "site/biography.html",
   "site/resume.html",
@@ -26,5 +26,5 @@
   "site/sheet-3.html",
   "site/404.html"
  ],
- "published": "2026-11-28T17:14:58.687Z"
+ "published": "2026-12-01T07:39:01.612Z"
 }
