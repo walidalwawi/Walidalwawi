@@ -1868,7 +1868,9 @@
       "assetId": "live",
       "caption": "Library Circles, James Art Center, Dubai",
       "file": "eoup-library-circles.jpg",
-      "fit": "contain"
+      "fit": "contain",
+      "w": 1356,
+      "h": 902
      },
      "type": "image",
      "own": {
