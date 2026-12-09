@@ -493,7 +493,7 @@
     "align": "left"
    },
    "text": {
-    "size": "body",
+    "size": "",
     "sizeM": "",
     "lh": "",
     "lhM": "",
@@ -637,7 +637,7 @@
      "wt3x1lay"
     ],
     "restPage": "",
-    "edge": "left",
+    "edge": "top",
     "edgeM": "top",
     "rest": "still",
     "peek": 200,
@@ -682,23 +682,23 @@
     "rim": {}
    },
    {
-    "id": "3mdr5syo",
-    "name": "Portfolio",
+    "id": "cblgart01",
+    "name": "Art",
     "pages": [
      "blgart01"
     ],
     "restPage": "",
-    "edge": "top",
-    "edgeM": "top",
-    "rest": "open",
+    "edge": "right",
+    "edgeM": "bottom",
+    "rest": "hidden",
     "peek": 200,
     "peekM": 52,
     "axis": "y",
     "covers": "all",
     "coverPages": [],
-    "color": "linear-gradient(180deg, #ffffff, #d6d6d6)",
-    "alpha": 30,
-    "blur": 20,
+    "color": "#ffffff",
+    "alpha": 60,
+    "blur": 10,
     "shadow": "none",
     "grain": 0,
     "nudge": 0,
@@ -707,11 +707,7 @@
      "mt": "",
      "mb": "",
      "ml": "",
-     "mr": "",
-     "mtM": "0",
-     "mbM": "0",
-     "mlM": "0",
-     "mrM": "0"
+     "mr": ""
     },
     "pattern": "",
     "patColor": "#000000",
@@ -722,30 +718,27 @@
     "arrive": "slide",
     "main": "blgart01",
     "hover": "",
-    "mainM": "blgart01",
-    "rim": {
-     "shape": ""
-    }
+    "card": true
    },
    {
-    "id": "0i0zpwz5",
-    "name": "Comment",
+    "id": "cblgcom01",
+    "name": "Commentary",
     "pages": [
      "blgcom01"
     ],
     "restPage": "",
-    "edge": "top",
-    "edgeM": "top",
-    "rest": "open",
+    "edge": "right",
+    "edgeM": "bottom",
+    "rest": "hidden",
     "peek": 200,
     "peekM": 52,
     "axis": "y",
     "covers": "all",
     "coverPages": [],
-    "color": "linear-gradient(180deg, #ffffff, #d6d6d6)",
-    "alpha": 30,
-    "blur": 20,
-    "shadow": "soft",
+    "color": "#ffffff",
+    "alpha": 0,
+    "blur": 0,
+    "shadow": "none",
     "grain": 0,
     "nudge": 0,
     "dur": "",
@@ -753,11 +746,7 @@
      "mt": "",
      "mb": "",
      "ml": "",
-     "mr": "",
-     "mtM": "0",
-     "mbM": "0",
-     "mlM": "0",
-     "mrM": "0"
+     "mr": ""
     },
     "pattern": "",
     "patColor": "#000000",
@@ -768,10 +757,81 @@
     "arrive": "slide",
     "main": "blgcom01",
     "hover": "",
+    "card": true
+   },
+   {
+    "id": "chnb4ahmi",
+    "name": "Biography",
+    "pages": [
+     "hnb4ahmi"
+    ],
+    "restPage": "",
+    "edge": "left",
+    "edgeM": "bottom",
+    "rest": "hidden",
+    "peek": 200,
+    "peekM": 52,
+    "axis": "y",
+    "covers": "all",
+    "coverPages": [],
+    "color": "#ffffff",
+    "alpha": 0,
+    "blur": 0,
+    "shadow": "none",
+    "grain": 0,
+    "nudge": 0,
+    "dur": "",
+    "box": {},
+    "pattern": "",
+    "patColor": "#000000",
+    "patSize": 28,
+    "patAlpha": 14,
+    "out": "hide",
+    "lv": "",
+    "arrive": "slide",
+    "main": "hnb4ahmi",
+    "hover": "",
+    "card": true,
     "rim": {
+     "sides": "trbl",
+     "size": 100,
+     "gap": 50,
      "shape": ""
-    },
-    "mainM": "blgcom01"
+    }
+   },
+   {
+    "id": "c6nqav62x",
+    "name": "Resume",
+    "pages": [
+     "6nqav62x"
+    ],
+    "restPage": "",
+    "edge": "left",
+    "edgeM": "bottom",
+    "rest": "hidden",
+    "peek": 200,
+    "peekM": 52,
+    "axis": "y",
+    "covers": "all",
+    "coverPages": [],
+    "color": "#ffffff",
+    "alpha": 0,
+    "blur": 0,
+    "shadow": "none",
+    "grain": 0,
+    "nudge": 0,
+    "dur": "",
+    "box": {},
+    "pattern": "",
+    "patColor": "#000000",
+    "patSize": 28,
+    "patAlpha": 14,
+    "out": "hide",
+    "lv": "",
+    "arrive": "slide",
+    "main": "6nqav62x",
+    "hover": "",
+    "card": true
    }
   ],
   "pinV1": true,
@@ -903,8 +963,20 @@
   },
   "seeV1": true,
   "cssTidyV1": true,
-  "pubDot": 0,
-  "home": "mnu0sh01"
+  "pubDot": 1,
+  "home": "mnu0sh01",
+  "sets": {},
+  "stack": [
+   "k:menu",
+   "k:cblgart01",
+   "k:cblgcom01",
+   "k:0i0zpwz5",
+   "k:chnb4ahmi",
+   "k:c6nqav62x",
+   "b:blgart01",
+   "b:blgcom01"
+  ],
+  "backdrop": "#ffffff"
  },
  "order": [
   "mnu0sh01",
@@ -3251,7 +3323,8 @@
    "slug": "resume",
    "stack": [],
    "title": "Resume",
-   "box": {}
+   "box": {},
+   "mode": "sheet"
   },
   "7p91dczr": {
    "css": "",
@@ -4537,14 +4610,8 @@
     "gutterM": 20
    },
    "blog": true,
-   "box": {
-    "card": "none",
-    "shadow": "none",
-    "cardA": 60,
-    "blur": 10
-   },
+   "box": {},
    "mode": "sheet",
-   "pattern": "",
    "postArrows": true,
    "header": true,
    "postInfo": false,
@@ -4663,16 +4730,13 @@
     "gutterM": 20
    },
    "blog": true,
-   "box": {
-    "card": "#ffffff"
-   },
+   "box": {},
    "mode": "sheet",
    "postArrows": true,
    "titleMode": "num",
    "postTitleMode": "both",
    "postInfo": true,
-   "header": true,
-   "pattern": ""
+   "header": true
   },
   "wt3x1lay": {
    "id": "wt3x1lay",
@@ -4788,15 +4852,8 @@
    "slug": "biography",
    "stack": [],
    "title": "Biography",
-   "box": {
-    "rim": {
-     "sides": "trbl",
-     "size": 100,
-     "gap": 50,
-     "shape": ""
-    }
-   },
-   "mode": "card",
+   "box": {},
+   "mode": "sheet",
    "colset": {
     "cols": 2,
     "align": "spread",
@@ -4808,7 +4865,6 @@
     "gutter": 40,
     "gutterM": 24
    },
-   "pattern": "none",
    "blog": false
   }
  }
