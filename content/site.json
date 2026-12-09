@@ -10,7 +10,7 @@
   },
   "cols": 12,
   "colsM": 6,
-  "css": "@media (hover: hover) and (min-width: 761px) {\n.bd-ly .bd-ly-k.is-e-left.is-st-peek:hover:not(:has(a:hover)) {\n--kx: calc((var(--k-peek) + var(--k-nudge)) - 100%);\n}\n}\n@view-transition {\nnavigation: auto;\n}\n@media (prefers-reduced-motion: reduce) {\n.bd-post-paper {\ntransition: none;\n}\n.bd-posts.is-trace a.bd-post.is-open .bd-post-paper {\ntransform: var(--tp-tap, translate(0%, -62%)) rotate(var(--tp-tilt, 0deg));\n}\n}\n.bd-e-pim8sb43 {\n--ly-ease: cubic-bezier(.2,.8,.2,1);\n--ly-tilt: 0deg;\n--ly-focus: 5px;\n}\n#bd-ly .bd-ly-k.is-lv-cut, #bd-ly .bd-ly-k.is-ap-cut {\ntransition-property: transform, box-shadow, top, right, bottom, left, opacity;\n}\n@keyframes bd-ly-unfold {\nfrom {\ntransform: perspective(1600px) rotateX(-88deg);\n}\nto {\ntransform: none;\n}\n}\n@media (prefers-reduced-motion: reduce) {\n.bd-ly-sheet,\n.bd-ly-track {\ntransition-duration: 1ms;\n}\n}\n.bd-text.has-indent p + p {\nmargin-top: 15px;\n}\n.bd-embed {\nalign-self: stretch;\n}\n.bd-embed {\nwidth: 100%;\ntext-align: center;\n}\n.bd-pagerbar-next {\nmargin-bottom: 50px;\n}\n.bd-text sup {\nfont-size: 12px;\n}\n.bd-e-1w1wwgvu img {\ntext-align: left;\n}\n.bd-e-1w1wwgvu img {\nfont-style: italic;\n}\n.bd-library .bd-lib-t {\nmargin-top: 20px;\n}\n.bd-e-npro3nk3 {\ntext-align: center;\n}\n\n/* MOBILE */\n@media (max-width: 760px) {\n:root {\n--bd-indent: 25px;\n}\n}\n",
+  "css": ".bd-text.has-indent p + p {\nmargin-top: 15px;\n}\n.bd-embed {\nalign-self: stretch;\n}\n.bd-embed {\nwidth: 100%;\ntext-align: center;\n}\n.bd-pagerbar-next {\nmargin-bottom: 50px;\n}\n.bd-text sup {\nfont-size: 12px;\n}\n.bd-e-1w1wwgvu img {\ntext-align: left;\n}\n.bd-e-1w1wwgvu img {\nfont-style: italic;\n}\n.bd-library .bd-lib-t {\nmargin-top: 20px;\n}\n.bd-e-npro3nk3 {\ntext-align: center;\n}\n\n/* MOBILE */\n@media (max-width: 760px) {\n:root {\n--bd-indent: 25px;\n}\n}\n",
   "externals": [
    {
     "section": "e",
@@ -624,8 +624,8 @@
    "menuDur": 460,
    "tilt": 0,
    "lift": true,
-   "reveal": "focus",
-   "focusBlur": 10,
+   "reveal": "none",
+   "focusBlur": 0,
    "trans": "slide"
   },
   "sheets": [
@@ -647,7 +647,7 @@
     "coverPages": [],
     "color": "linear-gradient(180deg, #d6d6d6, #ffffff)",
     "alpha": 30,
-    "blur": 20,
+    "blur": 22.4,
     "shadow": "soft",
     "grain": 0,
     "nudge": 0,
@@ -698,7 +698,7 @@
     "coverPages": [],
     "color": "#ffffff",
     "alpha": 60,
-    "blur": 10,
+    "blur": 14.1,
     "shadow": "none",
     "grain": 0,
     "nudge": 0,
@@ -844,12 +844,10 @@
    "blur": 8
   },
   "postBox": {
-   "shadow": "none",
-   "card": "none",
    "sheetBg": ""
   },
   "postGo": {
-   "side": "top",
+   "side": "",
    "sideM": ""
   },
   "postLayout": {
@@ -976,7 +974,8 @@
    "b:blgart01",
    "b:blgcom01"
   ],
-  "backdrop": "#ffffff"
+  "backdrop": "#ffffff",
+  "blogHead": "num"
  },
  "order": [
   "mnu0sh01",
@@ -1087,7 +1086,10 @@
     "gap": "",
     "gapM": ""
    },
-   "box": {},
+   "box": {
+    "shadow": "none",
+    "card": "none"
+   },
    "parent": "blgcom01",
    "date": "",
    "excerpt": "",
@@ -1275,7 +1277,10 @@
     "gap": "",
     "gapM": ""
    },
-   "box": {},
+   "box": {
+    "shadow": "none",
+    "card": "none"
+   },
    "parent": "blgart01",
    "date": "",
    "excerpt": "",
@@ -1447,7 +1452,10 @@
     "gap": "",
     "gapM": ""
    },
-   "box": {},
+   "box": {
+    "shadow": "none",
+    "card": "none"
+   },
    "parent": "blgart01",
    "date": "",
    "excerpt": "",
@@ -1675,7 +1683,10 @@
     "gap": "",
     "gapM": ""
    },
-   "box": {},
+   "box": {
+    "shadow": "none",
+    "card": "none"
+   },
    "parent": "blgart01",
    "date": "",
    "excerpt": "",
@@ -1976,7 +1987,8 @@
     "shadow": "none",
     "rim": {
      "shape": ""
-    }
+    },
+    "card": "none"
    },
    "parent": "blgart01",
    "date": "",
@@ -2160,7 +2172,10 @@
     "gap": "",
     "gapM": ""
    },
-   "box": {},
+   "box": {
+    "shadow": "none",
+    "card": "none"
+   },
    "parent": "blgart01",
    "date": "",
    "excerpt": "",
@@ -2295,7 +2310,10 @@
     "gap": "",
     "gapM": ""
    },
-   "box": {},
+   "box": {
+    "shadow": "none",
+    "card": "none"
+   },
    "parent": "blgcom01",
    "date": "",
    "excerpt": "",
@@ -2490,7 +2508,10 @@
     "gap": "",
     "gapM": ""
    },
-   "box": {},
+   "box": {
+    "shadow": "none",
+    "card": "none"
+   },
    "parent": "blgart01",
    "date": "",
    "excerpt": "",
@@ -2690,7 +2711,10 @@
     "gap": "",
     "gapM": ""
    },
-   "box": {},
+   "box": {
+    "shadow": "none",
+    "card": "none"
+   },
    "parent": "blgart01",
    "date": "",
    "excerpt": "",
@@ -2933,7 +2957,10 @@
     "gap": "",
     "gapM": ""
    },
-   "box": {},
+   "box": {
+    "shadow": "none",
+    "card": "none"
+   },
    "parent": "blgart01",
    "date": "",
    "excerpt": "",
@@ -3032,7 +3059,10 @@
     "gap": "",
     "gapM": ""
    },
-   "box": {},
+   "box": {
+    "shadow": "none",
+    "card": "none"
+   },
    "parent": "blgcom01",
    "date": "",
    "excerpt": "",
@@ -3408,7 +3438,10 @@
     "gap": "",
     "gapM": ""
    },
-   "box": {},
+   "box": {
+    "shadow": "none",
+    "card": "none"
+   },
    "parent": "blgcom01",
    "date": "",
    "excerpt": "",
@@ -3508,7 +3541,10 @@
     "gap": "",
     "gapM": ""
    },
-   "box": {},
+   "box": {
+    "shadow": "none",
+    "card": "none"
+   },
    "parent": "blgcom01",
    "date": "",
    "excerpt": "",
@@ -3706,7 +3742,10 @@
     "gap": "",
     "gapM": ""
    },
-   "box": {},
+   "box": {
+    "shadow": "none",
+    "card": "none"
+   },
    "parent": "blgart01",
    "date": "",
    "excerpt": "",
@@ -3889,7 +3928,10 @@
     "gap": "",
     "gapM": ""
    },
-   "box": {},
+   "box": {
+    "shadow": "none",
+    "card": "none"
+   },
    "parent": "blgart01",
    "date": "",
    "excerpt": "",
@@ -4109,7 +4151,9 @@
    },
    "box": {
     "cardA": 0,
-    "blur": 0
+    "blur": 0,
+    "shadow": "none",
+    "card": "none"
    },
    "parent": "blgart01",
    "date": "",
@@ -4209,7 +4253,10 @@
     "gap": "",
     "gapM": ""
    },
-   "box": {},
+   "box": {
+    "shadow": "none",
+    "card": "none"
+   },
    "parent": "blgcom01",
    "date": "",
    "excerpt": "",
@@ -4413,7 +4460,10 @@
     "gap": "",
     "gapM": ""
    },
-   "box": {},
+   "box": {
+    "shadow": "none",
+    "card": "none"
+   },
    "parent": "blgart01",
    "date": "",
    "excerpt": "",
@@ -4614,9 +4664,7 @@
    "mode": "sheet",
    "postArrows": true,
    "header": true,
-   "postInfo": false,
-   "titleMode": "num",
-   "postTitleMode": "both"
+   "postInfo": false
   },
   "blgcom01": {
    "id": "blgcom01",
@@ -4733,8 +4781,6 @@
    "box": {},
    "mode": "sheet",
    "postArrows": true,
-   "titleMode": "num",
-   "postTitleMode": "both",
    "postInfo": true,
    "header": true
   },
