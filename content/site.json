@@ -10,7 +10,7 @@
   },
   "cols": 12,
   "colsM": 6,
-  "css": ".bd-text.has-indent p + p {\nmargin-top: 15px;\n}\n.bd-embed {\nalign-self: stretch;\n}\n.bd-embed {\nwidth: 100%;\ntext-align: center;\n}\n.bd-pagerbar-next {\nmargin-bottom: 50px;\n}\n.bd-text sup {\nfont-size: 12px;\n}\n.bd-e-1w1wwgvu img {\ntext-align: left;\n}\n.bd-e-1w1wwgvu img {\nfont-style: italic;\n}\n.bd-library .bd-lib-t {\nmargin-top: 20px;\n}\n.bd-e-npro3nk3 {\ntext-align: center;\n}\n\n/* MOBILE */\n@media (max-width: 760px) {\n:root {\n--bd-indent: 25px;\n}\n}\n",
+  "css": "",
   "externals": [
    {
     "section": "e",
@@ -623,7 +623,7 @@
    "dur": 400,
    "menuDur": 460,
    "tilt": 0,
-   "lift": true,
+   "lift": false,
    "reveal": "none",
    "focusBlur": 0,
    "trans": "slide"
