@@ -695,7 +695,7 @@ var BD_DATA = {"site":"Walid Al Wawi","menu":false,"groups":[{"label":"","items"
 {"title":"","url":"#","ext":false}]}],"pager":false,"nav":{"icon":"text","label":"index;","openLabel":"","corner":"right","headings":true,"accordion":true,"current":"dim","title":"hide"},"sections":[{"key":"a","label":"a. art"},
 {"key":"b","label":"b. biography"},
 {"key":"c","label":"c. commentary"},
-{"key":"e","label":"e. external"}],"pages":[{"section":"","slug":"","num":"","title":""},
+{"key":"e","label":"e. external"}],"pages":[{"section":"","slug":"","num":"","title":"Walidalwawi"},
 {"section":"a","slug":"eoup","num":"","title":"EOUP"},
 {"section":"","slug":"forbidden-fruit","num":"","title":"Forbidden Fruit"},
 {"section":"","slug":"eternity-of-silence","num":"","title":"Eternity Of Silence"},
