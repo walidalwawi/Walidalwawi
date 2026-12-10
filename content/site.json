@@ -343,8 +343,8 @@
    "gutter": 30,
    "gutterM": 20
   },
-  "mt": 40,
-  "mb": 30,
+  "mt": 50,
+  "mb": 50,
   "mr": 50,
   "mtM": 20,
   "mbM": 0,
@@ -961,7 +961,7 @@
   },
   "seeV1": true,
   "cssTidyV1": true,
-  "pubDot": 2,
+  "pubDot": 0,
   "home": "mnu0sh01",
   "sets": {},
   "stack": [
@@ -4682,7 +4682,6 @@
     {
      "id": "blgcom01el",
      "type": "posts",
-     "col": 1,
      "d": {
       "x": 0,
       "y": 0,
@@ -4710,7 +4709,7 @@
       "showMeta": true,
       "showExcerpt": false,
       "imagePos": "top",
-      "ratio": "1",
+      "ratio": true,
       "imgGap": "",
       "cardBg": "",
       "cardPad": "",
@@ -4783,8 +4782,7 @@
    "box": {},
    "mode": "sheet",
    "postArrows": true,
-   "postInfo": true,
-   "header": true
+   "postInfo": true
   },
   "wt3x1lay": {
    "id": "wt3x1lay",
