@@ -743,10 +743,10 @@
     "nudge": 0,
     "dur": "",
     "box": {
-     "mt": "",
-     "mb": "",
-     "ml": "",
-     "mr": ""
+     "mt": "0",
+     "mb": "0",
+     "ml": "0",
+     "mr": "0"
     },
     "pattern": "",
     "patColor": "#000000",
@@ -961,7 +961,7 @@
   },
   "seeV1": true,
   "cssTidyV1": true,
-  "pubDot": 0,
+  "pubDot": 1,
   "home": "mnu0sh01",
   "sets": {},
   "stack": [
