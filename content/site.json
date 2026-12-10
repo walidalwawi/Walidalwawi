@@ -975,8 +975,7 @@
    "b:blgcom01"
   ],
   "backdrop": "#ffffff",
-  "blogHead": "num",
-  "rows12": true
+  "blogHead": "num"
  },
  "order": [
   "mnu0sh01",
@@ -3355,20 +3354,7 @@
    "stack": [],
    "title": "Resume",
    "box": {},
-   "mode": "sheet",
-   "ownLayout": false,
-   "colset": {
-    "cols": 3,
-    "align": "spread",
-    "spans": [
-     4,
-     4,
-     4
-    ],
-    "colsM": 1,
-    "gutter": 30,
-    "gutterM": 20
-   }
+   "mode": "sheet"
   },
   "7p91dczr": {
    "css": "",
@@ -4523,6 +4509,7 @@
     "mb": ""
    },
    "ownLayout": false,
+   "mode": "sheet",
    "css": "",
    "els": [
     {
