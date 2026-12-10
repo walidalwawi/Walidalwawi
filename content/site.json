@@ -961,7 +961,7 @@
   },
   "seeV1": true,
   "cssTidyV1": true,
-  "pubDot": 1,
+  "pubDot": 2,
   "home": "mnu0sh01",
   "sets": {},
   "stack": [
@@ -975,7 +975,8 @@
    "b:blgcom01"
   ],
   "backdrop": "#ffffff",
-  "blogHead": "num"
+  "blogHead": "num",
+  "rows12": true
  },
  "order": [
   "mnu0sh01",
@@ -3354,7 +3355,20 @@
    "stack": [],
    "title": "Resume",
    "box": {},
-   "mode": "sheet"
+   "mode": "sheet",
+   "ownLayout": false,
+   "colset": {
+    "cols": 3,
+    "align": "spread",
+    "spans": [
+     4,
+     4,
+     4
+    ],
+    "colsM": 1,
+    "gutter": 30,
+    "gutterM": 20
+   }
   },
   "7p91dczr": {
    "css": "",
@@ -4504,10 +4518,11 @@
    "box": {
     "mbM": "0",
     "mtM": "0",
-    "mr": ""
+    "mr": "",
+    "mt": "",
+    "mb": ""
    },
    "ownLayout": false,
-   "mode": "sheet",
    "css": "",
    "els": [
     {

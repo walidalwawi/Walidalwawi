@@ -1,4 +1,4 @@
-/* PUBLISHED mxhd9vzo */
+/* PUBLISHED mxhdo9gd */
 /* FONTS */
 @import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;1,400&display=swap");
 
@@ -18,7 +18,7 @@
 --bd-pad: 50px;
 --bd-top: 20px;
 --bd-cols: 12;
---bd-row: 50px;
+--bd-row: calc(100vh / 12);
 --bd-gap: 0px;
 --bd-indent: 50px;
 --bd-label: 100px;
