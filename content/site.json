@@ -646,8 +646,8 @@
     "covers": "all",
     "coverPages": [],
     "color": "linear-gradient(180deg, #d6d6d6, #ffffff)",
-    "alpha": 70,
-    "blur": 13,
+    "alpha": 76,
+    "blur": 10,
     "shadow": "soft",
     "grain": 0,
     "nudge": 0,
@@ -700,8 +700,8 @@
     "covers": "all",
     "coverPages": [],
     "color": "#ffffff",
-    "alpha": 0,
-    "blur": 0,
+    "alpha": 76,
+    "blur": 10,
     "shadow": "soft",
     "grain": 0,
     "nudge": 0,
@@ -918,7 +918,7 @@
   },
   "seeV1": true,
   "cssTidyV1": true,
-  "pubDot": 2,
+  "pubDot": 0,
   "home": "mnu0sh01",
   "sets": {},
   "stack": [
@@ -932,7 +932,10 @@
    "b:blgcom01"
   ],
   "backdrop": "#ffffff",
-  "blogHead": "num"
+  "blogHead": "num",
+  "link": {
+   "gap": "2"
+  }
  },
  "order": [
   "mnu0sh01",
@@ -1389,7 +1392,6 @@
     }
    ],
    "h1": "2013 – 2017, Hiding",
-   "header": true,
    "id": "icrcf1kz",
    "num": "",
    "section": "",
@@ -1620,7 +1622,6 @@
     }
    ],
    "h1": "2018, Grasshopper",
-   "header": true,
    "id": "tud4lpid",
    "num": "",
    "section": "",
@@ -2108,7 +2109,6 @@
     }
    ],
    "h1": "2019, Thobe",
-   "header": true,
    "id": "p5tfzre8",
    "num": "",
    "section": "",
@@ -2890,7 +2890,6 @@
     }
    ],
    "h1": "2019, Coffin",
-   "header": true,
    "id": "70vxwodd",
    "num": "",
    "section": "",
@@ -3285,7 +3284,6 @@
     }
    ],
    "h1": "",
-   "header": true,
    "id": "6nqav62x",
    "kind": "page",
    "layout": "master",
@@ -4491,8 +4489,7 @@
     "colsM": 1,
     "gutter": 40,
     "gutterM": 24
-   },
-   "header": false
+   }
   },
   "blgart01": {
    "id": "blgart01",
@@ -4609,7 +4606,6 @@
    "box": {},
    "mode": "sheet",
    "postArrows": true,
-   "header": true,
    "postInfo": false
   },
   "blgcom01": {
