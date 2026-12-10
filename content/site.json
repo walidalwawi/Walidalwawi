@@ -918,7 +918,7 @@
   },
   "seeV1": true,
   "cssTidyV1": true,
-  "pubDot": 1,
+  "pubDot": 2,
   "home": "mnu0sh01",
   "sets": {},
   "stack": [
@@ -1215,7 +1215,6 @@
     }
    ],
    "h1": "2017, White Socks",
-   "header": true,
    "id": "hbyuk2gw",
    "num": "",
    "section": "",
@@ -1921,7 +1920,6 @@
     }
    ],
    "h1": "2018, EOUP",
-   "header": true,
    "id": "q7qvfbel",
    "kind": "page",
    "layout": "master",
@@ -2248,7 +2246,6 @@
     }
    ],
    "h1": "",
-   "header": true,
    "id": "x5diswj0",
    "num": "",
    "section": "",
@@ -2446,7 +2443,6 @@
     }
    ],
    "h1": "2016, Inaudible Dialogue",
-   "header": true,
    "id": "t5b76rf0",
    "num": "",
    "section": "",
@@ -2649,7 +2645,6 @@
     }
    ],
    "h1": "",
-   "header": true,
    "id": "xr287be3",
    "num": "",
    "section": "",
@@ -2997,7 +2992,6 @@
     }
    ],
    "h1": "",
-   "header": true,
    "id": "1aasbjv9",
    "num": "",
    "section": "",
@@ -3376,7 +3370,6 @@
     }
    ],
    "h1": "",
-   "header": true,
    "id": "7p91dczr",
    "num": "",
    "section": "",
@@ -3680,7 +3673,6 @@
     }
    ],
    "h1": "2017, Passport",
-   "header": true,
    "id": "zrqd5ge3",
    "num": "",
    "section": "",
@@ -3866,7 +3858,6 @@
     }
    ],
    "h1": "2017, Eternity Of Silence",
-   "header": true,
    "id": "fgw1xddq",
    "num": "",
    "section": "",
@@ -4087,7 +4078,6 @@
     }
    ],
    "h1": "2020, Forbidden Fruit",
-   "header": true,
    "id": "eogqrkvs",
    "num": "",
    "section": "",
@@ -4398,7 +4388,6 @@
     }
    ],
    "h1": "2017, Chair Of Saladin",
-   "header": true,
    "id": "5kqxmmg6",
    "num": "",
    "section": "",
