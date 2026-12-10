@@ -693,7 +693,7 @@
     "restPage": "",
     "edge": "right",
     "edgeM": "right",
-    "rest": "still",
+    "rest": "hidden",
     "peek": 200,
     "peekM": 52,
     "axis": "x",
@@ -802,9 +802,7 @@
    "alpha": 8,
    "blur": 8
   },
-  "postBox": {
-   "sheetBg": ""
-  },
+  "postBox": {},
   "postGo": {
    "side": "",
    "sideM": ""
@@ -920,7 +918,7 @@
   },
   "seeV1": true,
   "cssTidyV1": true,
-  "pubDot": 0,
+  "pubDot": 1,
   "home": "mnu0sh01",
   "sets": {},
   "stack": [
