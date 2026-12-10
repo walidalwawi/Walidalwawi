@@ -344,7 +344,7 @@
    "gutterM": 20
   },
   "mt": 50,
-  "mb": 50,
+  "mb": 80,
   "mr": 50,
   "mtM": 20,
   "mbM": 0,
@@ -961,7 +961,7 @@
   },
   "seeV1": true,
   "cssTidyV1": true,
-  "pubDot": 0,
+  "pubDot": 1,
   "home": "mnu0sh01",
   "sets": {},
   "stack": [
