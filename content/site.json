@@ -646,7 +646,7 @@
     "covers": "all",
     "coverPages": [],
     "color": "linear-gradient(180deg, #d6d6d6, #ffffff)",
-    "alpha": 71,
+    "alpha": 70,
     "blur": 13,
     "shadow": "soft",
     "grain": 0,
@@ -660,7 +660,9 @@
      "mtM": "0",
      "mbM": "83.33%",
      "mlM": "0",
-     "mrM": "0"
+     "mrM": "0",
+     "pt": "0",
+     "pb": "0"
     },
     "pattern": "",
     "patColor": "#000000",
@@ -961,7 +963,7 @@
   },
   "seeV1": true,
   "cssTidyV1": true,
-  "pubDot": 0,
+  "pubDot": 1,
   "home": "mnu0sh01",
   "sets": {},
   "stack": [
@@ -4820,7 +4822,7 @@
     "mb": "",
     "mr": "",
     "mt": "",
-    "pb": "40"
+    "pb": "34"
    },
    "kind": "page",
    "stack": [],
