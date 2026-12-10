@@ -743,10 +743,10 @@
     "nudge": 0,
     "dur": "",
     "box": {
-     "mt": "0",
-     "mb": "0",
-     "ml": "0",
-     "mr": "0"
+     "mt": "",
+     "mb": "",
+     "ml": "",
+     "mr": ""
     },
     "pattern": "",
     "patColor": "#000000",
@@ -961,7 +961,7 @@
   },
   "seeV1": true,
   "cssTidyV1": true,
-  "pubDot": 1,
+  "pubDot": 2,
   "home": "mnu0sh01",
   "sets": {},
   "stack": [
@@ -4821,7 +4821,8 @@
     "mbM": "",
     "mb": "",
     "mr": "",
-    "mt": ""
+    "mt": "",
+    "pb": "40"
    },
    "kind": "page",
    "stack": [],
