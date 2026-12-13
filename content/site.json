@@ -595,15 +595,15 @@
       "label": ""
      },
      {
-      "id": "m3",
-      "type": "page",
-      "page": "hnb4ahmi",
-      "label": ""
-     },
-     {
       "id": "m2",
       "type": "page",
       "page": "blgcom01",
+      "label": ""
+     },
+     {
+      "id": "m3",
+      "type": "page",
+      "page": "hnb4ahmi",
       "label": ""
      },
      {
@@ -940,7 +940,7 @@
   },
   "seeV1": true,
   "cssTidyV1": true,
-  "pubDot": 1,
+  "pubDot": 2,
   "home": "mnu0sh01",
   "sets": {},
   "stack": [
