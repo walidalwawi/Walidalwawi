@@ -567,7 +567,7 @@
     "sizeM": "",
     "lh": "",
     "lhM": "",
-    "ink": "#000000"
+    "ink": ""
    },
    "embed": {
     "radius": 0
@@ -697,9 +697,7 @@
      "mtM": "0",
      "mbM": "83.33%",
      "mlM": "0",
-     "mrM": "0",
-     "pt": "0",
-     "pb": "0"
+     "mrM": "0"
     },
     "pattern": "",
     "patColor": "#000000",
@@ -972,7 +970,8 @@
   "blogHead": "num",
   "link": {
    "gap": "2"
-  }
+  },
+  "chainV1": 1
  },
  "order": [
   "mnu0sh01",
