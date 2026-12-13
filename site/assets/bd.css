@@ -1,4 +1,4 @@
-/* PUBLISHED mxm8xc5t */
+/* PUBLISHED mxm90joc */
 /* FONTS */
 @import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:ital,wght@0,400;1,400&family=Inter:ital,wght@0,400;1,400&display=swap");
 
@@ -1965,6 +1965,12 @@ grid-template-columns: repeat(12, minmax(0, 1fr));
 .bd-flow > .bd-e-ze3b6f4v {
 --x: 0;
 --w: 10;
+}
+
+/* PAGE: RESUME */
+.bd-flow > .bd-e-4nenfh5b {
+--x: 0;
+--w: 12;
 }
 
 /* PAGE: HOW TO DESEED A WATERMELON FOR SAFE CONSUMPTION */

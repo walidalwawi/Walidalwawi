@@ -940,7 +940,7 @@
   },
   "seeV1": true,
   "cssTidyV1": true,
-  "pubDot": 1,
+  "pubDot": 2,
   "home": "mnu0sh01",
   "sets": {},
   "stack": [
@@ -3064,7 +3064,7 @@
       "rows": [
        [
         "2017",
-        "Museum of Modern and Contemporary Art, Seoul"
+        "Museum of Modern and Contemporary Art, Seoul<br>"
        ]
       ]
      },
@@ -3086,7 +3086,9 @@
      },
      "own": {
       "wm": 4,
-      "xm": 0
+      "xm": 0,
+      "x": 0,
+      "w": 12
      },
      "props": {
       "heading": "Exhibitions, Fairs &amp; International contributions",
@@ -3157,7 +3159,7 @@
        ],
        [
         "2012",
-        "Place the dots, Funoon, Art Dubai, Dubai"
+        "Place the dots, Funoon, Art Dubai, Dubai<br>"
        ]
       ]
      },
@@ -3198,7 +3200,7 @@
        ],
        [
         "",
-        "Flag Continent at TATE exchange"
+        "Flag Continent at TATE exchange<br>"
        ]
       ]
      },
@@ -3247,7 +3249,7 @@
        ],
        [
         "2011",
-        "First Place in Fine Arts, Shikha Manal YAA"
+        "First Place in Fine Arts, Shikha Manal YAA<br>"
        ]
       ]
      },
