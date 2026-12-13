@@ -943,7 +943,7 @@
   },
   "seeV1": true,
   "cssTidyV1": true,
-  "pubDot": 1,
+  "pubDot": 2,
   "home": "mnu0sh01",
   "sets": {},
   "stack": [
@@ -1794,7 +1794,8 @@
       "spineW": "",
       "shadow": "",
       "radius": "",
-      "hover": "none"
+      "hover": "none",
+      "sheet": true
      },
      "col": 1
     },
@@ -4502,7 +4503,10 @@
     "colsM": 1,
     "gutter": 40,
     "gutterM": 24
-   }
+   },
+   "header": false,
+   "titleAt": "top",
+   "pattern": "none"
   },
   "blgart01": {
    "id": "blgart01",
@@ -4795,7 +4799,8 @@
     "colsM": 1,
     "gutter": 30,
     "gutterM": 20
-   }
+   },
+   "header": true
   },
   "hnb4ahmi": {
    "css": "",
