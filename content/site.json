@@ -738,7 +738,10 @@
     "arrive": "slide",
     "main": "",
     "hover": "",
-    "revM": false
+    "revM": false,
+    "btn": {
+     "look": "plain"
+    }
    },
    {
     "id": "chnb4ahmi",
@@ -940,7 +943,7 @@
   },
   "seeV1": true,
   "cssTidyV1": true,
-  "pubDot": 0,
+  "pubDot": 1,
   "home": "mnu0sh01",
   "sets": {},
   "stack": [
@@ -959,7 +962,10 @@
    "gap": "2",
    "hover": "none"
   },
-  "chainV1": 1
+  "chainV1": 1,
+  "btn": {
+   "look": "plain"
+  }
  },
  "order": [
   "mnu0sh01",
