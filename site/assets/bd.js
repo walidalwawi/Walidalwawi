@@ -694,8 +694,8 @@ bdLayers(document, !!window.BD_PREVIEW);
 
 /* DATA */
 var BD_DATA = {"site":"Walid Al Wawi","menu":false,"groups":[{"label":"","items":[{"title":"Art","slug":"art"},
-{"title":"Commentary","slug":"commentary"},
 {"title":"Biography","slug":"biography"},
+{"title":"Commentary","slug":"commentary"},
 {"title":"Resume","slug":"resume"}]}],"pager":false,"nav":{"icon":"text","label":"index;","openLabel":"","corner":"right","headings":true,"accordion":true,"current":"dim","title":"hide"},"sections":[{"key":"a","label":"a. art"},
 {"key":"b","label":"b. biography"},
 {"key":"c","label":"c. commentary"},

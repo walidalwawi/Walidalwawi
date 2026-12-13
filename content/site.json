@@ -595,15 +595,15 @@
       "label": ""
      },
      {
-      "id": "m2",
-      "type": "page",
-      "page": "blgcom01",
-      "label": ""
-     },
-     {
       "id": "m3",
       "type": "page",
       "page": "hnb4ahmi",
+      "label": ""
+     },
+     {
+      "id": "m2",
+      "type": "page",
+      "page": "blgcom01",
       "label": ""
      },
      {
@@ -940,7 +940,7 @@
   },
   "seeV1": true,
   "cssTidyV1": true,
-  "pubDot": 0,
+  "pubDot": 1,
   "home": "mnu0sh01",
   "sets": {},
   "stack": [
@@ -3292,7 +3292,8 @@
         "2016",
         "Maraya Art Center"
        ]
-      ]
+      ],
+      "pb": 25
      },
      "type": "list"
     }
