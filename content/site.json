@@ -611,20 +611,6 @@
       "type": "page",
       "page": "6nqav62x",
       "label": ""
-     },
-     {
-      "id": "yq9tz2c2",
-      "type": "link",
-      "label": "",
-      "url": "",
-      "newTab": false
-     },
-     {
-      "id": "cfbgsjjj",
-      "type": "link",
-      "label": "",
-      "url": "",
-      "newTab": false
      }
     ]
    }
@@ -954,7 +940,7 @@
   },
   "seeV1": true,
   "cssTidyV1": true,
-  "pubDot": 2,
+  "pubDot": 1,
   "home": "mnu0sh01",
   "sets": {},
   "stack": [
