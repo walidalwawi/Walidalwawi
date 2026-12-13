@@ -1,4 +1,4 @@
-/* PUBLISHED mxmdmfkj */
+/* PUBLISHED mxmdn73p */
 /* FONTS */
 @import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:ital,wght@0,400;1,400&family=Inter:ital,wght@0,400;1,400&display=swap");
 
@@ -1692,7 +1692,7 @@ text-underline-offset: 2px;
 
 /* COLUMNS */
 .bd-main .bd-cols {
-grid-template-columns: minmax(0, 6fr) minmax(0, 6fr);
+grid-template-columns: minmax(0, 12fr);
 column-gap: 30px;
 }
 .bd-cols.bd-cl-posts {

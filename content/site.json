@@ -365,11 +365,10 @@
   "zoom": true,
   "head": "",
   "layout": {
-   "cols": 2,
+   "cols": 1,
    "align": "spread",
    "spans": [
-    6,
-    6
+    12
    ],
    "colsM": 1,
    "gutter": 30,
@@ -943,7 +942,7 @@
   },
   "seeV1": true,
   "cssTidyV1": true,
-  "pubDot": 2,
+  "pubDot": 0,
   "home": "mnu0sh01",
   "sets": {},
   "stack": [
