@@ -940,7 +940,7 @@
   },
   "seeV1": true,
   "cssTidyV1": true,
-  "pubDot": 2,
+  "pubDot": 0,
   "home": "mnu0sh01",
   "sets": {},
   "stack": [
@@ -3066,7 +3066,8 @@
         "2017",
         "Museum of Modern and Contemporary Art, Seoul<br>"
        ]
-      ]
+      ],
+      "pb": 25
      },
      "type": "list"
     },
@@ -3161,7 +3162,8 @@
         "2012",
         "Place the dots, Funoon, Art Dubai, Dubai<br>"
        ]
-      ]
+      ],
+      "pb": 25
      },
      "type": "list"
     },
@@ -3202,7 +3204,8 @@
         "",
         "Flag Continent at TATE exchange<br>"
        ]
-      ]
+      ],
+      "pb": 25
      },
      "type": "list"
     },
@@ -3251,7 +3254,8 @@
         "2011",
         "First Place in Fine Arts, Shikha Manal YAA<br>"
        ]
-      ]
+      ],
+      "pb": 25
      },
      "type": "list"
     },
