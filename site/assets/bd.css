@@ -1,6 +1,6 @@
-/* PUBLISHED mxjeikvs */
+/* PUBLISHED mxm8u0wg */
 /* FONTS */
-@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;1,400&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:ital,wght@0,400;1,400&family=Inter:ital,wght@0,400;1,400&display=swap");
 
 /* TOKENS */
 :root {
@@ -8,8 +8,13 @@
 --bd-panel: #ffffff;
 --bd-ink: #111111;
 --bd-rule: #ffffff;
---bd-sans: "Arial", "Helvetica Neue", Arial, sans-serif;
---bd-mono: "IBM Plex Mono", Menlo, Consolas, monospace;
+--bd-paper: #ffffff;
+--bd-bf: 1;
+--bd-bl: 1;
+--bd-bpad: 18px;
+--bd-br: 0px;
+--bd-sans: "IBM Plex Sans Arabic", "Helvetica Neue", Arial, sans-serif;
+--bd-mono: "Inter", Menlo, Consolas, monospace;
 --bd-w: 100%;
 --bd-wt: 50px;
 --bd-wr: 50px;
@@ -19,16 +24,16 @@
 --bd-top: 25px;
 --bd-cols: 12;
 --bd-row: 50px;
---bd-gap: 20px;
+--bd-gap: 15px;
 --bd-indent: 50px;
 --bd-label: 100px;
 --bd-fs: 12px;
---bd-lh: 18px;
---bd-ms: 15px;
---bd-ml: 20px;
---bd-ls: 12px;
---bd-ll: 18px;
---bd-space: 40px;
+--bd-lh: 20px;
+--bd-ms: 12px;
+--bd-ml: 18px;
+--bd-ls: 20px;
+--bd-ll: 25px;
+--bd-space: 45px;
 --bd-head-x: 2;
 --bd-head-space: 30px;
 --bd-btn-font: var(--bd-sans);
@@ -119,9 +124,18 @@ transition: opacity 0.25s ease;
 }
 
 /* HEADER */
+/* THE TITLE IS A BLOCK OF ITS PAGE (13 Dec): IT STARTS ON A COLUMN LINE (--bd-head-x, COUNTED IN THE PAPER'S OWN COLUMNS), ENDS ON THE LAST ONE AND KEEPS THE SPACE BETWEEN COMPONENTS */
 .bd-head {
-padding-left: calc(100% * var(--bd-head-x) / var(--bd-cols));
-margin-bottom: var(--bd-head-space);
+--bd-colw: calc((100% - (var(--bd-cols) - 1) * var(--bd-gap)) / var(--bd-cols));
+box-sizing: border-box;
+margin-left: calc(var(--bd-head-x) * (var(--bd-colw) + var(--bd-gap)));
+width: calc((var(--bd-cols) - var(--bd-head-x)) * var(--bd-colw) + (var(--bd-cols) - var(--bd-head-x) - 1) * var(--bd-gap));
+margin-bottom: var(--bd-space);
+overflow-wrap: anywhere;
+}
+.bd-head.is-bottom {
+margin-top: var(--bd-space);
+margin-bottom: 0;
 }
 .bd-num {
 display: block;
@@ -899,10 +913,52 @@ margin-top: var(--tgap, 0px);
 /* CLOSE BUTTON */
 .bd-site .bd-closebtn {
 display: block;
-color: inherit;
 text-decoration: underline;
 text-underline-offset: 4px;
 white-space: nowrap;
+}
+/* EVERY BUTTON (v225): made of the text colour and the paper colour of where it stands; --bd-bf fill, --bd-bl line, --bd-bpad side padding, --bd-br corners */
+.bd-site .bd-prod-add,
+.bd-site .bd-cart-pay,
+.bd-site .bd-cartbtn,
+.bd-site .bd-closebtn {
+box-sizing: border-box;
+border: 1px solid color-mix(in srgb, var(--bd-ink, #000) calc(var(--bd-bl, 0) * 100%), transparent);
+border-radius: var(--bd-br, 0px);
+background: color-mix(in srgb, var(--bd-ink, #000) calc(var(--bd-bf, 0) * (100% - var(--bd-bh, 0) * 22% - var(--bd-bp, 0) * 16%) + (1 - var(--bd-bf, 0)) * var(--bd-bl, 0) * (var(--bd-bh, 0) * 8% + var(--bd-bp, 0) * 8%)), transparent);
+color: color-mix(in srgb, var(--bd-paper, #fff) calc(var(--bd-bf, 0) * 100%), currentColor);
+text-decoration-color: color-mix(in srgb, currentColor calc((1 - var(--bd-bl, 0)) * 100%), transparent);
+opacity: calc(1 - (1 - var(--bd-bf, 0)) * (1 - var(--bd-bl, 0)) * (var(--bd-bh, 0) * 0.45 + var(--bd-bp, 0) * 0.2));
+transition: background-color 0.2s cubic-bezier(0.2, 0, 0, 1), opacity 0.2s cubic-bezier(0.2, 0, 0, 1);
+-webkit-tap-highlight-color: transparent;
+}
+/* BUTTON STATES (v231, Walid chose "A", Tone): colour only, nothing moves or grows. --bd-bh hover, --bd-bp pressed: a filled button lightens (78%, pressed 62%), an outlined one takes a wash (8%, 16%), a plain word fades (55%, 35%). Hover only for a real pointer; pressed lands at once; the focus line stands outside */
+@media (hover: hover) and (pointer: fine) {
+.bd-site .bd-prod-add:hover:not([disabled]),
+.bd-site .bd-cart-pay:hover:not([disabled]),
+.bd-site .bd-cartbtn:hover,
+.bd-site .bd-closebtn:hover {
+--bd-bh: 1;
+}
+}
+.bd-site .bd-prod-add:active:not([disabled]),
+.bd-site .bd-cart-pay:active:not([disabled]),
+.bd-site .bd-cartbtn:active,
+.bd-site .bd-closebtn:active {
+--bd-bh: 1;
+--bd-bp: 1;
+transition-duration: 0s;
+}
+.bd-site .bd-prod-add:focus-visible,
+.bd-site .bd-cart-pay:focus-visible,
+.bd-site .bd-cartbtn:focus-visible,
+.bd-site .bd-closebtn:focus-visible {
+outline: 1px solid var(--bd-ink, #000);
+outline-offset: 3px;
+}
+.bd-site .bd-cartbtn,
+.bd-site .bd-closebtn {
+padding: calc(var(--bd-bl, 0) * 8px) var(--bd-bpad, 0px);
 }
 
 /* PRODUCT */
@@ -1278,32 +1334,32 @@ margin-top: calc(var(--bd-space) * 2);
 .bd-site,
 .bd-ts-body,
 .bd-list.is-body ul {
-font-family: var(--bd-sans);
+font-family: var(--bd-mono);
 font-weight: 400;
 font-style: normal;
 text-transform: none;
 letter-spacing: 0em;
 font-size: 12px;
-line-height: 18px;
+line-height: 20px;
 }
 .bd-text.is-heading,
 .bd-text.is-large,
 .bd-ptitle.is-heading,
 .bd-ts-heading,
 .bd-list.is-heading ul {
-font-family: var(--bd-sans);
+font-family: var(--bd-mono);
 font-weight: 400;
 font-style: normal;
 text-transform: none;
 letter-spacing: 0em;
-font-size: 12px;
-line-height: 18px;
+font-size: 20px;
+line-height: 25px;
 }
 .bd-text.is-small,
 .bd-ptitle.is-small,
 .bd-ts-small,
 .bd-list.is-small ul {
-font-family: var(--bd-sans);
+font-family: var(--bd-mono);
 font-weight: 400;
 font-style: normal;
 text-transform: none;
@@ -1318,7 +1374,7 @@ line-height: 18px;
 .bd-gi figcaption,
 .bd-zoom-cap,
 .bd-list.is-caption ul {
-font-family: var(--bd-sans);
+font-family: var(--bd-mono);
 font-weight: 400;
 font-style: normal;
 text-transform: none;
@@ -1334,10 +1390,10 @@ line-height: 18px;
 font-family: var(--bd-mono);
 font-weight: 400;
 font-style: normal;
-text-transform: none;
-letter-spacing: 0em;
-font-size: 15px;
-line-height: 20px;
+text-transform: uppercase;
+letter-spacing: 0.04em;
+font-size: 12px;
+line-height: 18px;
 }
 
 /* SCROLLBARS */
@@ -2845,6 +2901,9 @@ padding-right: var(--bd-wr);
 padding-bottom: 34px;
 padding-left: var(--bd-wl);
 }
+.bd-ly-k[data-k="ib8nljs3"] {
+--bd-paper: #ffffff;
+}
 .bd-ly-k[data-k="ib8nljs3"] > .bd-ly-blur {
 position: absolute;
 top: 0;
@@ -2901,8 +2960,8 @@ padding-right: var(--bd-wr);
 padding-bottom: var(--bd-wb);
 padding-left: var(--bd-wl);
 }
-.bd-ly-k[data-k="chnb4ahmi"].is-st-open {
-background: #ffffff;
+.bd-ly-k[data-k="chnb4ahmi"] {
+--bd-paper: #ffffff;
 }
 .bd-ly-k[data-k="chnb4ahmi"]::before {
 content: "";
@@ -2931,8 +2990,8 @@ padding-right: var(--bd-wr);
 padding-bottom: var(--bd-wb);
 padding-left: var(--bd-wl);
 }
-.bd-ly-k[data-k="c6nqav62x"].is-st-open {
-background: #ffffff;
+.bd-ly-k[data-k="c6nqav62x"] {
+--bd-paper: #ffffff;
 }
 .bd-ly-k[data-k="c6nqav62x"]::before {
 content: "";
@@ -2984,22 +3043,22 @@ transition-duration: 1ms;
 @media (max-width: 760px) {
 :root {
 --bd-top: 0px;
---bd-wt: 20px;
---bd-wr: 20px;
---bd-wb: 0px;
---bd-wl: 20px;
---bd-pad: 20px;
---bd-cols: 6;
---bd-gap: 20px;
+--bd-wt: 25px;
+--bd-wr: 25px;
+--bd-wb: 25px;
+--bd-wl: 25px;
+--bd-pad: 25px;
+--bd-cols: 4;
+--bd-gap: 15px;
 --bd-indent: 0px;
 --bd-label: 88px;
 --bd-fs: 12px;
---bd-lh: 18px;
---bd-ms: 15px;
---bd-ml: 20px;
---bd-ls: 12px;
---bd-ll: 18px;
---bd-space: 50px;
+--bd-lh: 20px;
+--bd-ms: 12px;
+--bd-ml: 18px;
+--bd-ls: 20px;
+--bd-ll: 25px;
+--bd-space: 45px;
 --bd-head-x: 1;
 --bd-head-space: 16px;
 --bd-btn-top: 25px;
@@ -3053,22 +3112,22 @@ padding: 16px;
 .bd-ts-body,
 .bd-list.is-body ul {
 font-size: 12px;
-line-height: 18px;
+line-height: 20px;
 }
 .bd-text.is-heading,
 .bd-text.is-large,
 .bd-ptitle.is-heading,
 .bd-ts-heading,
 .bd-list.is-heading ul {
-font-size: 12px;
-line-height: 18px;
+font-size: 20px;
+line-height: 25px;
 }
 .bd-text.is-small,
 .bd-ptitle.is-small,
 .bd-ts-small,
 .bd-list.is-small ul {
-font-size: 15px;
-line-height: 20px;
+font-size: 12px;
+line-height: 18px;
 }
 .bd-text.is-caption,
 .bd-ptitle.is-caption,
@@ -3085,111 +3144,111 @@ line-height: 18px;
 .bd-ts-mono,
 .bd-notes,
 .bd-list.is-mono ul {
-font-size: 15px;
-line-height: 20px;
+font-size: 12px;
+line-height: 18px;
 }
 /* MASTER */
 .bd-flow > .bd-text {
 --x: 0;
---w: 6;
+--w: 4;
 }
 .bd-flow > .bd-el + .bd-text {
 margin-top: 0px;
 }
 .bd-flow > .bd-notes {
 --x: 1;
---w: 5;
+--w: 3;
 }
 .bd-flow > .bd-figure {
 --x: 0;
---w: 6;
+--w: 4;
 }
 .bd-flow > .bd-gallery {
 --x: 0;
---w: 4;
+--w: 3;
 }
 .bd-flow > .bd-library {
 --x: 0;
---w: 6;
+--w: 4;
 }
 .bd-flow > .bd-link {
 --x: 0;
---w: 4;
+--w: 3;
 }
 .bd-flow > .bd-list {
 --x: 0;
---w: 4;
+--w: 3;
 }
 .bd-flow > .bd-el + .bd-list {
 margin-top: 5px;
 }
 .bd-flow > .bd-embed {
 --x: 0;
---w: 4;
+--w: 3;
 }
 .bd-flow > .bd-html {
 --x: 0;
---w: 4;
+--w: 3;
 }
 .bd-flow > .bd-rule {
 --x: 0;
---w: 4;
+--w: 3;
 }
 .bd-flow > .bd-ptitle {
 --x: 0;
---w: 6;
+--w: 4;
 }
 .bd-flow > .bd-menubtn {
 --x: 0;
---w: 6;
+--w: 4;
 }
 .bd-flow > .bd-sheetmenu {
 --x: 0;
---w: 6;
+--w: 4;
 }
 .bd-flow > .bd-ix {
 --x: 0;
---w: 6;
+--w: 4;
 }
 .bd-flow > .bd-pagerbar {
 --x: 0;
---w: 6;
+--w: 4;
 }
 .bd-flow > .bd-posts {
 --x: 0;
---w: 6;
+--w: 4;
 }
 .bd-flow > .bd-postinfo {
 --x: 0;
---w: 6;
+--w: 4;
 }
 .bd-flow > .bd-quote {
 --x: 0;
---w: 6;
+--w: 4;
 }
 .bd-flow > .bd-toggle {
 --x: 0;
---w: 6;
+--w: 4;
 }
 .bd-flow > .bd-product {
 --x: 0;
---w: 6;
+--w: 4;
 }
 .bd-flow > .bd-prod {
 --x: 0;
---w: 6;
+--w: 4;
 }
 .bd-flow > .bd-cartbtn {
 --x: 0;
---w: 6;
+--w: 4;
 }
 .bd-flow > .bd-cart {
 --x: 0;
---w: 6;
+--w: 4;
 }
 .bd-flow > .bd-closebtn {
 --x: 0;
---w: 6;
+--w: 4;
 }
 /* COLUMNS */
 .bd-main .bd-cols {
@@ -3203,25 +3262,25 @@ column-gap: 20px;
 /* PAGE: EOUP */
 .bd-flow > .bd-e-qm6gqe9p {
 --x: 0;
---w: 6;
+--w: 4;
 }
 .bd-flow > .bd-e-k3yj4bgg {
 --x: 0;
---w: 6;
+--w: 4;
 }
 .bd-flow > .bd-e-5rwizp7d {
 --x: 0;
---w: 6;
+--w: 4;
 }
 .bd-flow > .bd-e-jl82frva {
 --x: 0;
---w: 6;
+--w: 4;
 }
 .bd-site .bd-e-1w1wwgvu .bd-lib-grid {
-grid-template-columns: repeat(6, minmax(0, 1fr));
+grid-template-columns: repeat(4, minmax(0, 1fr));
 }
 .bd-site .bd-e-1w1wwgvu .bd-lib-grid > * {
-grid-column: span 3;
+grid-column: span 2;
 }
 .bd-e-1w1wwgvu {
 --cols: 2;
@@ -3238,21 +3297,21 @@ padding-bottom: 30px;
 /* PAGE: FORBIDDEN FRUIT */
 .bd-flow > .bd-e-ddl61b1u {
 --x: 0;
---w: 6;
+--w: 4;
 }
 .bd-flow > .bd-e-obfacryk {
 --x: 0;
---w: 6;
+--w: 4;
 }
 .bd-flow > .bd-e-j6v9e7gc {
 --x: 0;
---w: 6;
+--w: 4;
 }
 .bd-site .bd-e-j6v9e7gc .bd-gi {
-grid-template-columns: repeat(6, minmax(0, 1fr));
+grid-template-columns: repeat(4, minmax(0, 1fr));
 }
 .bd-site .bd-e-j6v9e7gc .bd-gi > figure {
-grid-column: span 6;
+grid-column: span 4;
 }
 .bd-e-j6v9e7gc .bd-gi {
 --cols: 1;
@@ -3265,11 +3324,11 @@ padding-bottom: 30px;
 /* PAGE: ETERNITY OF SILENCE */
 .bd-flow > .bd-e-obnrowiw {
 --x: 0;
---w: 6;
+--w: 4;
 }
 .bd-flow > .bd-e-87tr9g0z {
 --x: 0;
---w: 6;
+--w: 4;
 }
 .bd-e-87tr9g0z .bd-gi {
 --cols: 1;
@@ -3282,11 +3341,11 @@ padding-bottom: 30px;
 /* PAGE: INAUDIBLE DIALOGUE */
 .bd-flow > .bd-e-cob88nlb {
 --x: 0;
---w: 6;
+--w: 4;
 }
 .bd-flow > .bd-e-r18rgmyj {
 --x: 0;
---w: 6;
+--w: 4;
 }
 .bd-e-r18rgmyj .bd-gi {
 --cols: 1;
@@ -3299,11 +3358,11 @@ padding-bottom: 30px;
 /* PAGE: QIBLA */
 .bd-flow > .bd-e-79t4ppco {
 --x: 0;
---w: 6;
+--w: 4;
 }
 .bd-flow > .bd-e-errfcswy {
 --x: 0;
---w: 6;
+--w: 4;
 }
 .bd-e-errfcswy .bd-gi {
 --cols: 1;
@@ -3316,11 +3375,11 @@ padding-bottom: 30px;
 /* PAGE: PASSPORT */
 .bd-flow > .bd-e-mbqrhzpb {
 --x: 0;
---w: 6;
+--w: 4;
 }
 .bd-flow > .bd-e-1w9bcmc1 {
 --x: 0;
---w: 6;
+--w: 4;
 }
 .bd-e-1w9bcmc1 .bd-gi {
 --cols: 1;
@@ -3333,11 +3392,11 @@ padding-bottom: 30px;
 /* PAGE: WHITE SOCKS */
 .bd-flow > .bd-e-g6durzc5 {
 --x: 0;
---w: 6;
+--w: 4;
 }
 .bd-flow > .bd-e-4xz6nbyw {
 --x: 0;
---w: 6;
+--w: 4;
 }
 .bd-e-4xz6nbyw .bd-gi {
 --cols: 1;
@@ -3350,15 +3409,15 @@ padding-bottom: 30px;
 /* PAGE: CHAIR OF SALADIN */
 .bd-flow > .bd-e-hs00fzfs {
 --x: 0;
---w: 6;
+--w: 4;
 }
 .bd-flow > .bd-e-jyawuqxx {
 --x: 0;
---w: 4;
+--w: 3;
 }
 .bd-flow > .bd-e-z4q5yf2e {
 --x: 0;
---w: 6;
+--w: 4;
 }
 .bd-e-z4q5yf2e .bd-gi {
 --cols: 1;
@@ -3371,11 +3430,11 @@ padding-bottom: 30px;
 /* PAGE: COFFIN */
 .bd-flow > .bd-e-84fsc3vl {
 --x: 0;
---w: 6;
+--w: 4;
 }
 .bd-flow > .bd-e-89g6e9it {
 --x: 0;
---w: 6;
+--w: 4;
 }
 .bd-e-89g6e9it .bd-gi {
 --cols: 1;
@@ -3388,11 +3447,11 @@ padding-bottom: 30px;
 /* PAGE: THOBE */
 .bd-flow > .bd-e-887xdcgk {
 --x: 0;
---w: 6;
+--w: 4;
 }
 .bd-flow > .bd-e-jccqhn4r {
 --x: 0;
---w: 6;
+--w: 4;
 }
 .bd-e-jccqhn4r .bd-gi {
 --cols: 1;
@@ -3405,15 +3464,15 @@ padding-bottom: 30px;
 /* PAGE: GRASSHOPPER */
 .bd-flow > .bd-e-zqx39yhc {
 --x: 0;
---w: 6;
+--w: 4;
 }
 .bd-flow > .bd-e-h890bjbh {
 --x: 0;
---w: 6;
+--w: 4;
 }
 .bd-flow > .bd-e-fegvorql {
 --x: 0;
---w: 6;
+--w: 4;
 }
 .bd-e-fegvorql .bd-gi {
 --cols: 1;
@@ -3426,19 +3485,19 @@ padding-bottom: 30px;
 /* PAGE: HIDING */
 .bd-flow > .bd-e-v9lqwar9 {
 --x: 0;
---w: 6;
+--w: 4;
 }
 .bd-flow > .bd-e-npro3nk3 {
 --x: 0;
---w: 6;
+--w: 4;
 }
 .bd-flow > .bd-e-q6vvqwg3 {
 --x: 0;
---w: 6;
+--w: 4;
 }
 .bd-flow > .bd-e-xvv0md24 {
 --x: 0;
---w: 6;
+--w: 4;
 }
 .bd-e-piicrcf1 {
 padding-bottom: 30px;
@@ -3446,10 +3505,10 @@ padding-bottom: 30px;
 /* PAGE: ART */
 .bd-flow > .bd-e-blgart01el {
 --x: 0;
---w: 6;
+--w: 4;
 }
 .bd-site .bd-e-blgart01el > .bd-post:not(.is-featured) {
-grid-column: span 6;
+grid-column: span 4;
 }
 .bd-e-blgart01el .bd-post:not(.is-featured) .bd-post-t {
 font-size: 12px;
@@ -3463,17 +3522,17 @@ line-height: 14px;
 .bd-e-blgart01el {
 --pcols: 1;
 --pgap: var(--bd-gap);
-grid-template-columns: repeat(6, minmax(0, 1fr));
+grid-template-columns: repeat(4, minmax(0, 1fr));
 --prow: 24px;
 --ppad: 20px;
 }
 /* PAGE: COMMENTARY */
 .bd-flow > .bd-e-blgcom01el {
 --x: 0;
---w: 6;
+--w: 4;
 }
 .bd-site .bd-e-blgcom01el > .bd-post:not(.is-featured) {
-grid-column: span 6;
+grid-column: span 4;
 }
 .bd-e-blgcom01el .bd-post:not(.is-featured) .bd-post-t {
 font-size: 12px;
@@ -3487,35 +3546,35 @@ line-height: 14px;
 .bd-e-blgcom01el {
 --pcols: 1;
 --pgap: var(--bd-gap);
-grid-template-columns: repeat(6, minmax(0, 1fr));
+grid-template-columns: repeat(4, minmax(0, 1fr));
 --prow: 24px;
 --ppad: 0px;
 }
 /* PAGE: BIOGRAPHY */
 .bd-flow > .bd-e-ze3b6f4v {
 --x: 0;
---w: 6;
+--w: 4;
 }
 /* PAGE: RESUME */
 .bd-flow > .bd-e-to7rgcpx {
 --x: 0;
---w: 6;
+--w: 4;
 }
 .bd-flow > .bd-e-4nenfh5b {
 --x: 0;
---w: 6;
+--w: 4;
 }
 .bd-flow > .bd-e-zpqtvojc {
 --x: 0;
---w: 6;
+--w: 4;
 }
 .bd-flow > .bd-e-8j6pff3v {
 --x: 0;
---w: 6;
+--w: 4;
 }
 .bd-flow > .bd-e-e8lk4mfv {
 --x: 0;
---w: 6;
+--w: 4;
 }
 /* PAGE: HOW TO DESEED A WATERMELON FOR SAFE CONSUMPTION */
 

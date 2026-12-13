@@ -579,7 +579,8 @@
    "prod": {
     "cols": 3,
     "colsM": 1,
-    "ratio": "5/4"
+    "ratio": "5/4",
+    "sizes": "menu"
    }
   },
   "menus": [
@@ -953,7 +954,7 @@
   },
   "seeV1": true,
   "cssTidyV1": true,
-  "pubDot": 1,
+  "pubDot": 2,
   "home": "mnu0sh01",
   "sets": {},
   "stack": [
@@ -969,7 +970,8 @@
   "backdrop": "#ffffff",
   "blogHead": "num",
   "link": {
-   "gap": "2"
+   "gap": "2",
+   "hover": "none"
   },
   "chainV1": 1
  },
