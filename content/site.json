@@ -940,7 +940,7 @@
   },
   "seeV1": true,
   "cssTidyV1": true,
-  "pubDot": 2,
+  "pubDot": 0,
   "home": "mnu0sh01",
   "sets": {},
   "stack": [
@@ -4765,7 +4765,7 @@
     "mb": "",
     "mr": "",
     "mt": "",
-    "pb": "34"
+    "pb": "30"
    },
    "kind": "page",
    "stack": [],

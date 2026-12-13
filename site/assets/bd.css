@@ -1,4 +1,4 @@
-/* PUBLISHED mxm95a4m */
+/* PUBLISHED mxm97rmf */
 /* FONTS */
 @import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:ital,wght@0,400;1,400&family=Inter:ital,wght@0,400;1,400&display=swap");
 
@@ -2919,7 +2919,7 @@ background: linear-gradient(180deg, rgba(214, 214, 214, 0.24), rgba(255, 255, 25
 .bd-ly-pane[data-page="wt3x1lay"] > .bd-ly-paper > .bd-panel {
 padding-top: var(--bd-wt);
 padding-right: var(--bd-wr);
-padding-bottom: 34px;
+padding-bottom: 30px;
 padding-left: var(--bd-wl);
 }
 .bd-ly-k[data-k="ib8nljs3"] {
@@ -4259,7 +4259,7 @@ clip-path: inset(0 -60px -60px -60px);
 .bd-ly-pane[data-page="wt3x1lay"] > .bd-ly-paper > .bd-panel {
 padding-top: var(--bd-wt);
 padding-right: var(--bd-wr);
-padding-bottom: 34px;
+padding-bottom: 30px;
 padding-left: var(--bd-wl);
 }
 .bd-ly-k[data-k="ib8nljs3"]::before {
