@@ -942,7 +942,7 @@
   },
   "seeV1": true,
   "cssTidyV1": true,
-  "pubDot": 0,
+  "pubDot": 1,
   "home": "mnu0sh01",
   "sets": {},
   "stack": [
@@ -4818,7 +4818,7 @@
       "wm": 4,
       "xm": 0,
       "x": 0,
-      "w": 10
+      "w": 6
      },
      "props": {
       "align": "left",
