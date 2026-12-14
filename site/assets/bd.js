@@ -695,8 +695,8 @@ bdLayers(document, !!window.BD_PREVIEW);
 /* DATA */
 var BD_DATA = {"site":"Walid Al Wawi","menu":false,"groups":[{"label":"","items":[{"title":"Art","slug":"art"},
 {"title":"Commentary","slug":"commentary"},
-{"title":"Biography","slug":"biography"},
-{"title":"Resume","slug":"resume"}]}],"pager":false,"nav":{"icon":"text","label":"index;","openLabel":"","corner":"right","headings":true,"accordion":true,"current":"dim","title":"hide"},"sections":[{"key":"a","label":"a. art"},
+{"title":"Resume","slug":"resume"},
+{"title":"Biography","slug":"biography"}]}],"pager":false,"nav":{"icon":"text","label":"index;","openLabel":"","corner":"right","headings":true,"accordion":true,"current":"dim","title":"hide"},"sections":[{"key":"a","label":"a. art"},
 {"key":"b","label":"b. biography"},
 {"key":"c","label":"c. commentary"},
 {"key":"e","label":"e. external"}],"pages":[{"section":"","slug":"","num":"","title":"Pages"},
@@ -887,7 +887,7 @@ root.addEventListener("click", function (ev) {
 var bk = ev.target.closest && ev.target.closest(".bd-lib-item");
 var bkOn = root.querySelector(".bd-lib-item.is-on");
 if (bkOn && bkOn !== bk) bkOn.classList.remove("is-on");
-if (bk && bk.querySelector(".bd-lib-trace")) {
+if (bk && bk.querySelector(".bd-lib-trace") && !bk.closest(".is-always")) {
 if (ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.altKey || ev.defaultPrevented || host.classList.contains("is-editing")) return;
 if (!bk.classList.contains("is-on")) { ev.preventDefault(); bk.classList.add("is-on"); return; }
 if (ev.target.closest(".bd-lib-open") || ev.detail === 0) { setTimeout(function () { bk.classList.remove("is-on"); }, 600); return; }

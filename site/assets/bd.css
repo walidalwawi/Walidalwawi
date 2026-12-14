@@ -1,4 +1,4 @@
-/* PUBLISHED mxmdn73p */
+/* PUBLISHED mxmvix5n */
 /* FONTS */
 @import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:ital,wght@0,400;1,400&family=Inter:ital,wght@0,400;1,400&display=swap");
 
@@ -1282,6 +1282,24 @@ transition: none;
 .bd-lib-trace {
 transition: none;
 }
+}
+/* THE SHEET ALWAYS ON (Walid, 14 Dec: "tracing paper on books always on just slight more transparent with a light blur and instead of blurb and open we have book title and author"; props.sheet "always", class is-always): the sheet lies on every book from the start, thinner and less blurred, the title and author at its foot; a tap opens the book */
+.bd-library.is-always .bd-lib-trace {
+visibility: visible;
+transform: none;
+transition: none;
+gap: 2px;
+background: color-mix(in srgb, var(--bd-paper, #ffffff) 55%, transparent);
+-webkit-backdrop-filter: blur(2px);
+backdrop-filter: blur(2px);
+cursor: inherit;
+}
+.bd-lib-tt,
+.bd-lib-ta {
+display: block;
+}
+.bd-lib-ta {
+font-style: italic;
 }
 .bd-library.is-book .bd-lib-item {
 perspective: 900px;

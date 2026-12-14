@@ -600,15 +600,15 @@
       "label": ""
      },
      {
-      "id": "m3",
-      "type": "page",
-      "page": "hnb4ahmi",
-      "label": ""
-     },
-     {
       "id": "m4",
       "type": "page",
       "page": "6nqav62x",
+      "label": ""
+     },
+     {
+      "id": "gwfawta7",
+      "type": "page",
+      "page": "hnb4ahmi",
       "label": ""
      }
     ]
@@ -942,7 +942,7 @@
   },
   "seeV1": true,
   "cssTidyV1": true,
-  "pubDot": 0,
+  "pubDot": 2,
   "home": "mnu0sh01",
   "sets": {},
   "stack": [
@@ -4619,7 +4619,6 @@
    "blog": true,
    "box": {},
    "mode": "sheet",
-   "postArrows": true,
    "postInfo": false
   },
   "blgcom01": {
