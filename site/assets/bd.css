@@ -1,4 +1,4 @@
-/* PUBLISHED mxmvumv0 */
+/* PUBLISHED mxnirott */
 /* FONTS */
 @import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:ital,wght@0,400;1,400&family=Inter:ital,wght@0,400;1,400&display=swap");
 
@@ -12,6 +12,7 @@
 --bd-bf: 0;
 --bd-bl: 0;
 --bd-bpad: 0px;
+--bd-bal: left;
 --bd-br: 0px;
 --bd-sans: "IBM Plex Sans Arabic", "Helvetica Neue", Arial, sans-serif;
 --bd-mono: "Inter", Menlo, Consolas, monospace;
@@ -305,6 +306,11 @@ height: 0;
 margin: 0;
 border: 0;
 border-top: 1px solid var(--bd-rule);
+}
+
+/* SPACE (v257): AN EMPTY BLOCK. NOTHING IS DRAWN; ITS HEIGHT IS ITS OWN (own.h) OR THE SPACE BETWEEN COMPONENTS */
+:where(.bd-site) .bd-spacer {
+height: var(--bd-space, 45px);
 }
 
 /* BURGER */
@@ -929,6 +935,7 @@ background: color-mix(in srgb, var(--bd-ink, #000) calc(var(--bd-bf, 0) * (100% 
 color: color-mix(in srgb, var(--bd-paper, #fff) calc(var(--bd-bf, 0) * 100%), currentColor);
 text-decoration-color: color-mix(in srgb, currentColor calc((1 - var(--bd-bl, 0)) * 100%), transparent);
 opacity: calc(1 - (1 - var(--bd-bf, 0)) * (1 - var(--bd-bl, 0)) * (var(--bd-bh, 0) * 0.45 + var(--bd-bp, 0) * 0.2));
+text-align: var(--bd-bal, left);
 transition: background-color 0.2s cubic-bezier(0.2, 0, 0, 1), opacity 0.2s cubic-bezier(0.2, 0, 0, 1);
 -webkit-tap-highlight-color: transparent;
 }
@@ -1657,6 +1664,10 @@ margin-top: 5px;
 --x: 0;
 --w: 12;
 }
+.bd-flow > .bd-spacer {
+--x: 0;
+--w: 12;
+}
 .bd-post-arrows {
 margin-top: 30px;
 }
@@ -2051,7 +2062,6 @@ grid-template-columns: repeat(12, minmax(0, 1fr));
 --pminh: 0px;
 --pimg-gap: 20px;
 --pmgap: 10px;
---pbg: #ffffff;
 --pratio: 3 / 4;
 }
 
@@ -2085,7 +2095,6 @@ grid-template-columns: repeat(12, minmax(0, 1fr));
 --pminh: 80px;
 --pimg-gap: 0px;
 --pmgap: 10px;
---pbg: #ffffff;
 --pratio: true;
 }
 
@@ -2100,19 +2109,19 @@ grid-template-columns: repeat(12, minmax(0, 1fr));
 --x: 0;
 --w: 12;
 }
-.bd-e-to7rgcpx {
+.bd-site .bd-el.bd-e-to7rgcpx {
 padding-bottom: 25px;
 }
-.bd-e-4nenfh5b {
+.bd-site .bd-el.bd-e-4nenfh5b {
 padding-bottom: 25px;
 }
-.bd-e-zpqtvojc {
+.bd-site .bd-el.bd-e-zpqtvojc {
 padding-bottom: 25px;
 }
-.bd-e-8j6pff3v {
+.bd-site .bd-el.bd-e-8j6pff3v {
 padding-bottom: 25px;
 }
-.bd-e-e8lk4mfv {
+.bd-site .bd-el.bd-e-e8lk4mfv {
 padding-bottom: 25px;
 }
 
@@ -3073,6 +3082,7 @@ padding-left: var(--bd-wl);
 --bd-bf: 0;
 --bd-bl: 0;
 --bd-bpad: 0px;
+--bd-bal: left;
 }
 .bd-ly-k[data-k="ib8nljs3"] > .bd-ly-blur {
 position: absolute;
@@ -3417,6 +3427,10 @@ margin-top: 5px;
 --w: 4;
 }
 .bd-flow > .bd-closebtn {
+--x: 0;
+--w: 4;
+}
+.bd-flow > .bd-spacer {
 --x: 0;
 --w: 4;
 }
@@ -3782,19 +3796,19 @@ grid-template-columns: repeat(4, minmax(0, 1fr));
 --x: 0;
 --w: 4;
 }
-.bd-e-to7rgcpx {
+.bd-site .bd-el.bd-e-to7rgcpx {
 padding-bottom: 25px;
 }
-.bd-e-4nenfh5b {
+.bd-site .bd-el.bd-e-4nenfh5b {
 padding-bottom: 25px;
 }
-.bd-e-zpqtvojc {
+.bd-site .bd-el.bd-e-zpqtvojc {
 padding-bottom: 25px;
 }
-.bd-e-8j6pff3v {
+.bd-site .bd-el.bd-e-8j6pff3v {
 padding-bottom: 25px;
 }
-.bd-e-e8lk4mfv {
+.bd-site .bd-el.bd-e-e8lk4mfv {
 padding-bottom: 25px;
 }
 /* PAGE: HOW TO DESEED A WATERMELON FOR SAFE CONSUMPTION */

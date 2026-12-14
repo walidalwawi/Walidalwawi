@@ -233,6 +233,14 @@
      "wm": 4,
      "space": "",
      "spaceM": ""
+    },
+    "spacer": {
+     "x": 0,
+     "w": 12,
+     "xm": 0,
+     "wm": 4,
+     "space": "",
+     "spaceM": ""
     }
    },
    "libFix": 1
@@ -409,7 +417,7 @@
     "metaLh": 14,
     "metaLhM": "",
     "metaGap": 10,
-    "cardBg": "#ffffff",
+    "cardBg": "",
     "cardPad": 0,
     "cardPadM": "",
     "minH": 80,
