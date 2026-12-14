@@ -409,7 +409,7 @@
     "metaLh": 14,
     "metaLhM": "",
     "metaGap": 10,
-    "cardBg": "",
+    "cardBg": "#ffffff",
     "cardPad": 0,
     "cardPadM": "",
     "minH": 80,
@@ -478,7 +478,7 @@
    },
    "postinfo": {
     "style": "small",
-    "size": "",
+    "size": "0",
     "sizeM": "",
     "lh": "",
     "lhM": "",
@@ -942,7 +942,7 @@
   },
   "seeV1": true,
   "cssTidyV1": true,
-  "pubDot": 2,
+  "pubDot": 0,
   "home": "mnu0sh01",
   "sets": {},
   "stack": [
@@ -964,7 +964,8 @@
   "chainV1": 1,
   "btn": {
    "look": "plain"
-  }
+  },
+  "titleAt": "top"
  },
  "order": [
   "mnu0sh01",
