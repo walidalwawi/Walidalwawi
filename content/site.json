@@ -37,7 +37,7 @@
   "master": {
    "space": 45,
    "spaceM": 45,
-   "headX": 2,
+   "headX": 1,
    "headXM": 1,
    "headSpace": 30,
    "headSpaceM": 16,
@@ -460,7 +460,8 @@
     "radius": 2,
     "hover": "tilt",
     "blend": "normal",
-    "backdrop": ""
+    "backdrop": "",
+    "filter": "words"
    },
    "toggle": {
     "style": "body",
@@ -954,7 +955,7 @@
   },
   "seeV1": true,
   "cssTidyV1": true,
-  "pubDot": 0,
+  "pubDot": 1,
   "home": "mnu0sh01",
   "sets": {},
   "stack": [
