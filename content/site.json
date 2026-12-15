@@ -955,7 +955,7 @@
   },
   "seeV1": true,
   "cssTidyV1": true,
-  "pubDot": 2,
+  "pubDot": 0,
   "home": "mnu0sh01",
   "sets": {},
   "stack": [
@@ -968,7 +968,7 @@
    "b:blgart01",
    "b:blgcom01"
   ],
-  "backdrop": "#ffffff",
+  "backdrop": "#fdfffd",
   "blogHead": "num",
   "link": {
    "gap": "2",
