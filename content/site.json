@@ -5,8 +5,7 @@
   "colors": {
    "ink": "#111111",
    "page": "#ffffff",
-   "panel": "#ffffff",
-   "rule": "#ffffff"
+   "panel": "#ffffff"
   },
   "cols": 12,
   "colsM": 4,
@@ -321,18 +320,6 @@
     "pg": 15,
     "pgM": 15
    },
-   "caption": {
-    "font": "mono",
-    "size": 12,
-    "lh": 18,
-    "sizeM": 12,
-    "lhM": 18,
-    "weight": 400,
-    "italic": false,
-    "textCase": "none",
-    "tracking": 0,
-    "color": ""
-   },
    "heading": {
     "font": "mono",
     "size": 20,
@@ -346,18 +333,6 @@
     "color": "",
     "pg": 15,
     "pgM": 15
-   },
-   "mono": {
-    "font": "mono",
-    "size": 12,
-    "lh": 18,
-    "sizeM": 12,
-    "lhM": 18,
-    "weight": 400,
-    "italic": false,
-    "textCase": "uppercase",
-    "tracking": 0.04,
-    "color": ""
    },
    "small": {
     "font": "mono",
@@ -415,7 +390,7 @@
     "titleSizeM": "",
     "titleLh": 18,
     "titleLhM": "",
-    "metaStyle": "mono",
+    "metaStyle": "small",
     "metaSize": 10,
     "metaSizeM": "",
     "metaLh": 14,
@@ -645,7 +620,7 @@
    "menuAlign": "left",
    "marker": ">",
    "menuEdge": false,
-   "menuStyle": "mono",
+   "menuStyle": "small",
    "aboutW": 600,
    "aboutPad": 40,
    "aboutPadM": 24,
