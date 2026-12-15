@@ -955,7 +955,7 @@
   },
   "seeV1": true,
   "cssTidyV1": true,
-  "pubDot": 1,
+  "pubDot": 2,
   "home": "mnu0sh01",
   "sets": {},
   "stack": [
@@ -1989,7 +1989,7 @@
    "parent": "blgart01",
    "date": "",
    "excerpt": "",
-   "featured": true,
+   "featured": false,
    "ownLayout": false,
    "colset": {
     "cols": 1,

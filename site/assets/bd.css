@@ -1,4 +1,4 @@
-/* PUBLISHED mxoqy3ld */
+/* PUBLISHED mxp0v9xj */
 /* FONTS */
 @import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:ital,wght@0,400;1,400&family=Inter:ital,wght@0,400;1,400&display=swap");
 
@@ -313,6 +313,27 @@ border-top: 1px solid var(--bd-rule);
 /* SPACE (v257): AN EMPTY BLOCK. NOTHING IS DRAWN; ITS HEIGHT IS ITS OWN (own.h) OR THE SPACE BETWEEN COMPONENTS */
 :where(.bd-site) .bd-spacer {
 height: var(--bd-space, 45px);
+}
+.bd-spacer.has-line {
+position: relative;
+}
+.bd-spacer.has-line::before {
+content: "";
+position: absolute;
+top: 50%;
+right: 0;
+left: 0;
+border-top: var(--bd-ln-w, 1px) var(--bd-ln-s, solid) var(--bd-ln-c, var(--bd-rule));
+transform: translateY(-50%);
+}
+.bd-spacer.has-line.is-v::before {
+top: 0;
+bottom: 0;
+right: auto;
+left: 50%;
+border-top: 0;
+border-left: var(--bd-ln-w, 1px) var(--bd-ln-s, solid) var(--bd-ln-c, var(--bd-rule));
+transform: translateX(-50%);
 }
 
 /* BURGER */
