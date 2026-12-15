@@ -1,4 +1,4 @@
-/* PUBLISHED mxoi2wk3 */
+/* PUBLISHED mxoiydaj */
 /* FONTS */
 @import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:ital,wght@0,400;1,400&family=Inter:ital,wght@0,400;1,400&display=swap");
 
@@ -1741,6 +1741,10 @@ column-gap: 30px;
 --x: 0;
 --w: 11;
 }
+.bd-flow > .bd-e-1w1wwgvu {
+--x: 0;
+--w: 11;
+}
 .bd-flow > .bd-e-k3yj4bgg {
 --x: 0;
 --w: 11;
@@ -1754,13 +1758,13 @@ column-gap: 30px;
 --w: 11;
 }
 .bd-site .bd-e-1w1wwgvu .bd-lib-grid {
-grid-template-columns: repeat(12, minmax(0, 1fr));
+grid-template-columns: repeat(11, minmax(0, 1fr));
 }
 .bd-site .bd-e-1w1wwgvu .bd-lib-grid > * {
 grid-column: span 4;
 }
 .bd-e-1w1wwgvu {
---cols: 3;
+--cols: 2;
 --gut: var(--bd-gap);
 --ratio: 2 / 3;
 }
@@ -3404,6 +3408,10 @@ column-gap: 20px;
 }
 /* PAGE: EOUP */
 .bd-flow > .bd-e-qm6gqe9p {
+--x: 0;
+--w: 4;
+}
+.bd-flow > .bd-e-1w1wwgvu {
 --x: 0;
 --w: 4;
 }

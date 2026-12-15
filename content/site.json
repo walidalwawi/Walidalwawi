@@ -954,7 +954,7 @@
   },
   "seeV1": true,
   "cssTidyV1": true,
-  "pubDot": 2,
+  "pubDot": 0,
   "home": "mnu0sh01",
   "sets": {},
   "stack": [
@@ -1809,7 +1809,11 @@
       "hover": "none",
       "sheet": true
      },
-     "col": 1
+     "col": 1,
+     "own": {
+      "x": 0,
+      "w": 11
+     }
     },
     {
      "id": "k3yj4bgg",
