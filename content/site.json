@@ -317,7 +317,9 @@
     "italic": false,
     "textCase": "none",
     "tracking": 0,
-    "color": ""
+    "color": "",
+    "pg": 15,
+    "pgM": 15
    },
    "caption": {
     "font": "mono",
@@ -341,7 +343,9 @@
     "italic": false,
     "textCase": "none",
     "tracking": "",
-    "color": ""
+    "color": "",
+    "pg": 15,
+    "pgM": 15
    },
    "mono": {
     "font": "mono",
@@ -950,7 +954,7 @@
   },
   "seeV1": true,
   "cssTidyV1": true,
-  "pubDot": 1,
+  "pubDot": 2,
   "home": "mnu0sh01",
   "sets": {},
   "stack": [

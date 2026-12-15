@@ -1,4 +1,4 @@
-/* PUBLISHED mxnirott */
+/* PUBLISHED mxoi2wk3 */
 /* FONTS */
 @import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:ital,wght@0,400;1,400&family=Inter:ital,wght@0,400;1,400&display=swap");
 
@@ -27,6 +27,7 @@
 --bd-row: 50px;
 --bd-gap: 15px;
 --bd-indent: 50px;
+--bd-ipg: 0px;
 --bd-label: 100px;
 --bd-fs: 12px;
 --bd-lh: 20px;
@@ -186,10 +187,11 @@ min-width: 0;
 
 /* TEXT */
 .bd-text p + p {
-margin-top: var(--bd-lh);
+margin-top: var(--bd-pg, var(--bd-lh));
 }
+/* AN INDENT OF 0 KEEPS THE GAP BETWEEN PARAGRAPHS (--bd-ipg); A ROLE'S PARAGRAPH SPACING (--bd-pg) WINS */
 .bd-text.has-indent p + p {
-margin-top: 0;
+margin-top: var(--bd-pg, var(--bd-ipg, 0));
 text-indent: var(--bd-indent);
 }
 .bd-text.is-mono {
@@ -1438,6 +1440,7 @@ text-transform: none;
 letter-spacing: 0em;
 font-size: 12px;
 line-height: 20px;
+--bd-pg: 15px;
 }
 .bd-text.is-heading,
 .bd-text.is-large,
@@ -1451,6 +1454,7 @@ text-transform: none;
 letter-spacing: 0em;
 font-size: 20px;
 line-height: 25px;
+--bd-pg: 15px;
 }
 .bd-text.is-small,
 .bd-ptitle.is-small,
@@ -1463,6 +1467,7 @@ text-transform: none;
 letter-spacing: 0em;
 font-size: 12px;
 line-height: 18px;
+--bd-pg: initial;
 }
 .bd-text.is-caption,
 .bd-ptitle.is-caption,
@@ -1478,6 +1483,7 @@ text-transform: none;
 letter-spacing: 0em;
 font-size: 12px;
 line-height: 18px;
+--bd-pg: initial;
 }
 .bd-text.is-mono,
 .bd-ptitle.is-mono,
@@ -1491,6 +1497,7 @@ text-transform: uppercase;
 letter-spacing: 0.04em;
 font-size: 12px;
 line-height: 18px;
+--bd-pg: initial;
 }
 
 /* SCROLLBARS */
@@ -1763,9 +1770,6 @@ grid-column: span 4;
 --rowh: 220px;
 }
 .bd-e-piq7qvfb {
-font-size: 0px;
-}
-.bd-e-piq7qvfb {
 padding-bottom: 30px;
 }
 .bd-e-1w1wwgvu .bd-lib-item[data-k="3x413j9j"] {
@@ -1802,9 +1806,6 @@ grid-column: span 11;
 --rowh: 220px;
 }
 .bd-e-pieogqrk {
-font-size: 0px;
-}
-.bd-e-pieogqrk {
 padding-bottom: 30px;
 }
 
@@ -1821,9 +1822,6 @@ padding-bottom: 30px;
 --cols: 1;
 --gut: var(--bd-gap);
 --rowh: 220px;
-}
-.bd-e-pifgw1xd {
-font-size: 0px;
 }
 .bd-e-pifgw1xd {
 padding-bottom: 30px;
@@ -1844,9 +1842,6 @@ padding-bottom: 30px;
 --rowh: 220px;
 }
 .bd-e-pit5b76r {
-font-size: 0px;
-}
-.bd-e-pit5b76r {
 padding-bottom: 30px;
 }
 
@@ -1863,9 +1858,6 @@ padding-bottom: 30px;
 --cols: 1;
 --gut: var(--bd-gap);
 --rowh: 220px;
-}
-.bd-e-pixr287b {
-font-size: 0px;
 }
 .bd-e-pixr287b {
 padding-bottom: 30px;
@@ -1886,9 +1878,6 @@ padding-bottom: 30px;
 --rowh: 220px;
 }
 .bd-e-pizrqd5g {
-font-size: 0px;
-}
-.bd-e-pizrqd5g {
 padding-bottom: 30px;
 }
 
@@ -1905,9 +1894,6 @@ padding-bottom: 30px;
 --cols: 1;
 --gut: var(--bd-gap);
 --rowh: 220px;
-}
-.bd-e-pihbyuk2 {
-font-size: 0px;
 }
 .bd-e-pihbyuk2 {
 padding-bottom: 30px;
@@ -1932,9 +1918,6 @@ padding-bottom: 30px;
 --rowh: 220px;
 }
 .bd-e-pi5kqxmm {
-font-size: 0px;
-}
-.bd-e-pi5kqxmm {
 padding-bottom: 30px;
 }
 
@@ -1953,9 +1936,6 @@ padding-bottom: 30px;
 --rowh: 220px;
 }
 .bd-e-pi70vxwo {
-font-size: 0px;
-}
-.bd-e-pi70vxwo {
 padding-bottom: 30px;
 }
 
@@ -1972,9 +1952,6 @@ padding-bottom: 30px;
 --cols: 1;
 --gut: var(--bd-gap);
 --rowh: 220px;
-}
-.bd-e-pip5tfzr {
-font-size: 0px;
 }
 .bd-e-pip5tfzr {
 padding-bottom: 30px;
@@ -1999,9 +1976,6 @@ padding-bottom: 30px;
 --rowh: 220px;
 }
 .bd-e-pitud4lp {
-font-size: 0px;
-}
-.bd-e-pitud4lp {
 padding-bottom: 30px;
 }
 
@@ -2021,9 +1995,6 @@ padding-bottom: 30px;
 .bd-flow > .bd-e-xvv0md24 {
 --x: 0;
 --w: 11;
-}
-.bd-e-piicrcf1 {
-font-size: 0px;
 }
 .bd-e-piicrcf1 {
 padding-bottom: 30px;
@@ -2128,17 +2099,11 @@ padding-bottom: 25px;
 /* PAGE: HOW TO DESEED A WATERMELON FOR SAFE CONSUMPTION */
 
 .bd-e-pi1aasbj {
-font-size: 0px;
-}
-.bd-e-pi1aasbj {
 padding-bottom: 30px;
 }
 
 /* PAGE: MILITANT IMPROVISATION: THE MILITANT CULTURAL FRONT */
 
-.bd-e-pix5disw {
-font-size: 0px;
-}
 .bd-e-pix5disw {
 padding-bottom: 30px;
 }
@@ -2146,17 +2111,11 @@ padding-bottom: 30px;
 /* PAGE: THE MANY AND THE ONES */
 
 .bd-e-pi7p91dc {
-font-size: 0px;
-}
-.bd-e-pi7p91dc {
 padding-bottom: 30px;
 }
 
 /* PAGE: SOUTH, NORTH, PALESTINE */
 
-.bd-e-picgpa8c {
-font-size: 0px;
-}
 .bd-e-picgpa8c {
 padding-bottom: 30px;
 }
@@ -2164,17 +2123,11 @@ padding-bottom: 30px;
 /* PAGE: “ISRAEL’S” CO-OPTING OF INDIGENOUS STRUGGLE. */
 
 .bd-e-pifecdj2 {
-font-size: 0px;
-}
-.bd-e-pifecdj2 {
 padding-bottom: 30px;
 }
 
 /* PAGE: AL THAWABIT */
 
-.bd-e-pim8sb43 {
-font-size: 0px;
-}
 .bd-e-pim8sb43 {
 padding-bottom: 30px;
 }
@@ -3231,6 +3184,7 @@ transition-duration: 1ms;
 --bd-cols: 4;
 --bd-gap: 15px;
 --bd-indent: 0px;
+--bd-ipg: var(--bd-lh);
 --bd-label: 88px;
 --bd-fs: 12px;
 --bd-lh: 20px;
@@ -3293,6 +3247,7 @@ padding: 16px;
 .bd-list.is-body ul {
 font-size: 12px;
 line-height: 20px;
+--bd-pg: 15px;
 }
 .bd-text.is-heading,
 .bd-text.is-large,
@@ -3301,6 +3256,7 @@ line-height: 20px;
 .bd-list.is-heading ul {
 font-size: 20px;
 line-height: 25px;
+--bd-pg: 15px;
 }
 .bd-text.is-small,
 .bd-ptitle.is-small,
@@ -3308,6 +3264,7 @@ line-height: 25px;
 .bd-list.is-small ul {
 font-size: 12px;
 line-height: 18px;
+--bd-pg: initial;
 }
 .bd-text.is-caption,
 .bd-ptitle.is-caption,
@@ -3318,6 +3275,7 @@ line-height: 18px;
 .bd-list.is-caption ul {
 font-size: 12px;
 line-height: 18px;
+--bd-pg: initial;
 }
 .bd-text.is-mono,
 .bd-ptitle.is-mono,
@@ -3326,6 +3284,7 @@ line-height: 18px;
 .bd-list.is-mono ul {
 font-size: 12px;
 line-height: 18px;
+--bd-pg: initial;
 }
 /* MASTER */
 .bd-flow > .bd-text {
@@ -3476,9 +3435,6 @@ grid-column: span 2;
 --rowh: 140px;
 }
 .bd-e-piq7qvfb {
-font-size: 0px;
-}
-.bd-e-piq7qvfb {
 padding-bottom: 30px;
 }
 /* PAGE: FORBIDDEN FRUIT */
@@ -3506,9 +3462,6 @@ grid-column: span 4;
 --rowh: 140px;
 }
 .bd-e-pieogqrk {
-font-size: 0px;
-}
-.bd-e-pieogqrk {
 padding-bottom: 30px;
 }
 /* PAGE: ETERNITY OF SILENCE */
@@ -3524,9 +3477,6 @@ padding-bottom: 30px;
 --cols: 1;
 --gut: var(--bd-gap);
 --rowh: 140px;
-}
-.bd-e-pifgw1xd {
-font-size: 0px;
 }
 .bd-e-pifgw1xd {
 padding-bottom: 30px;
@@ -3546,9 +3496,6 @@ padding-bottom: 30px;
 --rowh: 140px;
 }
 .bd-e-pit5b76r {
-font-size: 0px;
-}
-.bd-e-pit5b76r {
 padding-bottom: 30px;
 }
 /* PAGE: QIBLA */
@@ -3564,9 +3511,6 @@ padding-bottom: 30px;
 --cols: 1;
 --gut: var(--bd-gap);
 --rowh: 140px;
-}
-.bd-e-pixr287b {
-font-size: 0px;
 }
 .bd-e-pixr287b {
 padding-bottom: 30px;
@@ -3586,9 +3530,6 @@ padding-bottom: 30px;
 --rowh: 140px;
 }
 .bd-e-pizrqd5g {
-font-size: 0px;
-}
-.bd-e-pizrqd5g {
 padding-bottom: 30px;
 }
 /* PAGE: WHITE SOCKS */
@@ -3604,9 +3545,6 @@ padding-bottom: 30px;
 --cols: 1;
 --gut: var(--bd-gap);
 --rowh: 140px;
-}
-.bd-e-pihbyuk2 {
-font-size: 0px;
 }
 .bd-e-pihbyuk2 {
 padding-bottom: 30px;
@@ -3630,9 +3568,6 @@ padding-bottom: 30px;
 --rowh: 140px;
 }
 .bd-e-pi5kqxmm {
-font-size: 0px;
-}
-.bd-e-pi5kqxmm {
 padding-bottom: 30px;
 }
 /* PAGE: COFFIN */
@@ -3650,9 +3585,6 @@ padding-bottom: 30px;
 --rowh: 140px;
 }
 .bd-e-pi70vxwo {
-font-size: 0px;
-}
-.bd-e-pi70vxwo {
 padding-bottom: 30px;
 }
 /* PAGE: THOBE */
@@ -3668,9 +3600,6 @@ padding-bottom: 30px;
 --cols: 1;
 --gut: var(--bd-gap);
 --rowh: 140px;
-}
-.bd-e-pip5tfzr {
-font-size: 0px;
 }
 .bd-e-pip5tfzr {
 padding-bottom: 30px;
@@ -3694,9 +3623,6 @@ padding-bottom: 30px;
 --rowh: 140px;
 }
 .bd-e-pitud4lp {
-font-size: 0px;
-}
-.bd-e-pitud4lp {
 padding-bottom: 30px;
 }
 /* PAGE: HIDING */
@@ -3715,9 +3641,6 @@ padding-bottom: 30px;
 .bd-flow > .bd-e-xvv0md24 {
 --x: 0;
 --w: 4;
-}
-.bd-e-piicrcf1 {
-font-size: 0px;
 }
 .bd-e-piicrcf1 {
 padding-bottom: 30px;
@@ -3814,48 +3737,30 @@ padding-bottom: 25px;
 /* PAGE: HOW TO DESEED A WATERMELON FOR SAFE CONSUMPTION */
 
 .bd-e-pi1aasbj {
-font-size: 0px;
-}
-.bd-e-pi1aasbj {
 padding-bottom: 30px;
 }
 /* PAGE: MILITANT IMPROVISATION: THE MILITANT CULTURAL FRONT */
 
-.bd-e-pix5disw {
-font-size: 0px;
-}
 .bd-e-pix5disw {
 padding-bottom: 30px;
 }
 /* PAGE: THE MANY AND THE ONES */
 
 .bd-e-pi7p91dc {
-font-size: 0px;
-}
-.bd-e-pi7p91dc {
 padding-bottom: 30px;
 }
 /* PAGE: SOUTH, NORTH, PALESTINE */
 
-.bd-e-picgpa8c {
-font-size: 0px;
-}
 .bd-e-picgpa8c {
 padding-bottom: 30px;
 }
 /* PAGE: “ISRAEL’S” CO-OPTING OF INDIGENOUS STRUGGLE. */
 
 .bd-e-pifecdj2 {
-font-size: 0px;
-}
-.bd-e-pifecdj2 {
 padding-bottom: 30px;
 }
 /* PAGE: AL THAWABIT */
 
-.bd-e-pim8sb43 {
-font-size: 0px;
-}
 .bd-e-pim8sb43 {
 padding-bottom: 30px;
 }
