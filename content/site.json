@@ -387,10 +387,10 @@
     "line": "0"
    },
    "posts": {
-    "titleStyle": "body",
-    "titleSize": 12,
+    "titleStyle": "heading",
+    "titleSize": "",
     "titleSizeM": "",
-    "titleLh": 18,
+    "titleLh": "",
     "titleLhM": "",
     "metaStyle": "small",
     "metaSize": 10,
