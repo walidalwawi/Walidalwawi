@@ -1,4 +1,4 @@
-/* PUBLISHED mxp80yf8 */
+/* PUBLISHED mxtfdtvj */
 /* FONTS */
 @import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:ital,wght@0,400;1,400&family=Inter:ital,wght@0,400;1,400&display=swap");
 
@@ -31,8 +31,8 @@
 --bd-label: 100px;
 --bd-fs: 12px;
 --bd-lh: 20px;
---bd-ms: 12px;
---bd-ml: 18px;
+--bd-ms: 11px;
+--bd-ml: 17px;
 --bd-ls: 20px;
 --bd-ll: 25px;
 --bd-space: 45px;
@@ -1506,11 +1506,12 @@ text-transform: none;
 letter-spacing: 0em;
 font-size: 12px;
 line-height: 20px;
---bd-pg: 15px;
+--bd-pg: 20px;
 }
 .bd-text.is-heading,
 .bd-text.is-large,
 .bd-ptitle.is-heading,
+.bd-head.is-post,
 .bd-ts-heading,
 .bd-list.is-heading ul {
 font-family: var(--bd-mono);
@@ -1520,7 +1521,7 @@ text-transform: none;
 letter-spacing: 0em;
 font-size: 20px;
 line-height: 25px;
---bd-pg: 15px;
+--bd-pg: 25px;
 }
 .bd-text.is-small,
 .bd-ptitle.is-small,
@@ -1543,9 +1544,9 @@ font-weight: 400;
 font-style: normal;
 text-transform: none;
 letter-spacing: 0em;
-font-size: 12px;
-line-height: 18px;
---bd-pg: initial;
+font-size: 11px;
+line-height: 17px;
+--bd-pg: 17px;
 }
 
 /* SCROLLBARS */
@@ -1774,6 +1775,11 @@ text-decoration-line: underline;
 text-decoration-style: solid;
 text-decoration-thickness: 1px;
 text-underline-offset: 2px;
+}
+.bd-site .bd-sheetmenu {
+--bd-lk-th: 1px;
+--bd-lk-gap: 2px;
+--bd-lk-st: solid;
 }
 
 /* COLUMNS */
@@ -2062,10 +2068,6 @@ padding-bottom: 30px;
 .bd-site .bd-e-blgart01el > .bd-post:not(.is-featured) {
 grid-column: span 3;
 }
-.bd-e-blgart01el .bd-post:not(.is-featured) .bd-post-t {
-font-size: 12px;
-line-height: 18px;
-}
 .bd-e-blgart01el .bd-post-m,
 .bd-e-blgart01el .bd-post-d {
 font-size: 10px;
@@ -2097,10 +2099,6 @@ grid-template-columns: repeat(12, minmax(0, 1fr));
 }
 .bd-site .bd-e-blgcom01el > .bd-post:not(.is-featured) {
 grid-column: span 4;
-}
-.bd-e-blgcom01el .bd-post:not(.is-featured) .bd-post-t {
-font-size: 12px;
-line-height: 18px;
 }
 .bd-e-blgcom01el .bd-post-m,
 .bd-e-blgcom01el .bd-post-d {
@@ -2250,6 +2248,10 @@ overflow-y: auto;
 -webkit-overflow-scrolling: touch;
 overscroll-behavior: none;
 background: var(--bd-page);
+}
+.bd-ly:not(.is-v-post) .bd-ly-content {
+overflow: hidden;
+pointer-events: none;
 }
 .bd-ly-art {
 display: none;
@@ -2963,6 +2965,16 @@ visibility: hidden;
 .bd-ly-a.is-current .bd-ly-mk {
 visibility: visible;
 }
+.bd-sheetmenu.is-mk-line .bd-ly-mk {
+display: none;
+}
+.bd-site .bd-sheetmenu.is-mk-line a.bd-ly-a.is-current .bd-ly-t,
+.bd-sheetmenu.is-mk-line a.bd-ly-a.is-current .bd-ly-t {
+text-decoration-line: underline;
+text-decoration-style: var(--bd-lk-st, solid);
+text-decoration-thickness: var(--bd-lk-th, 1px);
+text-underline-offset: var(--bd-lk-gap, 3px);
+}
 .bd-ly-art[data-parent] {
 min-height: 100%;
 background: var(--bd-page);
@@ -3245,10 +3257,10 @@ transition-duration: 1ms;
 --bd-label: 88px;
 --bd-fs: 12px;
 --bd-lh: 20px;
---bd-ms: 12px;
---bd-ml: 18px;
---bd-ls: 20px;
---bd-ll: 25px;
+--bd-ms: 11px;
+--bd-ml: 17px;
+--bd-ls: 12px;
+--bd-ll: 20px;
 --bd-space: 45px;
 --bd-head-x: 1;
 --bd-head-space: 16px;
@@ -3304,16 +3316,17 @@ padding: 16px;
 .bd-list.is-body ul {
 font-size: 12px;
 line-height: 20px;
---bd-pg: 15px;
+--bd-pg: 20px;
 }
 .bd-text.is-heading,
 .bd-text.is-large,
 .bd-ptitle.is-heading,
+.bd-head.is-post,
 .bd-ts-heading,
 .bd-list.is-heading ul {
-font-size: 20px;
-line-height: 25px;
---bd-pg: 15px;
+font-size: 12px;
+line-height: 20px;
+--bd-pg: 20px;
 }
 .bd-text.is-small,
 .bd-ptitle.is-small,
@@ -3331,9 +3344,9 @@ line-height: 25px;
 .bd-ts-mono,
 .bd-notes,
 .bd-list.is-mono ul {
-font-size: 12px;
-line-height: 18px;
---bd-pg: initial;
+font-size: 11px;
+line-height: 17px;
+--bd-pg: 17px;
 }
 /* MASTER */
 .bd-flow > .bd-text {
@@ -3706,10 +3719,6 @@ padding-bottom: 30px;
 .bd-site .bd-e-blgart01el > .bd-post:not(.is-featured) {
 grid-column: span 4;
 }
-.bd-e-blgart01el .bd-post:not(.is-featured) .bd-post-t {
-font-size: 12px;
-line-height: 18px;
-}
 .bd-e-blgart01el .bd-post-m,
 .bd-e-blgart01el .bd-post-d {
 font-size: 10px;
@@ -3729,10 +3738,6 @@ grid-template-columns: repeat(4, minmax(0, 1fr));
 }
 .bd-site .bd-e-blgcom01el > .bd-post:not(.is-featured) {
 grid-column: span 4;
-}
-.bd-e-blgcom01el .bd-post:not(.is-featured) .bd-post-t {
-font-size: 12px;
-line-height: 18px;
 }
 .bd-e-blgcom01el .bd-post-m,
 .bd-e-blgcom01el .bd-post-d {
