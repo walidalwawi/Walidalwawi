@@ -1,4 +1,4 @@
-/* PUBLISHED myafus6h */
+/* PUBLISHED myag0khq */
 /* FONTS */
 @import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:ital,wght@0,400;1,400&family=Inter:ital,wght@0,400;1,400&display=swap");
 
@@ -4439,6 +4439,13 @@ width: calc(15vw - 24px);
 .bd-pg-pp-holz .bd-rail {
 width: calc(15vw - 24px);
 }
+}
+
+.bd-rail button.is-top span {
+transition: opacity 200ms;
+}
+.bd-rail button.is-top:not(.is-show) span {
+opacity: 0;
 }
 
 @media (max-width: 600px) {

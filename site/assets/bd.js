@@ -934,12 +934,12 @@ var rlB = function () { return [].slice.call(rail.querySelectorAll("button:not(.
 var rlMax = function () { return Math.max(0, document.documentElement.scrollHeight - window.innerHeight); };
 var rlTop = function (b) { var c = b.getAttribute("data-to"), n = c && root.querySelector("." + c); return n ? Math.max(0, Math.min(rlMax(), n.getBoundingClientRect().top + window.scrollY - 48)) : 0; };
 var rlOn = null, rlRaf = 0;
-var rlMark = function (b) { if (b === rlOn && b.classList.contains("is-on")) return; if (rlOn) { rlOn.classList.remove("is-on"); rlOn.removeAttribute("aria-current"); } rlOn = b; if (b) { b.classList.add("is-on"); b.setAttribute("aria-current", "true"); } };
+var rlMark = function (b) { var tp = rail && rail.querySelector("button.is-top"), lb = tp && tp.previousElementSibling; if (tp) tp.classList.toggle("is-show", b === tp || b === lb); if (b === rlOn && b.classList.contains("is-on")) return; if (rlOn) { rlOn.classList.remove("is-on"); rlOn.removeAttribute("aria-current"); } rlOn = b; if (b) { b.classList.add("is-on"); b.setAttribute("aria-current", "true"); } };
 var rlSync = function () { rlRaf = 0; if (rlD && rlD.moved) return; rail = root.querySelector(".bd-rail"); if (!rail) return; var L = rlB(), y = window.scrollY, at = L[0]; if (!L.length) return; if (rlMax() - y < 2 && y > 0) at = L[L.length - 1]; else L.forEach(function (b) { if (rlTop(b) <= y + Math.min(y, window.innerHeight * 0.3)) at = b; }); rlMark(rlGo || at); };
 var rlD = null, rlGo = null, rlT = 0, rlS = 0;
 var rlTo = function (b) {
 rlGo = b; rlMark(b);
-clearTimeout(rlS); rlS = setTimeout(function () { rlGo = null; }, 1200);
+clearTimeout(rlS); rlS = setTimeout(function () { rlGo = null; rlSync(); }, 1200);
 window.scrollTo({ top: rlTop(b), behavior: window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
 };
 var rlAt = function (y) { var L = rlB(), c = L.map(function (b) { var r = b.getBoundingClientRect(); return r.top + r.height / 2; }), i = 0; while (i < L.length - 1 && y > c[i + 1]) i++; var f = i < L.length - 1 ? Math.max(0, Math.min(1, (y - c[i]) / (c[i + 1] - c[i]))) : 0; return { b: L[f > 0.5 ? i + 1 : i], y: f ? rlD.tops[i] + (rlD.tops[i + 1] - rlD.tops[i]) * f : rlD.tops[i] }; };
