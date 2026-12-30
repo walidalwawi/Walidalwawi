@@ -1,4 +1,4 @@
-/* PUBLISHED myady96a */
+/* PUBLISHED myae4clp */
 /* FONTS */
 @import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:ital,wght@0,400;1,400&family=Inter:ital,wght@0,400;1,400&display=swap");
 
@@ -2415,8 +2415,11 @@ background: transparent;
 --gut: var(--bd-gap);
 --rowh: undefinedpx;
 }
-.bd-e-u20017c1 .bd-i-g05089a7 {
---r: 1.511;
+.bd-e-u20017c1 .bd-i-eqk7mj9p {
+--r: 0.682;
+}
+.bd-e-u20017c1 .bd-i-r5np02gg {
+--r: 1;
 }
 .bd-site .bd-e-u496c9ac .bd-gi {
 display: grid;
@@ -4623,7 +4626,7 @@ overscroll-behavior-x: contain;
 scrollbar-width: none;
 }
 .bd-site .bd-pg-pp-samt .bd-el.bd-e-u20017c1.bd-gallery .bd-gi > figure {
-flex: 0 0 100% !important;
+flex: 0 0 calc((100% - var(--bd-gap)) / 2) !important;
 width: auto !important;
 min-width: 0;
 margin: 0;
@@ -4632,6 +4635,9 @@ margin: 0;
 width: 100% !important;
 max-width: 100% !important;
 height: auto !important;
+aspect-ratio: 1.0000 !important;
+object-fit: cover !important;
+object-position: 50% 0 !important;
 }
 .bd-site .bd-pg-pp-samt .bd-el.bd-e-u496c9ac.bd-gallery .bd-gi {
 display: flex !important;
