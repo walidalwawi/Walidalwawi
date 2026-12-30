@@ -932,7 +932,7 @@
   },
   "seeV1": true,
   "cssTidyV1": true,
-  "pubDot": 1,
+  "pubDot": 2,
   "home": "mnu0sh01",
   "sets": {},
   "stack": [
@@ -10066,8 +10066,8 @@
      }
     },
     {
-     "id": "u804062a",
-     "type": "image",
+     "id": "uc8b18f2",
+     "type": "gallery",
      "col": 1,
      "d": {
       "x": 0,
@@ -10077,14 +10077,54 @@
      },
      "m": null,
      "props": {
-      "assetId": "live",
-      "file": "pp-dar-use-plaque.webp",
-      "w": 2000,
-      "h": 1500,
-      "alt": "The plaque at the entrance",
-      "fit": "",
+      "layout": "strip",
+      "cols": 2,
+      "colsM": 1,
+      "ratio": "4/3",
+      "items": [
+       {
+        "assetId": "live",
+        "file": "pp-dar-row-plaque-1.webp",
+        "w": 1600,
+        "h": 1200,
+        "alt": "The plaque at the entrance",
+        "id": "gp1dar",
+        "caption": ""
+       },
+       {
+        "assetId": "live",
+        "file": "pp-dar-row-plaque-2.webp",
+        "w": 1200,
+        "h": 1600,
+        "alt": "The plaque from the side",
+        "id": "gp2dar",
+        "caption": ""
+       },
+       {
+        "assetId": "live",
+        "file": "pp-dar-row-plaque-3.webp",
+        "w": 1351,
+        "h": 1013,
+        "alt": "The name in bronze",
+        "id": "gp3dar",
+        "caption": ""
+       },
+       {
+        "assetId": "live",
+        "file": "pp-dar-row-plaque-4.webp",
+        "w": 948,
+        "h": 614,
+        "alt": "For art and research",
+        "id": "gp4dar",
+        "caption": ""
+       }
+      ],
+      "captions": false,
       "zoom": true,
-      "caption": ""
+      "nav": "arrows",
+      "counter": false,
+      "auto": 0,
+      "transition": "fade"
      },
      "own": {
       "x": 0,
@@ -10139,8 +10179,8 @@
      }
     },
     {
-     "id": "ub3ffc31",
-     "type": "image",
+     "id": "u233988d",
+     "type": "gallery",
      "col": 1,
      "d": {
       "x": 0,
@@ -10150,42 +10190,63 @@
      },
      "m": null,
      "props": {
-      "assetId": "live",
-      "file": "pp-dar-use-car.webp",
-      "w": 2000,
-      "h": 1498,
-      "alt": "The car in the garden",
-      "fit": "",
+      "layout": "strip",
+      "cols": 2,
+      "colsM": 1,
+      "ratio": "4/3",
+      "items": [
+       {
+        "assetId": "live",
+        "file": "pp-dar-row-car-1.webp",
+        "w": 708,
+        "h": 493,
+        "alt": "Spraying the car green",
+        "id": "gc1dar",
+        "caption": ""
+       },
+       {
+        "assetId": "live",
+        "file": "pp-dar-row-car-2.webp",
+        "w": 779,
+        "h": 493,
+        "alt": "The windscreen covered for painting",
+        "id": "gc2dar",
+        "caption": ""
+       },
+       {
+        "assetId": "live",
+        "file": "pp-dar-row-car-3.webp",
+        "w": 1600,
+        "h": 1067,
+        "alt": "The finished car with its painters",
+        "id": "gc3dar",
+        "caption": ""
+       },
+       {
+        "assetId": "live",
+        "file": "pp-dar-row-car-4.webp",
+        "w": 677,
+        "h": 452,
+        "alt": "The logo stencilled on the door",
+        "id": "gc4dar",
+        "caption": ""
+       },
+       {
+        "assetId": "live",
+        "file": "pp-dar-row-car-5.webp",
+        "w": 2000,
+        "h": 1498,
+        "alt": "The car in the garden today",
+        "id": "gc5dar",
+        "caption": ""
+       }
+      ],
+      "captions": false,
       "zoom": true,
-      "caption": ""
-     },
-     "own": {
-      "x": 0,
-      "w": 12,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
-     "id": "u289b11b",
-     "type": "image",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 260,
-      "w": 12,
-      "h": 8
-     },
-     "m": null,
-     "props": {
-      "assetId": "live",
-      "file": "pp-dar-use-car-film.webp",
-      "w": 1416,
-      "h": 499,
-      "alt": "The car being painted, from the film",
-      "fit": "",
-      "zoom": true,
-      "caption": ""
+      "nav": "arrows",
+      "counter": false,
+      "auto": 0,
+      "transition": "fade"
      },
      "own": {
       "x": 0,
@@ -10200,7 +10261,7 @@
      "col": 1,
      "d": {
       "x": 0,
-      "y": 270,
+      "y": 260,
       "w": 12,
       "h": 8
      },
@@ -10224,7 +10285,7 @@
      "col": 1,
      "d": {
       "x": 0,
-      "y": 280,
+      "y": 270,
       "w": 12,
       "h": 4
      },
@@ -10243,7 +10304,7 @@
      "col": 1,
      "d": {
       "x": 0,
-      "y": 290,
+      "y": 280,
       "w": 12,
       "h": 8
      },
@@ -10269,7 +10330,7 @@
      "col": 1,
      "d": {
       "x": 0,
-      "y": 300,
+      "y": 290,
       "w": 12,
       "h": 8
      },
@@ -10297,7 +10358,7 @@
      "col": 1,
      "d": {
       "x": 0,
-      "y": 310,
+      "y": 300,
       "w": 12,
       "h": 4
      },
@@ -10316,7 +10377,7 @@
      "col": 1,
      "d": {
       "x": 0,
-      "y": 320,
+      "y": 310,
       "w": 12,
       "h": 8
      },
@@ -10342,7 +10403,7 @@
      "col": 1,
      "d": {
       "x": 0,
-      "y": 330,
+      "y": 320,
       "w": 12,
       "h": 8
      },
@@ -10392,7 +10453,7 @@
      "col": 1,
      "d": {
       "x": 0,
-      "y": 340,
+      "y": 330,
       "w": 12,
       "h": 4
      },
@@ -10411,7 +10472,7 @@
      "col": 1,
      "d": {
       "x": 0,
-      "y": 350,
+      "y": 340,
       "w": 12,
       "h": 8
      },
@@ -10437,7 +10498,7 @@
      "col": 1,
      "d": {
       "x": 0,
-      "y": 360,
+      "y": 350,
       "w": 12,
       "h": 8
      },
@@ -10465,7 +10526,7 @@
      "col": 1,
      "d": {
       "x": 0,
-      "y": 370,
+      "y": 360,
       "w": 12,
       "h": 4
      },
@@ -10484,7 +10545,7 @@
      "col": 1,
      "d": {
       "x": 0,
-      "y": 380,
+      "y": 370,
       "w": 12,
       "h": 8
      },
@@ -10510,7 +10571,7 @@
      "col": 1,
      "d": {
       "x": 0,
-      "y": 390,
+      "y": 380,
       "w": 12,
       "h": 8
      },
@@ -10538,7 +10599,7 @@
      "col": 1,
      "d": {
       "x": 0,
-      "y": 400,
+      "y": 390,
       "w": 12,
       "h": 8
      },
@@ -10606,7 +10667,7 @@
      "col": 1,
      "d": {
       "x": 0,
-      "y": 410,
+      "y": 400,
       "w": 12,
       "h": 8
      },
@@ -10630,7 +10691,7 @@
      "col": 1,
      "d": {
       "x": 0,
-      "y": 420,
+      "y": 410,
       "w": 12,
       "h": 8
      },
@@ -10654,7 +10715,7 @@
      "col": 1,
      "d": {
       "x": 0,
-      "y": 430,
+      "y": 420,
       "w": 12,
       "h": 8
      },
