@@ -1,4 +1,4 @@
-/* PUBLISHED myae6le6 */
+/* PUBLISHED myaeexaq */
 /* FONTS */
 @import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:ital,wght@0,400;1,400&family=Inter:ital,wght@0,400;1,400&display=swap");
 
@@ -4518,6 +4518,24 @@ width: 100% !important;
 max-width: 100% !important;
 height: auto !important;
 }
+.bd-site .bd-pg-pp .bd-list li + li {
+margin-top: 14px;
+}
+.bd-site .bd-pg-pp .bd-list li {
+grid-template-columns: 88px minmax(0, 1fr);
+}
+.bd-site .bd-pg-pp .bd-list.bd-e-u33a57e9 li {
+grid-template-columns: minmax(0, 1fr);
+}
+.bd-site .bd-pg-pp .bd-list.bd-e-u33a57e9 li > span:first-child {
+display: none;
+}
+.bd-site .bd-pg-pp .bd-list.bd-e-u54f47f8 li {
+grid-template-columns: minmax(0, 1fr);
+}
+.bd-site .bd-pg-pp .bd-list.bd-e-u54f47f8 li > span:first-child {
+display: none;
+}
 .bd-site .bd-pg-pp .bd-flow > .bd-el.bd-el + .bd-el {
 margin-top: var(--bd-space);
 }
@@ -4921,6 +4939,9 @@ height: auto !important;
 aspect-ratio: 0.5269 !important;
 object-fit: cover !important;
 object-position: 50% 0 !important;
+}
+.bd-site .bd-pg-pp-body-dept .bd-list li + li {
+margin-top: 14px;
 }
 .bd-site .bd-pg-pp-body-dept .bd-flow > .bd-el.bd-el + .bd-el {
 margin-top: var(--bd-space);
