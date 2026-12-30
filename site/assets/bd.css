@@ -1,4 +1,4 @@
-/* PUBLISHED myacies9 */
+/* PUBLISHED myacne2n */
 /* FONTS */
 @import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:ital,wght@0,400;1,400&family=Inter:ital,wght@0,400;1,400&display=swap");
 
@@ -4926,6 +4926,9 @@ height: auto !important;
 aspect-ratio: 0.5269 !important;
 object-fit: cover !important;
 object-position: 50% 0 !important;
+}
+.bd-site .bd-pg-pp-body-dept .bd-list li + li {
+margin-top: 14px;
 }
 .bd-site .bd-pg-pp-body-dept .bd-flow > .bd-el.bd-el + .bd-el {
 margin-top: var(--bd-space);
