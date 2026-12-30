@@ -932,7 +932,7 @@
   },
   "seeV1": true,
   "cssTidyV1": true,
-  "pubDot": 1,
+  "pubDot": 2,
   "home": "mnu0sh01",
   "sets": {},
   "stack": [
@@ -5797,7 +5797,8 @@
       "nav": "arrows",
       "counter": false,
       "auto": 0,
-      "transition": "fade"
+      "transition": "fade",
+      "lead": "x7vy1lfg"
      },
      "own": {
       "x": 0,
