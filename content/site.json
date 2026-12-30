@@ -932,7 +932,7 @@
   },
   "seeV1": true,
   "cssTidyV1": true,
-  "pubDot": 1,
+  "pubDot": 2,
   "home": "mnu0sh01",
   "sets": {},
   "stack": [
@@ -5754,23 +5754,11 @@
      },
      "m": null,
      "props": {
-      "layout": "fill",
-      "cols": 1,
+      "layout": "grid",
+      "cols": 2,
       "colsM": 1,
       "ratio": "auto",
       "items": [
-       {
-        "id": "eqk7mj9p",
-        "assetId": "live",
-        "file": "img-5145.png",
-        "alt": "IMG 5145",
-        "caption": "",
-        "w": 1773,
-        "h": 2599,
-        "fx": 8,
-        "fy": 6,
-        "fw": 32
-       },
        {
         "id": "r5np02gg",
         "assetId": "live",
@@ -5781,6 +5769,18 @@
         "h": 1772,
         "fx": 8,
         "fy": 6,
+        "fw": 32
+       },
+       {
+        "id": "x7vy1lfg",
+        "assetId": "live",
+        "file": "aeb94d50-958b-4025-9c84-afad110c7113.jpeg",
+        "alt": "AEB94D50 958B 4025 9C84 AFAD110C7113",
+        "caption": "",
+        "w": 750,
+        "h": 1334,
+        "fx": 16,
+        "fy": 12,
         "fw": 32
        }
       ],

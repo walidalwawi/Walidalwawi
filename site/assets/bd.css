@@ -1,4 +1,4 @@
-/* PUBLISHED myae4clp */
+/* PUBLISHED myae6le6 */
 /* FONTS */
 @import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:ital,wght@0,400;1,400&family=Inter:ital,wght@0,400;1,400&display=swap");
 
@@ -2410,16 +2410,17 @@ background: transparent;
 --x: 0;
 --w: 12;
 }
+.bd-site .bd-e-u20017c1 .bd-gi {
+grid-template-columns: repeat(12, minmax(0, 1fr));
+}
+.bd-site .bd-e-u20017c1 .bd-gi > figure {
+grid-column: span 6;
+}
 .bd-e-u20017c1 .bd-gi {
---cols: 1;
+--cols: 2;
 --gut: var(--bd-gap);
 --rowh: undefinedpx;
-}
-.bd-e-u20017c1 .bd-i-eqk7mj9p {
---r: 0.682;
-}
-.bd-e-u20017c1 .bd-i-r5np02gg {
---r: 1;
+align-items: undefined;
 }
 .bd-site .bd-e-u496c9ac .bd-gi {
 display: grid;
@@ -6324,6 +6325,12 @@ grid-template-columns: repeat(4, minmax(0, 1fr));
 .bd-flow > .bd-e-u4299145 {
 --x: 0;
 --w: 4;
+}
+.bd-site .bd-e-u20017c1 .bd-gi {
+grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.bd-site .bd-e-u20017c1 .bd-gi > figure {
+grid-column: span 4;
 }
 .bd-e-u20017c1 .bd-gi {
 --cols: 1;
