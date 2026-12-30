@@ -932,7 +932,7 @@
   },
   "seeV1": true,
   "cssTidyV1": true,
-  "pubDot": 2,
+  "pubDot": 0,
   "home": "mnu0sh01",
   "sets": {},
   "stack": [
@@ -6484,14 +6484,14 @@
     "gutterM": 20
    },
    "header": true,
+   "titleAt": "top",
    "cover": {
     "assetId": "live",
-    "file": "pp-cover-samt.webp",
-    "w": 898,
-    "h": 1200,
+    "file": "card-pp-samt-img-5156.png",
+    "w": 1773,
+    "h": 1772,
     "alt": "Samt"
-   },
-   "titleAt": "top"
+   }
   },
   "pp-body-dept": {
    "css": "",
