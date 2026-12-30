@@ -10,3 +10,11 @@
 /images/*
   Access-Control-Allow-Origin: *
   Cache-Control: public, max-age=86400
+/pp
+  X-Robots-Tag: noindex, nofollow
+/pp-*
+  X-Robots-Tag: noindex, nofollow
+/files/pp-*
+  X-Robots-Tag: noindex, nofollow
+/images/pp-*
+  X-Robots-Tag: noindex, nofollow

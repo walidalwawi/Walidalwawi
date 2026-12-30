@@ -932,7 +932,7 @@
   },
   "seeV1": true,
   "cssTidyV1": true,
-  "pubDot": 2,
+  "pubDot": 0,
   "home": "mnu0sh01",
   "sets": {},
   "stack": [
@@ -990,7 +990,16 @@
   "cgpa8ceq",
   "fecdj2r3",
   "m8sb43uz",
-  "wt3x1lay"
+  "wt3x1lay",
+  "pp",
+  "pp-other",
+  "pp-samt",
+  "pp-body-dept",
+  "pp-sheet-system",
+  "pp-teng",
+  "pp-dar-jacir",
+  "pp-holz",
+  "pp-bold"
  ],
  "pages": {
   "fecdj2r3": {
@@ -4869,6 +4878,6233 @@
     "gutterM": 24
    },
    "blog": false
+  },
+  "pp": {
+   "css": "",
+   "desc": "",
+   "els": [
+    {
+     "id": "u9ca64a6",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 0,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p>Practical Practice is Walid Al Wawi's portfolio of art direction, design and cultural experience. The same idea is carried through every part of a project: the mark, the room, the performance and the website.</p><p>All images, projects and names on this page are confidential and intended solely for the recipient of this page link.</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "body"
+     },
+     "own": {
+      "x": 0,
+      "w": 8,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u89a6037",
+     "type": "spacer",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 10,
+      "w": 12,
+      "h": 4
+     },
+     "m": null,
+     "props": {},
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u7714999",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 20,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p><a href=\"/files/pp-walid-al-wawi-resume.pdf\">Resume (PDF)</a></p><p><a href=\"https://walidalwawi.com\">www.walidalwawi.com</a></p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "body"
+     },
+     "own": {
+      "x": 0,
+      "w": 8,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u784e409",
+     "type": "spacer",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 30,
+      "w": 12,
+      "h": 4
+     },
+     "m": null,
+     "props": {},
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u23005b4",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 40,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p>Ongoing</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "heading"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "ucfd0cad",
+     "type": "posts",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 50,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "blog": "pp",
+      "layout": "grid",
+      "cols": 3,
+      "colsM": 2,
+      "rowGap": 30,
+      "rowGapM": 24,
+      "sort": "order",
+      "limit": "",
+      "featured": "none",
+      "fLayout": "side",
+      "fTitleStyle": "",
+      "showImage": true,
+      "showTitle": true,
+      "showDate": false,
+      "showMeta": false,
+      "showExcerpt": true,
+      "cardBg": "",
+      "cardPadM": 0,
+      "titleStyle": "body",
+      "titleSize": "",
+      "titleLh": "",
+      "metaStyle": "small",
+      "metaSize": "",
+      "metaLh": "",
+      "metaGap": "",
+      "hover": "dim",
+      "titleSizeM": "",
+      "titleLhM": "",
+      "metaSizeM": "",
+      "metaLhM": "",
+      "zine": "",
+      "staple": "",
+      "pageBg": "",
+      "paperAlpha": "",
+      "paperPad": "",
+      "paperPadM": "",
+      "paperInset": "",
+      "paperTilt": "",
+      "slideDir": "",
+      "slideHover": "",
+      "slideTap": "",
+      "imgBlur": "",
+      "imgTone": "",
+      "imagePos": "",
+      "ratio": "3/4",
+      "imgGap": 12,
+      "cardPad": 0,
+      "minH": 0,
+      "look": "plain",
+      "paperBg": "",
+      "paperInk": "",
+      "paperFrost": "",
+      "paperLine": "",
+      "textPos": "",
+      "imgBlend": "normal",
+      "imgBackdrop": ""
+     },
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u611a404",
+     "type": "spacer",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 60,
+      "w": 12,
+      "h": 4
+     },
+     "m": null,
+     "props": {},
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u4e430c6",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 70,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p>Other</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "heading"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "uab94d11",
+     "type": "posts",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 80,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "blog": "pp-other",
+      "layout": "grid",
+      "cols": 3,
+      "colsM": 2,
+      "rowGap": 30,
+      "rowGapM": 24,
+      "sort": "order",
+      "limit": "",
+      "featured": "none",
+      "fLayout": "side",
+      "fTitleStyle": "",
+      "showImage": true,
+      "showTitle": true,
+      "showDate": false,
+      "showMeta": false,
+      "showExcerpt": true,
+      "cardBg": "",
+      "cardPadM": 0,
+      "titleStyle": "body",
+      "titleSize": "",
+      "titleLh": "",
+      "metaStyle": "small",
+      "metaSize": "",
+      "metaLh": "",
+      "metaGap": "",
+      "hover": "dim",
+      "titleSizeM": "",
+      "titleLhM": "",
+      "metaSizeM": "",
+      "metaLhM": "",
+      "zine": "",
+      "staple": "",
+      "pageBg": "",
+      "paperAlpha": "",
+      "paperPad": "",
+      "paperPadM": "",
+      "paperInset": "",
+      "paperTilt": "",
+      "slideDir": "",
+      "slideHover": "",
+      "slideTap": "",
+      "imgBlur": "",
+      "imgTone": "",
+      "imagePos": "",
+      "ratio": "3/4",
+      "imgGap": 12,
+      "cardPad": 0,
+      "minH": 0,
+      "look": "plain",
+      "paperBg": "",
+      "paperInk": "",
+      "paperFrost": "",
+      "paperLine": "",
+      "textPos": "",
+      "imgBlend": "normal",
+      "imgBackdrop": ""
+     },
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "ufde4b86",
+     "type": "spacer",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 90,
+      "w": 12,
+      "h": 4
+     },
+     "m": null,
+     "props": {},
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u4ee5ab3",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 100,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p>Resume</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "heading"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u04db369",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 110,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p>Palestinian artist, designer and art director in Dubai, with more than ten years across art, design and exhibitions. I direct cultural experiences whole: the idea, the space, the image, and the system that runs them.</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "body"
+     },
+     "own": {
+      "x": 0,
+      "w": 8,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "ube1122e",
+     "type": "spacer",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 120,
+      "w": 12,
+      "h": 4
+     },
+     "m": null,
+     "props": {},
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u8e372a2",
+     "type": "list",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 130,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "heading": "Direction and curation",
+      "rows": [
+       [
+        "2017 on",
+        "Samt for Art and Research. Founding director. Exhibitions, programmes, journal and library."
+       ],
+       [
+        "2022 on",
+        "Samt Alternative Art School. Founder"
+       ],
+       [
+        "2019",
+        "Qala 0.8900, Darat al Funun, Amman. Curator"
+       ]
+      ]
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u33a57e9",
+     "type": "list",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 140,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "heading": "Experience and events",
+      "rows": [
+       [
+        "",
+        "THE ONE Club. Brand identity and guest experience for the venue"
+       ],
+       [
+        "",
+        "Museum of Candy, Dubai. Experience design"
+       ],
+       [
+        "",
+        "Dubai Fashion Week, DFYN x VY. Design collaboration"
+       ]
+      ]
+     },
+     "own": {
+      "x": 6,
+      "w": 6,
+      "xm": 0,
+      "wm": 4,
+      "beside": true
+     }
+    },
+    {
+     "id": "u94b7e08",
+     "type": "spacer",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 150,
+      "w": 12,
+      "h": 4
+     },
+     "m": null,
+     "props": {},
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u2052173",
+     "type": "list",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 160,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "heading": "Design",
+      "rows": [
+       [
+        "2026",
+        "Body Dept. Identity, film, website and booking system"
+       ],
+       [
+        "2026",
+        "Sheet system. Website engine and editor behind three sites"
+       ],
+       [
+        "2019",
+        "Reem Kelani, Why Do I Love Her? Promotional video"
+       ],
+       [
+        "2016",
+        "Holz. Identity"
+       ],
+       [
+        "2009",
+        "Kevin Abdulrahman, THE BOOK on What Ever You’re Into. Creative design"
+       ],
+       [
+        "",
+        "Dar Yusuf Nasri Jacir, art and cultural museum, Bethlehem. Identity and website"
+       ],
+       [
+        "",
+        "Téng, night club. Identity and motion"
+       ],
+       [
+        "",
+        "BOLD Bespoke Design. Identity"
+       ]
+      ]
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u54f47f8",
+     "type": "list",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 170,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "heading": "Skills",
+      "rows": [
+       [
+        "",
+        "Art direction, brand identity, visual storytelling, experience design, exhibition curation, artist mentorship, typography, video, installation"
+       ]
+      ]
+     },
+     "own": {
+      "x": 6,
+      "w": 6,
+      "xm": 0,
+      "wm": 4,
+      "beside": true
+     }
+    },
+    {
+     "id": "u744728c",
+     "type": "spacer",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 180,
+      "w": 12,
+      "h": 4
+     },
+     "m": null,
+     "props": {},
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u0e4cbdf",
+     "type": "list",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 190,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "heading": "Education",
+      "rows": [
+       [
+        "2017",
+        "Master’s in Fine Art, Central Saint Martins, London"
+       ],
+       [
+        "",
+        "Bachelor’s in Animation and Graphic Design"
+       ]
+      ]
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u13ab3f6",
+     "type": "list",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 200,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "heading": "Selected exhibitions",
+      "rows": [
+       [
+        "2024",
+        "Hudood: Rethinking Boundaries, SOAS Gallery, London"
+       ],
+       [
+        "2022",
+        "Global Positioning, Public Art Fund, New York, Chicago and Boston"
+       ],
+       [
+        "2022",
+        "He-athen, Mathaf, Qatar"
+       ],
+       [
+        "2019",
+        "EOUP, Jameel Arts Centre, Dubai"
+       ],
+       [
+        "2018",
+        "We Shall Be Monsters, Qattan Foundation, Ramallah"
+       ],
+       [
+        "2017",
+        "May God Teach You English, MMCA, Seoul"
+       ],
+       [
+        "2017",
+        "XX Bienal de Santa Cruz, Bolivia"
+       ],
+       [
+        "2017",
+        "Portrait Patriot, Momentum, Berlin"
+       ],
+       [
+        "2016",
+        "Flood System, Art16, London"
+       ],
+       [
+        "2016",
+        "The Rationaliser, Maraya Art Centre, Sharjah"
+       ],
+       [
+        "2014",
+        "In Process, FIAC, Paris"
+       ]
+      ]
+     },
+     "own": {
+      "x": 6,
+      "w": 6,
+      "xm": 0,
+      "wm": 4,
+      "beside": true
+     }
+    },
+    {
+     "id": "u5f5bd8f",
+     "type": "spacer",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 210,
+      "w": 12,
+      "h": 4
+     },
+     "m": null,
+     "props": {},
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "ue209708",
+     "type": "list",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 220,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "heading": "Awards and residencies",
+      "rows": [
+       [
+        "2023",
+        "Homebound Residency, 421, Abu Dhabi"
+       ],
+       [
+        "2018",
+        "Young Artist of the Year Award, finalist, Qattan Foundation"
+       ],
+       [
+        "2017",
+        "Salama Emerging Artists Fellowship"
+       ],
+       [
+        "2017",
+        "MMCA Residency, Seoul"
+       ],
+       [
+        "2016",
+        "Sovereign Art Prize, finalist"
+       ],
+       [
+        "2011",
+        "Sheikha Manal Young Artist Award, first place, Fine Arts"
+       ]
+      ]
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u2279b12",
+     "type": "list",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 230,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "heading": "Press and talks",
+      "rows": [
+       [
+        "2025",
+        "The Native Informant. Art in the Time of Crisis, podcast"
+       ],
+       [
+        "2020",
+        "Artist Talks. Curators’ Panel"
+       ],
+       [
+        "2019",
+        "artmejo. Qala 0.8900: Language, Memory and Identity"
+       ],
+       [
+        "2014",
+        "TV5MONDE. Maghreb-Orient Express"
+       ],
+       [
+        "2013",
+        "The National. Comfy outside comfort zone"
+       ],
+       [
+        "2012",
+        "The National. Nine honoured with Sheikha Manal Young Artist Award"
+       ]
+      ]
+     },
+     "own": {
+      "x": 6,
+      "w": 6,
+      "xm": 0,
+      "wm": 4,
+      "beside": true
+     }
+    },
+    {
+     "id": "u93b3a4f",
+     "type": "spacer",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 240,
+      "w": 12,
+      "h": 4
+     },
+     "m": null,
+     "props": {},
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "ud6bb6d2",
+     "type": "list",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 250,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "heading": "Collections",
+      "rows": [
+       [
+        "2020",
+        "Barjeel Art Foundation"
+       ],
+       [
+        "2016",
+        "Maraya Art Centre"
+       ],
+       [
+        "2016",
+        "Zayed Bin Sultan Al Nahyan Collection"
+       ]
+      ]
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u98100d9",
+     "type": "link",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 260,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "text": "Back to top",
+      "href": "#",
+      "newTab": false,
+      "style": "underline"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    }
+   ],
+   "h1": "",
+   "id": "pp",
+   "num": "",
+   "section": "",
+   "slug": "pp",
+   "title": "Practical Practice",
+   "layout": "master",
+   "kind": "page",
+   "stack": [],
+   "pin": {
+    "place": "top",
+    "fixed": false,
+    "show": "all",
+    "pages": [],
+    "h": "",
+    "hM": "",
+    "gap": "",
+    "gapM": ""
+   },
+   "box": {
+    "shadow": "none",
+    "card": "none"
+   },
+   "parent": "",
+   "date": "",
+   "excerpt": "",
+   "featured": false,
+   "ownLayout": true,
+   "colset": {
+    "cols": 1,
+    "align": "spread",
+    "spans": [
+     12
+    ],
+    "colsM": 1,
+    "gutter": 30,
+    "gutterM": 20
+   },
+   "header": true,
+   "blog": true,
+   "unlisted": true,
+   "postInfo": false,
+   "postArrows": false,
+   "titleMode": "name",
+   "postTitleMode": "name"
+  },
+  "pp-other": {
+   "css": "",
+   "desc": "",
+   "els": [
+    {
+     "id": "ua432a5a",
+     "type": "link",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 0,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "text": "Practical Practice",
+      "href": "/pp",
+      "newTab": false,
+      "style": "underline"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u497a410",
+     "type": "posts",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 10,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "blog": "pp-other",
+      "layout": "grid",
+      "cols": 3,
+      "colsM": 2,
+      "rowGap": 30,
+      "rowGapM": 24,
+      "sort": "order",
+      "limit": "",
+      "featured": "none",
+      "fLayout": "side",
+      "fTitleStyle": "",
+      "showImage": true,
+      "showTitle": true,
+      "showDate": false,
+      "showMeta": false,
+      "showExcerpt": true,
+      "cardBg": "",
+      "cardPadM": 0,
+      "titleStyle": "body",
+      "titleSize": "",
+      "titleLh": "",
+      "metaStyle": "small",
+      "metaSize": "",
+      "metaLh": "",
+      "metaGap": "",
+      "hover": "dim",
+      "titleSizeM": "",
+      "titleLhM": "",
+      "metaSizeM": "",
+      "metaLhM": "",
+      "zine": "",
+      "staple": "",
+      "pageBg": "",
+      "paperAlpha": "",
+      "paperPad": "",
+      "paperPadM": "",
+      "paperInset": "",
+      "paperTilt": "",
+      "slideDir": "",
+      "slideHover": "",
+      "slideTap": "",
+      "imgBlur": "",
+      "imgTone": "",
+      "imagePos": "",
+      "ratio": "3/4",
+      "imgGap": 12,
+      "cardPad": 0,
+      "minH": 0,
+      "look": "plain",
+      "paperBg": "",
+      "paperInk": "",
+      "paperFrost": "",
+      "paperLine": "",
+      "textPos": "",
+      "imgBlend": "normal",
+      "imgBackdrop": ""
+     },
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    }
+   ],
+   "h1": "",
+   "id": "pp-other",
+   "num": "",
+   "section": "",
+   "slug": "pp-other",
+   "title": "Other work",
+   "layout": "master",
+   "kind": "page",
+   "stack": [],
+   "pin": {
+    "place": "top",
+    "fixed": false,
+    "show": "all",
+    "pages": [],
+    "h": "",
+    "hM": "",
+    "gap": "",
+    "gapM": ""
+   },
+   "box": {
+    "shadow": "none",
+    "card": "none"
+   },
+   "parent": "",
+   "date": "",
+   "excerpt": "",
+   "featured": false,
+   "ownLayout": true,
+   "colset": {
+    "cols": 1,
+    "align": "spread",
+    "spans": [
+     12
+    ],
+    "colsM": 1,
+    "gutter": 30,
+    "gutterM": 20
+   },
+   "header": true,
+   "blog": true,
+   "unlisted": true,
+   "postInfo": false,
+   "postArrows": false,
+   "titleMode": "name",
+   "postTitleMode": "name"
+  },
+  "pp-samt": {
+   "css": "",
+   "desc": "",
+   "els": [
+    {
+     "id": "u59f65c5",
+     "type": "link",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 0,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "text": "Practical Practice",
+      "href": "/pp",
+      "newTab": false,
+      "style": "underline"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u6ffb9e9",
+     "type": "spacer",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 10,
+      "w": 12,
+      "h": 4
+     },
+     "m": null,
+     "props": {},
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u29c1a54",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 20,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p>Samt means silence in Arabic. It is an independent platform for art and research, founded in 2017 and directed by Walid Al Wawi. It lives mostly online, as essays, drawings, a library, volumes and a school.</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "body"
+     },
+     "own": {
+      "x": 0,
+      "w": 8,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u7660b4a",
+     "type": "spacer",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 30,
+      "w": 12,
+      "h": 4
+     },
+     "m": null,
+     "props": {},
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u086f728",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 40,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p><strong>Illustrations</strong></p><p>Every drawing made for the journal. One black line, no colour and no shading, so a drawing can sit beside a paragraph and carry its own part of the argument.</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "body"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u496c9ac",
+     "type": "gallery",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 50,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "layout": "slides",
+      "cols": 1,
+      "colsM": 1,
+      "ratio": "auto",
+      "items": [
+       {
+        "assetId": "live",
+        "file": "pp-i00.webp",
+        "w": 1000,
+        "h": 874,
+        "alt": "",
+        "id": "g1b07100",
+        "caption": ""
+       },
+       {
+        "assetId": "live",
+        "file": "pp-i01.webp",
+        "w": 955,
+        "h": 900,
+        "alt": "",
+        "id": "g57a3cb5",
+        "caption": ""
+       },
+       {
+        "assetId": "live",
+        "file": "pp-i02.webp",
+        "w": 899,
+        "h": 900,
+        "alt": "",
+        "id": "g8a292f0",
+        "caption": ""
+       },
+       {
+        "assetId": "live",
+        "file": "pp-i03.webp",
+        "w": 907,
+        "h": 900,
+        "alt": "",
+        "id": "g7d19c13",
+        "caption": ""
+       },
+       {
+        "assetId": "live",
+        "file": "pp-i04.webp",
+        "w": 886,
+        "h": 900,
+        "alt": "",
+        "id": "gda82d6c",
+        "caption": ""
+       },
+       {
+        "assetId": "live",
+        "file": "pp-i05.webp",
+        "w": 912,
+        "h": 900,
+        "alt": "",
+        "id": "gd88cae7",
+        "caption": ""
+       },
+       {
+        "assetId": "live",
+        "file": "pp-i06.webp",
+        "w": 610,
+        "h": 900,
+        "alt": "",
+        "id": "g14bf149",
+        "caption": ""
+       },
+       {
+        "assetId": "live",
+        "file": "pp-i07.webp",
+        "w": 909,
+        "h": 900,
+        "alt": "",
+        "id": "gee6f116",
+        "caption": ""
+       },
+       {
+        "assetId": "live",
+        "file": "pp-i08.webp",
+        "w": 884,
+        "h": 900,
+        "alt": "",
+        "id": "gf6427c5",
+        "caption": ""
+       },
+       {
+        "assetId": "live",
+        "file": "pp-i09.webp",
+        "w": 679,
+        "h": 900,
+        "alt": "",
+        "id": "g08f03cf",
+        "caption": ""
+       },
+       {
+        "assetId": "live",
+        "file": "pp-i10.webp",
+        "w": 903,
+        "h": 900,
+        "alt": "",
+        "id": "gc57ee2c",
+        "caption": ""
+       },
+       {
+        "assetId": "live",
+        "file": "pp-i11.webp",
+        "w": 882,
+        "h": 900,
+        "alt": "",
+        "id": "g7637faf",
+        "caption": ""
+       },
+       {
+        "assetId": "live",
+        "file": "pp-i12.webp",
+        "w": 895,
+        "h": 900,
+        "alt": "",
+        "id": "gfdfbc0e",
+        "caption": ""
+       },
+       {
+        "assetId": "live",
+        "file": "pp-i13.webp",
+        "w": 700,
+        "h": 900,
+        "alt": "",
+        "id": "gd5a5c11",
+        "caption": ""
+       },
+       {
+        "assetId": "live",
+        "file": "pp-i14.webp",
+        "w": 921,
+        "h": 900,
+        "alt": "",
+        "id": "g32e5dbf",
+        "caption": ""
+       },
+       {
+        "assetId": "live",
+        "file": "pp-i15.webp",
+        "w": 895,
+        "h": 900,
+        "alt": "",
+        "id": "g569d2cf",
+        "caption": ""
+       },
+       {
+        "assetId": "live",
+        "file": "pp-i16.webp",
+        "w": 920,
+        "h": 900,
+        "alt": "",
+        "id": "g640d9b4",
+        "caption": ""
+       },
+       {
+        "assetId": "live",
+        "file": "pp-i17.webp",
+        "w": 915,
+        "h": 900,
+        "alt": "",
+        "id": "gf094583",
+        "caption": ""
+       },
+       {
+        "assetId": "live",
+        "file": "pp-i18.webp",
+        "w": 937,
+        "h": 900,
+        "alt": "",
+        "id": "ge4b8e54",
+        "caption": ""
+       },
+       {
+        "assetId": "live",
+        "file": "pp-i19.webp",
+        "w": 944,
+        "h": 900,
+        "alt": "",
+        "id": "g67298af",
+        "caption": ""
+       },
+       {
+        "assetId": "live",
+        "file": "pp-i20.webp",
+        "w": 1000,
+        "h": 878,
+        "alt": "",
+        "id": "g63ebbf5",
+        "caption": ""
+       },
+       {
+        "assetId": "live",
+        "file": "pp-i21.webp",
+        "w": 1000,
+        "h": 662,
+        "alt": "",
+        "id": "g05089a7",
+        "caption": ""
+       },
+       {
+        "assetId": "live",
+        "file": "pp-i22.webp",
+        "w": 1000,
+        "h": 853,
+        "alt": "",
+        "id": "g6088b8e",
+        "caption": ""
+       },
+       {
+        "assetId": "live",
+        "file": "pp-i23.webp",
+        "w": 1000,
+        "h": 698,
+        "alt": "",
+        "id": "g3506fb8",
+        "caption": ""
+       }
+      ],
+      "captions": false,
+      "zoom": false,
+      "nav": "arrows",
+      "counter": true,
+      "auto": 0,
+      "transition": "fade"
+     },
+     "own": {
+      "x": 2,
+      "w": 8,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u6fa4988",
+     "type": "spacer",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 60,
+      "w": 12,
+      "h": 4
+     },
+     "m": null,
+     "props": {},
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u5e79894",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 70,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p><strong>Journal</strong></p><p>Essays on art, politics and protest. Each one is written and drawn by the same hand, and the drawings come between the paragraphs.</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "body"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u16148d5",
+     "type": "html",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 80,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "code": "<video src=\"/files/pp-v-site.mp4\" poster=\"/images/pp-v-site-p.webp\" autoplay muted loop playsinline style=\"display:block;width:100%;height:auto\"></video>"
+     },
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "ufa817ae",
+     "type": "spacer",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 90,
+      "w": 12,
+      "h": 4
+     },
+     "m": null,
+     "props": {},
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u8f5d3fb",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 100,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p><strong>Library</strong></p><p>108 books on art, politics, poetry and healing, free to read. The covers lie under tracing paper, so the shelf stays quiet and only the titles speak.</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "body"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u5d4e64b",
+     "type": "image",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 110,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "assetId": "live",
+      "file": "pp-samt-lib.webp",
+      "w": 1194,
+      "h": 834,
+      "alt": "",
+      "fit": "",
+      "zoom": true,
+      "caption": ""
+     },
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "uf0f5e9b",
+     "type": "spacer",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 120,
+      "w": 12,
+      "h": 4
+     },
+     "m": null,
+     "props": {},
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u81af969",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 130,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p><strong>Volumes</strong></p><p>The first volumes were exhibitions made as one long page. Works by many artists share a single scroll in place of a room.</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "body"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u8d510fe",
+     "type": "gallery",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 140,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "layout": "grid",
+      "cols": 3,
+      "colsM": 1,
+      "ratio": "auto",
+      "items": [
+       {
+        "assetId": "live",
+        "file": "pp-vol1.webp",
+        "w": 900,
+        "h": 1798,
+        "alt": "",
+        "id": "g0950bbb",
+        "caption": ""
+       },
+       {
+        "assetId": "live",
+        "file": "pp-vol2.webp",
+        "w": 900,
+        "h": 1798,
+        "alt": "",
+        "id": "gff022da",
+        "caption": ""
+       },
+       {
+        "assetId": "live",
+        "file": "pp-vol3.webp",
+        "w": 900,
+        "h": 1798,
+        "alt": "",
+        "id": "g822be3e",
+        "caption": ""
+       }
+      ],
+      "captions": false,
+      "zoom": true,
+      "nav": "arrows",
+      "counter": false,
+      "auto": 0,
+      "transition": "fade"
+     },
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "uafb428e",
+     "type": "spacer",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 150,
+      "w": 12,
+      "h": 4
+     },
+     "m": null,
+     "props": {},
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u8aed3c4",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 160,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p><strong>School</strong></p><p>Samt Alternative Art School opened in 2022. It treats resistance as a way of making work, outside the usual academy.</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "body"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u4299145",
+     "type": "image",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 170,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "assetId": "live",
+      "file": "pp-samt-about.webp",
+      "w": 1200,
+      "h": 900,
+      "alt": "",
+      "fit": "",
+      "zoom": true,
+      "caption": ""
+     },
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u9ed5a1e",
+     "type": "link",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 180,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "text": "Practical Practice",
+      "href": "/pp",
+      "newTab": false,
+      "style": "underline"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u171168e",
+     "type": "link",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 190,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "text": "Back to top",
+      "href": "#",
+      "newTab": false,
+      "style": "underline"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    }
+   ],
+   "h1": "",
+   "id": "pp-samt",
+   "num": "",
+   "section": "",
+   "slug": "pp-samt",
+   "title": "Samt",
+   "layout": "master",
+   "kind": "page",
+   "stack": [],
+   "pin": {
+    "place": "top",
+    "fixed": false,
+    "show": "all",
+    "pages": [],
+    "h": "",
+    "hM": "",
+    "gap": "",
+    "gapM": ""
+   },
+   "box": {
+    "shadow": "none",
+    "card": "none"
+   },
+   "parent": "pp",
+   "date": "",
+   "excerpt": "Art platform, since 2017",
+   "featured": false,
+   "ownLayout": true,
+   "colset": {
+    "cols": 1,
+    "align": "spread",
+    "spans": [
+     12
+    ],
+    "colsM": 1,
+    "gutter": 30,
+    "gutterM": 20
+   },
+   "header": true,
+   "cover": {
+    "assetId": "live",
+    "file": "pp-cover-samt.webp",
+    "w": 898,
+    "h": 1200,
+    "alt": "Samt"
+   }
+  },
+  "pp-body-dept": {
+   "css": "",
+   "desc": "",
+   "els": [
+    {
+     "id": "uff346b8",
+     "type": "link",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 0,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "text": "Practical Practice",
+      "href": "/pp",
+      "newTab": false,
+      "style": "underline"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "uaab87fc",
+     "type": "spacer",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 10,
+      "w": 12,
+      "h": 4
+     },
+     "m": null,
+     "props": {},
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u383887d",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 20,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p>Body Dept is a mobile bodywork service in Dubai. The project covers the identity, the film, the website, and a booking system designed from scratch. The body is treated as something to read: a live scan, in lime on black.</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "body"
+     },
+     "own": {
+      "x": 0,
+      "w": 8,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "ub8a9830",
+     "type": "spacer",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 30,
+      "w": 12,
+      "h": 4
+     },
+     "m": null,
+     "props": {},
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u248d0fc",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 40,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p><strong>Website</strong></p><p>One screen that opens on the film. There are no pages to search through. The booking begins where the visitor already is.</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "body"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u51d2a17",
+     "type": "image",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 50,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "assetId": "live",
+      "file": "pp-wd-home.webp",
+      "w": 1600,
+      "h": 1244,
+      "alt": "",
+      "fit": "",
+      "zoom": true,
+      "caption": ""
+     },
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "ua0a87aa",
+     "type": "spacer",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 60,
+      "w": 12,
+      "h": 4
+     },
+     "m": null,
+     "props": {},
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "ud2ec563",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 70,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p><strong>Booking</strong></p><p>Treatment, length, day, time, name. Each answer stays on the screen as the next one opens, and the price moves with the length.</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "body"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "ufb1b93e",
+     "type": "gallery",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 80,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "layout": "grid",
+      "cols": 2,
+      "colsM": 1,
+      "ratio": "auto",
+      "items": [
+       {
+        "assetId": "live",
+        "file": "pp-wd-pick.webp",
+        "w": 1600,
+        "h": 1244,
+        "alt": "",
+        "id": "gf1cba9b",
+        "caption": ""
+       },
+       {
+        "assetId": "live",
+        "file": "pp-wd-when.webp",
+        "w": 1600,
+        "h": 1244,
+        "alt": "",
+        "id": "ge05722c",
+        "caption": ""
+       },
+       {
+        "assetId": "live",
+        "file": "pp-wd-form.webp",
+        "w": 1600,
+        "h": 1244,
+        "alt": "",
+        "id": "gc19738b",
+        "caption": ""
+       },
+       {
+        "assetId": "live",
+        "file": "pp-wd-done.webp",
+        "w": 1600,
+        "h": 1244,
+        "alt": "",
+        "id": "g4c709bd",
+        "caption": ""
+       }
+      ],
+      "captions": false,
+      "zoom": true,
+      "nav": "arrows",
+      "counter": false,
+      "auto": 0,
+      "transition": "fade"
+     },
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u2bdadc2",
+     "type": "spacer",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 90,
+      "w": 12,
+      "h": 4
+     },
+     "m": null,
+     "props": {},
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u4c99743",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 100,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p><strong>Film</strong></p><p>A scan reads the body while the hands work. Points, lines and pressure are drawn over the footage.</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "body"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "ua482d9f",
+     "type": "html",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 110,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "code": "<video src=\"/files/pp-body.mp4\" poster=\"/images/pp-body-p.webp\" autoplay muted loop playsinline style=\"display:block;width:100%;height:auto\"></video>"
+     },
+     "own": {
+      "x": 3,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "ud274fbd",
+     "type": "image",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 120,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "assetId": "live",
+      "file": "pp-bd6.webp",
+      "w": 1200,
+      "h": 900,
+      "alt": "",
+      "fit": "",
+      "zoom": true,
+      "caption": ""
+     },
+     "own": {
+      "x": 3,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u65a70f6",
+     "type": "spacer",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 130,
+      "w": 12,
+      "h": 4
+     },
+     "m": null,
+     "props": {},
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u10e97ca",
+     "type": "list",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 140,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "heading": "One booking",
+      "rows": [
+       [
+        "The client",
+        "Picks a treatment and a time, gets a confirmation, can cancel from it, pays from a link"
+       ],
+       [
+        "The calendar",
+        "The time closes on the website, and the day fills in the office"
+       ],
+       [
+        "The day",
+        "On my way, start, done, each one tap"
+       ],
+       [
+        "The payment",
+        "Paid by card, cash or transfer, and counted in the month"
+       ],
+       [
+        "The record",
+        "Address, parking, past sessions and notes stay with the client"
+       ],
+       [
+        "The return",
+        "A reward code after repeat visits"
+       ]
+      ]
+     },
+     "own": {
+      "x": 0,
+      "w": 8,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "ua4e1255",
+     "type": "spacer",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 150,
+      "w": 12,
+      "h": 4
+     },
+     "m": null,
+     "props": {},
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "uda18be0",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 160,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p><strong>Today</strong></p><p>The day as a line of time. The session that is running is open as a ticket, and what needs doing waits under it.</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "body"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "ueca1b5c",
+     "type": "gallery",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 170,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "layout": "grid",
+      "cols": 2,
+      "colsM": 1,
+      "ratio": "auto",
+      "items": [
+       {
+        "assetId": "live",
+        "file": "pp-b-today.webp",
+        "w": 1600,
+        "h": 1000,
+        "alt": "",
+        "id": "g1bcb9f1",
+        "caption": ""
+       },
+       {
+        "assetId": "live",
+        "file": "pp-b-month.webp",
+        "w": 1600,
+        "h": 1000,
+        "alt": "",
+        "id": "g84070c9",
+        "caption": ""
+       }
+      ],
+      "captions": false,
+      "zoom": true,
+      "nav": "arrows",
+      "counter": false,
+      "auto": 0,
+      "transition": "fade"
+     },
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "ub10bb19",
+     "type": "spacer",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 180,
+      "w": 12,
+      "h": 4
+     },
+     "m": null,
+     "props": {},
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "ucb6cca3",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 190,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p><strong>Clients</strong></p><p>Every person with their sessions, address, notes and emails in one place.</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "body"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u0cfa7e4",
+     "type": "gallery",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 200,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "layout": "grid",
+      "cols": 2,
+      "colsM": 1,
+      "ratio": "auto",
+      "items": [
+       {
+        "assetId": "live",
+        "file": "pp-b-clients.webp",
+        "w": 1600,
+        "h": 1000,
+        "alt": "",
+        "id": "g17ef759",
+        "caption": ""
+       },
+       {
+        "assetId": "live",
+        "file": "pp-b-ticket.webp",
+        "w": 1600,
+        "h": 1000,
+        "alt": "",
+        "id": "g1f745e0",
+        "caption": ""
+       }
+      ],
+      "captions": false,
+      "zoom": true,
+      "nav": "arrows",
+      "counter": false,
+      "auto": 0,
+      "transition": "fade"
+     },
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u23fdb46",
+     "type": "spacer",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 210,
+      "w": 12,
+      "h": 4
+     },
+     "m": null,
+     "props": {},
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "ud832546",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 220,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p><strong>Money</strong></p><p>Received, owed and upcoming, against a goal for the month. Promo codes are made in the same place.</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "body"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u25e69db",
+     "type": "gallery",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 230,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "layout": "grid",
+      "cols": 2,
+      "colsM": 1,
+      "ratio": "auto",
+      "items": [
+       {
+        "assetId": "live",
+        "file": "pp-b-money.webp",
+        "w": 1600,
+        "h": 1000,
+        "alt": "",
+        "id": "g5773462",
+        "caption": ""
+       },
+       {
+        "assetId": "live",
+        "file": "pp-b-promo.webp",
+        "w": 1600,
+        "h": 1000,
+        "alt": "",
+        "id": "gbaaeaf0",
+        "caption": ""
+       }
+      ],
+      "captions": false,
+      "zoom": true,
+      "nav": "arrows",
+      "counter": false,
+      "auto": 0,
+      "transition": "fade"
+     },
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u189fbd0",
+     "type": "spacer",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 240,
+      "w": 12,
+      "h": 4
+     },
+     "m": null,
+     "props": {},
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u56df9a6",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 250,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p><strong>Plan</strong></p><p>Working hours for each day, beside a map of when people really book.</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "body"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "ubf44394",
+     "type": "image",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 260,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "assetId": "live",
+      "file": "pp-b-plan.webp",
+      "w": 1600,
+      "h": 1000,
+      "alt": "",
+      "fit": "",
+      "zoom": true,
+      "caption": ""
+     },
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u1f593e1",
+     "type": "spacer",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 270,
+      "w": 12,
+      "h": 4
+     },
+     "m": null,
+     "props": {},
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "ue118cf7",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 280,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p><strong>Email and studio</strong></p><p>Emails are written from the booking they belong to. The studio makes the posts and films in the same scan language.</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "body"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u7ee76ae",
+     "type": "gallery",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 290,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "layout": "grid",
+      "cols": 2,
+      "colsM": 1,
+      "ratio": "auto",
+      "items": [
+       {
+        "assetId": "live",
+        "file": "pp-b-email.webp",
+        "w": 1600,
+        "h": 1000,
+        "alt": "",
+        "id": "g8cc6f40",
+        "caption": ""
+       },
+       {
+        "assetId": "live",
+        "file": "pp-b-studio.webp",
+        "w": 1600,
+        "h": 1000,
+        "alt": "",
+        "id": "gaa70c0a",
+        "caption": ""
+       }
+      ],
+      "captions": false,
+      "zoom": true,
+      "nav": "arrows",
+      "counter": false,
+      "auto": 0,
+      "transition": "fade"
+     },
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u9555fd1",
+     "type": "link",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 300,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "text": "Practical Practice",
+      "href": "/pp",
+      "newTab": false,
+      "style": "underline"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u7506f47",
+     "type": "link",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 310,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "text": "Back to top",
+      "href": "#",
+      "newTab": false,
+      "style": "underline"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    }
+   ],
+   "h1": "",
+   "id": "pp-body-dept",
+   "num": "",
+   "section": "",
+   "slug": "pp-body-dept",
+   "title": "Body Dept",
+   "layout": "master",
+   "kind": "page",
+   "stack": [],
+   "pin": {
+    "place": "top",
+    "fixed": false,
+    "show": "all",
+    "pages": [],
+    "h": "",
+    "hM": "",
+    "gap": "",
+    "gapM": ""
+   },
+   "box": {
+    "shadow": "none",
+    "card": "none"
+   },
+   "parent": "pp",
+   "date": "",
+   "excerpt": "Identity, film, website, 2026",
+   "featured": false,
+   "ownLayout": true,
+   "colset": {
+    "cols": 1,
+    "align": "spread",
+    "spans": [
+     12
+    ],
+    "colsM": 1,
+    "gutter": 30,
+    "gutterM": 20
+   },
+   "header": true,
+   "cover": {
+    "assetId": "live",
+    "file": "pp-cover-body-dept.webp",
+    "w": 898,
+    "h": 1200,
+    "alt": "Body Dept"
+   }
+  },
+  "pp-sheet-system": {
+   "css": "",
+   "desc": "",
+   "els": [
+    {
+     "id": "u0cf8d90",
+     "type": "link",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 0,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "text": "Practical Practice",
+      "href": "/pp",
+      "newTab": false,
+      "style": "underline"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u739b668",
+     "type": "spacer",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 10,
+      "w": 12,
+      "h": 4
+     },
+     "m": null,
+     "props": {},
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "ue9c9e62",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 20,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p>A website is usually a set of pages that replace each other. Here a page is a sheet of paper. Sheets stack, slide over each other and let the one below show through, so a visitor always knows what is under what. Three websites run on it.</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "body"
+     },
+     "own": {
+      "x": 0,
+      "w": 8,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u69174e4",
+     "type": "spacer",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 30,
+      "w": 12,
+      "h": 4
+     },
+     "m": null,
+     "props": {},
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u3f75b61",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 40,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p><strong>Sheets</strong></p><p>A sheet holds one or two pages. A card is a smaller sheet that slides in over the others. A pinned page stays while everything else moves.</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "body"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u9517e1a",
+     "type": "html",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 50,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "code": "<video src=\"/files/pp-v-site.mp4\" poster=\"/images/pp-v-site-p.webp\" autoplay muted loop playsinline style=\"display:block;width:100%;height:auto\"></video>"
+     },
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "ub22faaa",
+     "type": "spacer",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 60,
+      "w": 12,
+      "h": 4
+     },
+     "m": null,
+     "props": {},
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u0509d35",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 70,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p><strong>Three websites</strong></p><p>Samt is a journal and a library. Walid Al Wawi is an archive of works. Awra is a shop. The rules are the same and the sites look nothing alike.</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "body"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u4af724b",
+     "type": "gallery",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 80,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "layout": "grid",
+      "cols": 3,
+      "colsM": 1,
+      "ratio": "auto",
+      "items": [
+       {
+        "assetId": "live",
+        "file": "pp-s-site-samt.webp",
+        "w": 1440,
+        "h": 1080,
+        "alt": "",
+        "id": "g3c9966c",
+        "caption": ""
+       },
+       {
+        "assetId": "live",
+        "file": "pp-s-site-waw.webp",
+        "w": 1440,
+        "h": 1080,
+        "alt": "",
+        "id": "g14766a9",
+        "caption": ""
+       },
+       {
+        "assetId": "live",
+        "file": "pp-s-site-awra.webp",
+        "w": 1440,
+        "h": 1080,
+        "alt": "",
+        "id": "g556fb11",
+        "caption": ""
+       }
+      ],
+      "captions": false,
+      "zoom": true,
+      "nav": "arrows",
+      "counter": false,
+      "auto": 0,
+      "transition": "fade"
+     },
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "uc7c99a2",
+     "type": "spacer",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 90,
+      "w": 12,
+      "h": 4
+     },
+     "m": null,
+     "props": {},
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u9b61d2f",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 100,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p><strong>Seeing the stack</strong></p><p>The editor has five views of the same site, from the whole stack pulled apart to the page as a visitor sees it.</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "body"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u54da561",
+     "type": "html",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 110,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "code": "<video src=\"/files/pp-v-office.mp4\" poster=\"/images/pp-v-office-p.webp\" autoplay muted loop playsinline style=\"display:block;width:100%;height:auto\"></video>"
+     },
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "uc14fe04",
+     "type": "spacer",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 120,
+      "w": 12,
+      "h": 4
+     },
+     "m": null,
+     "props": {},
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u5c4e337",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 130,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p><strong>Explode, flat</strong></p><p>Pull the stack apart to change the order of the sheets. Lay it flat to set their size and the side they leave by.</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "body"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u89aed0e",
+     "type": "gallery",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 140,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "layout": "grid",
+      "cols": 2,
+      "colsM": 1,
+      "ratio": "auto",
+      "items": [
+       {
+        "assetId": "live",
+        "file": "pp-s-stack.webp",
+        "w": 1500,
+        "h": 1125,
+        "alt": "",
+        "id": "ga2e55d7",
+        "caption": ""
+       },
+       {
+        "assetId": "live",
+        "file": "pp-s-flat.webp",
+        "w": 1500,
+        "h": 1125,
+        "alt": "",
+        "id": "g2c2ff2a",
+        "caption": ""
+       }
+      ],
+      "captions": false,
+      "zoom": true,
+      "nav": "arrows",
+      "counter": false,
+      "auto": 0,
+      "transition": "fade"
+     },
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u6d30f0e",
+     "type": "spacer",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 150,
+      "w": 12,
+      "h": 4
+     },
+     "m": null,
+     "props": {},
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "uec4bb74",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 160,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p><strong>Window, pen</strong></p><p>Blocks sit on a grid of twelve columns. They are moved by hand on the real page, and nothing can stop halfway across a column.</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "body"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u81a0e56",
+     "type": "gallery",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 170,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "layout": "grid",
+      "cols": 2,
+      "colsM": 1,
+      "ratio": "auto",
+      "items": [
+       {
+        "assetId": "live",
+        "file": "pp-s-window.webp",
+        "w": 1500,
+        "h": 1125,
+        "alt": "",
+        "id": "g689a464",
+        "caption": ""
+       },
+       {
+        "assetId": "live",
+        "file": "pp-s-pen.webp",
+        "w": 1500,
+        "h": 1125,
+        "alt": "",
+        "id": "g922a453",
+        "caption": ""
+       }
+      ],
+      "captions": false,
+      "zoom": true,
+      "nav": "arrows",
+      "counter": false,
+      "auto": 0,
+      "transition": "fade"
+     },
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u09ce7ff",
+     "type": "spacer",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 180,
+      "w": 12,
+      "h": 4
+     },
+     "m": null,
+     "props": {},
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "uee9405a",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 190,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p><strong>One master</strong></p><p>Colour, type, paper, links and motion are set once for the site. A sheet, a page or a block can break the rule, and the editor marks where it did.</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "body"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u7ef433f",
+     "type": "image",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 200,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "assetId": "live",
+      "file": "pp-s-awra.webp",
+      "w": 1500,
+      "h": 1125,
+      "alt": "",
+      "fit": "",
+      "zoom": true,
+      "caption": ""
+     },
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "ub7268d6",
+     "type": "spacer",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 210,
+      "w": 12,
+      "h": 4
+     },
+     "m": null,
+     "props": {},
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "ua942cb9",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 220,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p><strong>A shop on paper</strong></p><p>In Awra the cart is a receipt on its own card. It slides over the shirts and back again.</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "body"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "ue032bb2",
+     "type": "image",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 230,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "assetId": "live",
+      "file": "pp-s-cart.webp",
+      "w": 1440,
+      "h": 1080,
+      "alt": "",
+      "fit": "",
+      "zoom": true,
+      "caption": ""
+     },
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u7cccc16",
+     "type": "spacer",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 240,
+      "w": 12,
+      "h": 4
+     },
+     "m": null,
+     "props": {},
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u8466a9a",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 250,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p><strong>On the phone</strong></p><p>The same sheets, the same editor, in one hand.</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "body"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u3626d90",
+     "type": "gallery",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 260,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "layout": "grid",
+      "cols": 4,
+      "colsM": 2,
+      "ratio": "auto",
+      "items": [
+       {
+        "assetId": "live",
+        "file": "pp-sp-explode.webp",
+        "w": 560,
+        "h": 1214,
+        "alt": "",
+        "id": "gdf128f8",
+        "caption": ""
+       },
+       {
+        "assetId": "live",
+        "file": "pp-sp-flat.webp",
+        "w": 560,
+        "h": 1214,
+        "alt": "",
+        "id": "g5e82968",
+        "caption": ""
+       },
+       {
+        "assetId": "live",
+        "file": "pp-sp-win-rend.webp",
+        "w": 560,
+        "h": 1214,
+        "alt": "",
+        "id": "g1a3de9e",
+        "caption": ""
+       },
+       {
+        "assetId": "live",
+        "file": "pp-sp-win-view.webp",
+        "w": 560,
+        "h": 1214,
+        "alt": "",
+        "id": "g4fa6291",
+        "caption": ""
+       }
+      ],
+      "captions": false,
+      "zoom": true,
+      "nav": "arrows",
+      "counter": false,
+      "auto": 0,
+      "transition": "fade"
+     },
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "ub05f415",
+     "type": "link",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 270,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "text": "Practical Practice",
+      "href": "/pp",
+      "newTab": false,
+      "style": "underline"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "ud2f0ac1",
+     "type": "link",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 280,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "text": "Back to top",
+      "href": "#",
+      "newTab": false,
+      "style": "underline"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    }
+   ],
+   "h1": "",
+   "id": "pp-sheet-system",
+   "num": "",
+   "section": "",
+   "slug": "pp-sheet-system",
+   "title": "Sheet system",
+   "layout": "master",
+   "kind": "page",
+   "stack": [],
+   "pin": {
+    "place": "top",
+    "fixed": false,
+    "show": "all",
+    "pages": [],
+    "h": "",
+    "hM": "",
+    "gap": "",
+    "gapM": ""
+   },
+   "box": {
+    "shadow": "none",
+    "card": "none"
+   },
+   "parent": "pp",
+   "date": "",
+   "excerpt": "Websites and their editor, 2026",
+   "featured": false,
+   "ownLayout": true,
+   "colset": {
+    "cols": 1,
+    "align": "spread",
+    "spans": [
+     12
+    ],
+    "colsM": 1,
+    "gutter": 30,
+    "gutterM": 20
+   },
+   "header": true,
+   "cover": {
+    "assetId": "live",
+    "file": "pp-cover-sheet-system.webp",
+    "w": 898,
+    "h": 1200,
+    "alt": "Sheet system"
+   }
+  },
+  "pp-teng": {
+   "css": "",
+   "desc": "",
+   "els": [
+    {
+     "id": "u36a8862",
+     "type": "link",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 0,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "text": "Practical Practice",
+      "href": "/pp",
+      "newTab": false,
+      "style": "underline"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "ubc68d04",
+     "type": "spacer",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 10,
+      "w": 12,
+      "h": 4
+     },
+     "m": null,
+     "props": {},
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "uad7f3fa",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 20,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p>Téng is a night club. Its name is written in Latin letters and built like a Chinese character, set on a snake of ink.</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "body"
+     },
+     "own": {
+      "x": 0,
+      "w": 8,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u42fb63c",
+     "type": "spacer",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 30,
+      "w": 12,
+      "h": 4
+     },
+     "m": null,
+     "props": {},
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u6585239",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 40,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p><strong>Film</strong></p><p>The snake turns into the mark.</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "body"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u035c320",
+     "type": "html",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 50,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "code": "<video src=\"/files/pp-teng.mp4\" poster=\"/images/pp-teng-p.webp\" autoplay muted loop playsinline style=\"display:block;width:100%;height:auto\"></video>"
+     },
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "ub89f93a",
+     "type": "spacer",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 60,
+      "w": 12,
+      "h": 4
+     },
+     "m": null,
+     "props": {},
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u2cb87f6",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 70,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p><strong>Name</strong></p><p>Téng is the soaring snake of Chinese mythology, a dragon with no legs and no wings.</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "body"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u20f090d",
+     "type": "image",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 80,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "assetId": "live",
+      "file": "pp-t10.webp",
+      "w": 1600,
+      "h": 1200,
+      "alt": "",
+      "fit": "",
+      "zoom": true,
+      "caption": ""
+     },
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u743703a",
+     "type": "spacer",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 90,
+      "w": 12,
+      "h": 4
+     },
+     "m": null,
+     "props": {},
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u02f7213",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 100,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p><strong>Letters</strong></p><p>Four Latin letters, redrawn with the strokes of a Chinese character and stacked into one.</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "body"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "uc84ef45",
+     "type": "gallery",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 110,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "layout": "grid",
+      "cols": 2,
+      "colsM": 1,
+      "ratio": "auto",
+      "items": [
+       {
+        "assetId": "live",
+        "file": "pp-t11.webp",
+        "w": 1600,
+        "h": 1200,
+        "alt": "",
+        "id": "gd9befc8",
+        "caption": ""
+       },
+       {
+        "assetId": "live",
+        "file": "pp-t12.webp",
+        "w": 1600,
+        "h": 1200,
+        "alt": "",
+        "id": "ge54ed0f",
+        "caption": ""
+       }
+      ],
+      "captions": false,
+      "zoom": true,
+      "nav": "arrows",
+      "counter": false,
+      "auto": 0,
+      "transition": "fade"
+     },
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u594d97d",
+     "type": "spacer",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 120,
+      "w": 12,
+      "h": 4
+     },
+     "m": null,
+     "props": {},
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u8af2af4",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 130,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p><strong>Symbol</strong></p><p>A snake and a brush stroke in one line, drawn on a grid of circles.</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "body"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "ueea0970",
+     "type": "gallery",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 140,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "layout": "grid",
+      "cols": 2,
+      "colsM": 1,
+      "ratio": "auto",
+      "items": [
+       {
+        "assetId": "live",
+        "file": "pp-t13.webp",
+        "w": 1600,
+        "h": 1200,
+        "alt": "",
+        "id": "g6c02fc0",
+        "caption": ""
+       },
+       {
+        "assetId": "live",
+        "file": "pp-t14.webp",
+        "w": 1600,
+        "h": 1200,
+        "alt": "",
+        "id": "gb66858b",
+        "caption": ""
+       }
+      ],
+      "captions": false,
+      "zoom": true,
+      "nav": "arrows",
+      "counter": false,
+      "auto": 0,
+      "transition": "fade"
+     },
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u05938bf",
+     "type": "spacer",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 150,
+      "w": 12,
+      "h": 4
+     },
+     "m": null,
+     "props": {},
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u7db3dfa",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 160,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p><strong>Logo</strong></p><p>Ink and letters together, on white, on red and into black.</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "body"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u0042616",
+     "type": "image",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 170,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "assetId": "live",
+      "file": "pp-t17.webp",
+      "w": 1600,
+      "h": 1200,
+      "alt": "",
+      "fit": "",
+      "zoom": true,
+      "caption": ""
+     },
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u6544802",
+     "type": "gallery",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 180,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "layout": "grid",
+      "cols": 2,
+      "colsM": 1,
+      "ratio": "auto",
+      "items": [
+       {
+        "assetId": "live",
+        "file": "pp-t15.webp",
+        "w": 1600,
+        "h": 1200,
+        "alt": "",
+        "id": "g4991188",
+        "caption": ""
+       },
+       {
+        "assetId": "live",
+        "file": "pp-t16.webp",
+        "w": 1600,
+        "h": 1200,
+        "alt": "",
+        "id": "gfdb905e",
+        "caption": ""
+       }
+      ],
+      "captions": false,
+      "zoom": true,
+      "nav": "arrows",
+      "counter": false,
+      "auto": 0,
+      "transition": "fade"
+     },
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "uee1f198",
+     "type": "spacer",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 190,
+      "w": 12,
+      "h": 4
+     },
+     "m": null,
+     "props": {},
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "uca14ba1",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 200,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p><strong>Line version</strong></p><p>The same symbol cut into lines, with the letters set side by side.</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "body"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "uec8e0a8",
+     "type": "image",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 210,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "assetId": "live",
+      "file": "pp-t20.webp",
+      "w": 1600,
+      "h": 1200,
+      "alt": "",
+      "fit": "",
+      "zoom": true,
+      "caption": ""
+     },
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "ua741a8d",
+     "type": "gallery",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 220,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "layout": "grid",
+      "cols": 2,
+      "colsM": 1,
+      "ratio": "auto",
+      "items": [
+       {
+        "assetId": "live",
+        "file": "pp-t18.webp",
+        "w": 1600,
+        "h": 1200,
+        "alt": "",
+        "id": "gf41308a",
+        "caption": ""
+       },
+       {
+        "assetId": "live",
+        "file": "pp-t19.webp",
+        "w": 1600,
+        "h": 1200,
+        "alt": "",
+        "id": "g3978e80",
+        "caption": ""
+       }
+      ],
+      "captions": false,
+      "zoom": true,
+      "nav": "arrows",
+      "counter": false,
+      "auto": 0,
+      "transition": "fade"
+     },
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u97367f0",
+     "type": "spacer",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 230,
+      "w": 12,
+      "h": 4
+     },
+     "m": null,
+     "props": {},
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "ue2242e9",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 240,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p><strong>Interiors</strong></p><p>Reference images that set the direction for the rooms: tiled red, lit ceilings, neon corridors.</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "body"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u2f39e1b",
+     "type": "gallery",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 250,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "layout": "columns",
+      "cols": 4,
+      "colsM": 2,
+      "ratio": "auto",
+      "items": [
+       {
+        "assetId": "live",
+        "file": "pp-tr1.webp",
+        "w": 565,
+        "h": 901,
+        "alt": "",
+        "id": "g91e3ce3",
+        "caption": ""
+       },
+       {
+        "assetId": "live",
+        "file": "pp-tr2.webp",
+        "w": 720,
+        "h": 901,
+        "alt": "",
+        "id": "g3049dfa",
+        "caption": ""
+       },
+       {
+        "assetId": "live",
+        "file": "pp-tr3.webp",
+        "w": 683,
+        "h": 901,
+        "alt": "",
+        "id": "gadd854c",
+        "caption": ""
+       },
+       {
+        "assetId": "live",
+        "file": "pp-tr4.webp",
+        "w": 775,
+        "h": 901,
+        "alt": "",
+        "id": "gf56c911",
+        "caption": ""
+       },
+       {
+        "assetId": "live",
+        "file": "pp-tr5.webp",
+        "w": 764,
+        "h": 901,
+        "alt": "",
+        "id": "gf8a13e2",
+        "caption": ""
+       },
+       {
+        "assetId": "live",
+        "file": "pp-tr6.webp",
+        "w": 901,
+        "h": 868,
+        "alt": "",
+        "id": "g2fe9dbf",
+        "caption": ""
+       },
+       {
+        "assetId": "live",
+        "file": "pp-tr7.webp",
+        "w": 901,
+        "h": 686,
+        "alt": "",
+        "id": "ga9cdc5f",
+        "caption": ""
+       },
+       {
+        "assetId": "live",
+        "file": "pp-tr8.webp",
+        "w": 901,
+        "h": 838,
+        "alt": "",
+        "id": "gc511430",
+        "caption": ""
+       }
+      ],
+      "captions": false,
+      "zoom": true,
+      "nav": "arrows",
+      "counter": false,
+      "auto": 0,
+      "transition": "fade"
+     },
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u4b4d9a6",
+     "type": "link",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 260,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "text": "Practical Practice",
+      "href": "/pp",
+      "newTab": false,
+      "style": "underline"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u931ef29",
+     "type": "link",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 270,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "text": "Back to top",
+      "href": "#",
+      "newTab": false,
+      "style": "underline"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    }
+   ],
+   "h1": "",
+   "id": "pp-teng",
+   "num": "",
+   "section": "",
+   "slug": "pp-teng",
+   "title": "Téng",
+   "layout": "master",
+   "kind": "page",
+   "stack": [],
+   "pin": {
+    "place": "top",
+    "fixed": false,
+    "show": "all",
+    "pages": [],
+    "h": "",
+    "hM": "",
+    "gap": "",
+    "gapM": ""
+   },
+   "box": {
+    "shadow": "none",
+    "card": "none"
+   },
+   "parent": "pp-other",
+   "date": "",
+   "excerpt": "Night club, identity and motion",
+   "featured": false,
+   "ownLayout": true,
+   "colset": {
+    "cols": 1,
+    "align": "spread",
+    "spans": [
+     12
+    ],
+    "colsM": 1,
+    "gutter": 30,
+    "gutterM": 20
+   },
+   "header": true,
+   "cover": {
+    "assetId": "live",
+    "file": "pp-cover-teng.webp",
+    "w": 898,
+    "h": 1200,
+    "alt": "Téng"
+   }
+  },
+  "pp-dar-jacir": {
+   "css": "",
+   "desc": "",
+   "els": [
+    {
+     "id": "u7a26360",
+     "type": "link",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 0,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "text": "Practical Practice",
+      "href": "/pp",
+      "newTab": false,
+      "style": "underline"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u561a8a6",
+     "type": "spacer",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 10,
+      "w": 12,
+      "h": 4
+     },
+     "m": null,
+     "props": {},
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u1183a91",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 20,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p>Dar Yusuf Nasri Jacir is an art and cultural museum in Bethlehem. The identity starts from the house itself.</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "body"
+     },
+     "own": {
+      "x": 0,
+      "w": 8,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "ud7acc07",
+     "type": "spacer",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 30,
+      "w": 12,
+      "h": 4
+     },
+     "m": null,
+     "props": {},
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "ub90ebe9",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 40,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p><strong>Logo</strong></p><p>The front of the house, its name in Arabic calligraphy, and what it does.</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "body"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u4df1c3b",
+     "type": "image",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 50,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "assetId": "live",
+      "file": "pp-dar5.webp",
+      "w": 842,
+      "h": 632,
+      "alt": "",
+      "fit": "",
+      "zoom": true,
+      "caption": ""
+     },
+     "own": {
+      "x": 2,
+      "w": 8,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u28c8a69",
+     "type": "spacer",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 60,
+      "w": 12,
+      "h": 4
+     },
+     "m": null,
+     "props": {},
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u8618471",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 70,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p><strong>Parts</strong></p><p>House, name and line can each be used alone, under set conditions.</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "body"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u8486309",
+     "type": "gallery",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 80,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "layout": "grid",
+      "cols": 2,
+      "colsM": 1,
+      "ratio": "auto",
+      "items": [
+       {
+        "assetId": "live",
+        "file": "pp-dar7.webp",
+        "w": 700,
+        "h": 524,
+        "alt": "",
+        "id": "gdf000ee",
+        "caption": ""
+       },
+       {
+        "assetId": "live",
+        "file": "pp-dar2.webp",
+        "w": 1200,
+        "h": 900,
+        "alt": "",
+        "id": "gd9a37d7",
+        "caption": ""
+       }
+      ],
+      "captions": false,
+      "zoom": true,
+      "nav": "arrows",
+      "counter": false,
+      "auto": 0,
+      "transition": "fade"
+     },
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u5cd6ec7",
+     "type": "spacer",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 90,
+      "w": 12,
+      "h": 4
+     },
+     "m": null,
+     "props": {},
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u53e7599",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 100,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p><strong>Structure</strong></p><p>The spaces between the parts are measured from the drawing.</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "body"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u12be659",
+     "type": "image",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 110,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "assetId": "live",
+      "file": "pp-dar6.webp",
+      "w": 1097,
+      "h": 636,
+      "alt": "",
+      "fit": "",
+      "zoom": true,
+      "caption": ""
+     },
+     "own": {
+      "x": 2,
+      "w": 8,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u6a4ef0c",
+     "type": "spacer",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 120,
+      "w": 12,
+      "h": 4
+     },
+     "m": null,
+     "props": {},
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "ue9db214",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 130,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p><strong>Colour</strong></p><p>One green, called Punk Green, with black and white.</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "body"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u42a4a64",
+     "type": "image",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 140,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "assetId": "live",
+      "file": "pp-dar3.webp",
+      "w": 1200,
+      "h": 900,
+      "alt": "",
+      "fit": "",
+      "zoom": true,
+      "caption": ""
+     },
+     "own": {
+      "x": 2,
+      "w": 8,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "uf005eee",
+     "type": "gallery",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 150,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "layout": "grid",
+      "cols": 2,
+      "colsM": 1,
+      "ratio": "auto",
+      "items": [
+       {
+        "assetId": "live",
+        "file": "pp-dar8.webp",
+        "w": 620,
+        "h": 660,
+        "alt": "",
+        "id": "gc1cd831",
+        "caption": ""
+       },
+       {
+        "assetId": "live",
+        "file": "pp-dar9.webp",
+        "w": 620,
+        "h": 660,
+        "alt": "",
+        "id": "g4b4be09",
+        "caption": ""
+       }
+      ],
+      "captions": false,
+      "zoom": true,
+      "nav": "arrows",
+      "counter": false,
+      "auto": 0,
+      "transition": "fade"
+     },
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u22a9e65",
+     "type": "spacer",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 160,
+      "w": 12,
+      "h": 4
+     },
+     "m": null,
+     "props": {},
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u6f148ac",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 170,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p><strong>Website</strong></p><p>darjacir.com, in English, Arabic and Spanish.</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "body"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u8a86570",
+     "type": "image",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 180,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "assetId": "live",
+      "file": "pp-dar-web-0.webp",
+      "w": 1440,
+      "h": 900,
+      "alt": "",
+      "fit": "",
+      "zoom": true,
+      "caption": ""
+     },
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "ud365df0",
+     "type": "gallery",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 190,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "layout": "grid",
+      "cols": 2,
+      "colsM": 1,
+      "ratio": "auto",
+      "items": [
+       {
+        "assetId": "live",
+        "file": "pp-dar-web-1.webp",
+        "w": 1440,
+        "h": 900,
+        "alt": "",
+        "id": "g0f2e6d9",
+        "caption": ""
+       },
+       {
+        "assetId": "live",
+        "file": "pp-dar-web-2.webp",
+        "w": 1440,
+        "h": 900,
+        "alt": "",
+        "id": "g136b92d",
+        "caption": ""
+       },
+       {
+        "assetId": "live",
+        "file": "pp-dar-web-3.webp",
+        "w": 1440,
+        "h": 900,
+        "alt": "",
+        "id": "gae8e36c",
+        "caption": ""
+       },
+       {
+        "assetId": "live",
+        "file": "pp-dar-web-4.webp",
+        "w": 1440,
+        "h": 900,
+        "alt": "",
+        "id": "ga07d730",
+        "caption": ""
+       }
+      ],
+      "captions": false,
+      "zoom": true,
+      "nav": "arrows",
+      "counter": false,
+      "auto": 0,
+      "transition": "fade"
+     },
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "ud367d93",
+     "type": "link",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 200,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "text": "darjacir.com",
+      "href": "https://darjacir.com",
+      "newTab": true,
+      "style": "underline"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u369cc51",
+     "type": "link",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 210,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "text": "Practical Practice",
+      "href": "/pp",
+      "newTab": false,
+      "style": "underline"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "ue574738",
+     "type": "link",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 220,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "text": "Back to top",
+      "href": "#",
+      "newTab": false,
+      "style": "underline"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    }
+   ],
+   "h1": "",
+   "id": "pp-dar-jacir",
+   "num": "",
+   "section": "",
+   "slug": "pp-dar-jacir",
+   "title": "Dar Yusuf Nasri Jacir",
+   "layout": "master",
+   "kind": "page",
+   "stack": [],
+   "pin": {
+    "place": "top",
+    "fixed": false,
+    "show": "all",
+    "pages": [],
+    "h": "",
+    "hM": "",
+    "gap": "",
+    "gapM": ""
+   },
+   "box": {
+    "shadow": "none",
+    "card": "none"
+   },
+   "parent": "pp-other",
+   "date": "",
+   "excerpt": "Art and cultural museum, Bethlehem",
+   "featured": false,
+   "ownLayout": true,
+   "colset": {
+    "cols": 1,
+    "align": "spread",
+    "spans": [
+     12
+    ],
+    "colsM": 1,
+    "gutter": 30,
+    "gutterM": 20
+   },
+   "header": true,
+   "cover": {
+    "assetId": "live",
+    "file": "pp-cover-dar.webp",
+    "w": 898,
+    "h": 1200,
+    "alt": "Dar Yusuf Nasri Jacir"
+   }
+  },
+  "pp-holz": {
+   "css": "",
+   "desc": "",
+   "els": [
+    {
+     "id": "uacbaf60",
+     "type": "link",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 0,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "text": "Practical Practice",
+      "href": "/pp",
+      "newTab": false,
+      "style": "underline"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "ubbfd81d",
+     "type": "spacer",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 10,
+      "w": 12,
+      "h": 4
+     },
+     "m": null,
+     "props": {},
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u042d643",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 20,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p>Holz is German for wood. The identity is for a workshop that makes custom carpentry.</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "body"
+     },
+     "own": {
+      "x": 0,
+      "w": 8,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u5c08206",
+     "type": "spacer",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 30,
+      "w": 12,
+      "h": 4
+     },
+     "m": null,
+     "props": {},
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u3aac359",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 40,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p><strong>Idea</strong></p><p>The rings of a tree are like a fingerprint. No two are the same, and each one holds a story.</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "body"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u3aefec9",
+     "type": "gallery",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 50,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "layout": "grid",
+      "cols": 2,
+      "colsM": 1,
+      "ratio": "auto",
+      "items": [
+       {
+        "assetId": "live",
+        "file": "pp-h02.webp",
+        "w": 1200,
+        "h": 1698,
+        "alt": "",
+        "id": "g9e185f7",
+        "caption": ""
+       },
+       {
+        "assetId": "live",
+        "file": "pp-h03.webp",
+        "w": 1200,
+        "h": 1698,
+        "alt": "",
+        "id": "g5dc8fa0",
+        "caption": ""
+       }
+      ],
+      "captions": false,
+      "zoom": true,
+      "nav": "arrows",
+      "counter": false,
+      "auto": 0,
+      "transition": "fade"
+     },
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u1c1dd99",
+     "type": "spacer",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 60,
+      "w": 12,
+      "h": 4
+     },
+     "m": null,
+     "props": {},
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "uc939d33",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 70,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p><strong>Mark</strong></p><p>The two drawn as one: the edge of a cut trunk, filled with the lines of a finger.</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "body"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u658edf5",
+     "type": "image",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 80,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "assetId": "live",
+      "file": "pp-h04.webp",
+      "w": 1200,
+      "h": 1698,
+      "alt": "",
+      "fit": "",
+      "zoom": true,
+      "caption": ""
+     },
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u94b05ce",
+     "type": "image",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 90,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "assetId": "live",
+      "file": "pp-hb1.webp",
+      "w": 1600,
+      "h": 1132,
+      "alt": "",
+      "fit": "",
+      "zoom": true,
+      "caption": ""
+     },
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u5c6499a",
+     "type": "spacer",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 100,
+      "w": 12,
+      "h": 4
+     },
+     "m": null,
+     "props": {},
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "ue961904",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 110,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p><strong>Letters</strong></p><p>Built on a grid and cut like joints. The mark can stand in for the O.</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "body"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "udb65647",
+     "type": "gallery",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 120,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "layout": "grid",
+      "cols": 2,
+      "colsM": 1,
+      "ratio": "auto",
+      "items": [
+       {
+        "assetId": "live",
+        "file": "pp-h05.webp",
+        "w": 1200,
+        "h": 1698,
+        "alt": "",
+        "id": "g6d95c2f",
+        "caption": ""
+       },
+       {
+        "assetId": "live",
+        "file": "pp-h06.webp",
+        "w": 1200,
+        "h": 1698,
+        "alt": "",
+        "id": "gb479af4",
+        "caption": ""
+       },
+       {
+        "assetId": "live",
+        "file": "pp-h07.webp",
+        "w": 1200,
+        "h": 1698,
+        "alt": "",
+        "id": "g31e596a",
+        "caption": ""
+       },
+       {
+        "assetId": "live",
+        "file": "pp-h08.webp",
+        "w": 1200,
+        "h": 1698,
+        "alt": "",
+        "id": "ga8af1a4",
+        "caption": ""
+       }
+      ],
+      "captions": false,
+      "zoom": true,
+      "nav": "arrows",
+      "counter": false,
+      "auto": 0,
+      "transition": "fade"
+     },
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u25891f4",
+     "type": "spacer",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 130,
+      "w": 12,
+      "h": 4
+     },
+     "m": null,
+     "props": {},
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u5ddc0a3",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 140,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p><strong>Stationery</strong></p><p>The grain runs across every sheet, so each piece looks cut from the same block.</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "body"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u83f3653",
+     "type": "image",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 150,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "assetId": "live",
+      "file": "pp-hb7.webp",
+      "w": 1600,
+      "h": 1132,
+      "alt": "",
+      "fit": "",
+      "zoom": true,
+      "caption": ""
+     },
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u4bcceaf",
+     "type": "image",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 160,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "assetId": "live",
+      "file": "pp-hb6.webp",
+      "w": 1600,
+      "h": 1132,
+      "alt": "",
+      "fit": "",
+      "zoom": true,
+      "caption": ""
+     },
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u8e01af3",
+     "type": "gallery",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 170,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "layout": "grid",
+      "cols": 2,
+      "colsM": 1,
+      "ratio": "auto",
+      "items": [
+       {
+        "assetId": "live",
+        "file": "pp-hb3.webp",
+        "w": 1600,
+        "h": 1132,
+        "alt": "",
+        "id": "g1dea857",
+        "caption": ""
+       },
+       {
+        "assetId": "live",
+        "file": "pp-hb4.webp",
+        "w": 1600,
+        "h": 1132,
+        "alt": "",
+        "id": "g5396273",
+        "caption": ""
+       },
+       {
+        "assetId": "live",
+        "file": "pp-hb5.webp",
+        "w": 1600,
+        "h": 1132,
+        "alt": "",
+        "id": "gc4b10e4",
+        "caption": ""
+       },
+       {
+        "assetId": "live",
+        "file": "pp-hb8.webp",
+        "w": 1600,
+        "h": 1132,
+        "alt": "",
+        "id": "g1e83107",
+        "caption": ""
+       },
+       {
+        "assetId": "live",
+        "file": "pp-hb2.webp",
+        "w": 1600,
+        "h": 1132,
+        "alt": "",
+        "id": "ga7327fa",
+        "caption": ""
+       },
+       {
+        "assetId": "live",
+        "file": "pp-hb9.webp",
+        "w": 1600,
+        "h": 1132,
+        "alt": "",
+        "id": "g95b3b20",
+        "caption": ""
+       }
+      ],
+      "captions": false,
+      "zoom": true,
+      "nav": "arrows",
+      "counter": false,
+      "auto": 0,
+      "transition": "fade"
+     },
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "ue73ee93",
+     "type": "spacer",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 180,
+      "w": 12,
+      "h": 4
+     },
+     "m": null,
+     "props": {},
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u9484fd5",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 190,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p><strong>Second version</strong></p><p>Four letters, two rows, one line of the hand.</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "body"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u2d10bb2",
+     "type": "gallery",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 200,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "layout": "grid",
+      "cols": 2,
+      "colsM": 1,
+      "ratio": "auto",
+      "items": [
+       {
+        "assetId": "live",
+        "file": "pp-h12.webp",
+        "w": 1200,
+        "h": 1698,
+        "alt": "",
+        "id": "g42f9297",
+        "caption": ""
+       },
+       {
+        "assetId": "live",
+        "file": "pp-h13.webp",
+        "w": 1200,
+        "h": 1698,
+        "alt": "",
+        "id": "g083ab48",
+        "caption": ""
+       },
+       {
+        "assetId": "live",
+        "file": "pp-h14.webp",
+        "w": 1200,
+        "h": 1698,
+        "alt": "",
+        "id": "g8d07b6c",
+        "caption": ""
+       },
+       {
+        "assetId": "live",
+        "file": "pp-h17.webp",
+        "w": 1200,
+        "h": 1698,
+        "alt": "",
+        "id": "ge27903a",
+        "caption": ""
+       },
+       {
+        "assetId": "live",
+        "file": "pp-h16.webp",
+        "w": 1200,
+        "h": 1698,
+        "alt": "",
+        "id": "gfdb21c8",
+        "caption": ""
+       },
+       {
+        "assetId": "live",
+        "file": "pp-h18.webp",
+        "w": 1200,
+        "h": 1698,
+        "alt": "",
+        "id": "g46e5f1a",
+        "caption": ""
+       }
+      ],
+      "captions": false,
+      "zoom": true,
+      "nav": "arrows",
+      "counter": false,
+      "auto": 0,
+      "transition": "fade"
+     },
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u5b193db",
+     "type": "link",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 210,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "text": "Practical Practice",
+      "href": "/pp",
+      "newTab": false,
+      "style": "underline"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u362b3ee",
+     "type": "link",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 220,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "text": "Back to top",
+      "href": "#",
+      "newTab": false,
+      "style": "underline"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    }
+   ],
+   "h1": "",
+   "id": "pp-holz",
+   "num": "",
+   "section": "",
+   "slug": "pp-holz",
+   "title": "Holz",
+   "layout": "master",
+   "kind": "page",
+   "stack": [],
+   "pin": {
+    "place": "top",
+    "fixed": false,
+    "show": "all",
+    "pages": [],
+    "h": "",
+    "hM": "",
+    "gap": "",
+    "gapM": ""
+   },
+   "box": {
+    "shadow": "none",
+    "card": "none"
+   },
+   "parent": "pp-other",
+   "date": "",
+   "excerpt": "Identity, 2016",
+   "featured": false,
+   "ownLayout": true,
+   "colset": {
+    "cols": 1,
+    "align": "spread",
+    "spans": [
+     12
+    ],
+    "colsM": 1,
+    "gutter": 30,
+    "gutterM": 20
+   },
+   "header": true,
+   "cover": {
+    "assetId": "live",
+    "file": "pp-cover-holz.webp",
+    "w": 898,
+    "h": 1200,
+    "alt": "Holz"
+   }
+  },
+  "pp-bold": {
+   "css": "",
+   "desc": "",
+   "els": [
+    {
+     "id": "u0b039e5",
+     "type": "link",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 0,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "text": "Practical Practice",
+      "href": "/pp",
+      "newTab": false,
+      "style": "underline"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u9c39d6c",
+     "type": "image",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 10,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "assetId": "live",
+      "file": "pp-bold-mark.webp",
+      "w": 898,
+      "h": 1200,
+      "alt": "",
+      "fit": "",
+      "zoom": true,
+      "caption": ""
+     },
+     "own": {
+      "x": 3,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u1288fb3",
+     "type": "link",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 20,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "text": "Practical Practice",
+      "href": "/pp",
+      "newTab": false,
+      "style": "underline"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u08c7c49",
+     "type": "link",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 30,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "text": "Back to top",
+      "href": "#",
+      "newTab": false,
+      "style": "underline"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    }
+   ],
+   "h1": "",
+   "id": "pp-bold",
+   "num": "",
+   "section": "",
+   "slug": "pp-bold",
+   "title": "BOLD Bespoke Design",
+   "layout": "master",
+   "kind": "page",
+   "stack": [],
+   "pin": {
+    "place": "top",
+    "fixed": false,
+    "show": "all",
+    "pages": [],
+    "h": "",
+    "hM": "",
+    "gap": "",
+    "gapM": ""
+   },
+   "box": {
+    "shadow": "none",
+    "card": "none"
+   },
+   "parent": "pp-other",
+   "date": "",
+   "excerpt": "Identity",
+   "featured": false,
+   "ownLayout": true,
+   "colset": {
+    "cols": 1,
+    "align": "spread",
+    "spans": [
+     12
+    ],
+    "colsM": 1,
+    "gutter": 30,
+    "gutterM": 20
+   },
+   "header": true,
+   "cover": {
+    "assetId": "live",
+    "file": "pp-cover-bold.webp",
+    "w": 898,
+    "h": 1200,
+    "alt": "BOLD Bespoke Design"
+   }
   }
  }
 }
