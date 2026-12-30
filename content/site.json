@@ -6887,6 +6887,160 @@
      }
     },
     {
+     "id": "uapph1",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 140,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p>The app</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "heading"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "uappt1",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 140,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p>We built a phone app to take bookings and run the business: the day, clients, money, hours, email and studio. The names and numbers on these screens are invented.</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "body"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "uapph2",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 140,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p>New booking</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "heading"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "uappt2",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 140,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p>A client is booked in one screen, and time can be blocked in the same place.</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "body"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "uappbook",
+     "type": "gallery",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 150,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "layout": "grid",
+      "cols": 2,
+      "colsM": 1,
+      "ratio": "auto",
+      "items": [
+       {
+        "assetId": "live",
+        "file": "pp-bdapp-book.webp",
+        "w": 900,
+        "h": 1708,
+        "alt": "Body Dept app, book screen",
+        "id": "gappbook",
+        "caption": ""
+       },
+       {
+        "assetId": "live",
+        "file": "pp-bdapp-block.webp",
+        "w": 900,
+        "h": 1708,
+        "alt": "Body Dept app, block screen",
+        "id": "gappblock",
+        "caption": ""
+       }
+      ],
+      "captions": false,
+      "zoom": true,
+      "nav": "arrows",
+      "counter": false,
+      "auto": 0,
+      "transition": "fade"
+     },
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
      "id": "ufab958f",
      "type": "text",
      "col": 1,
@@ -6957,20 +7111,20 @@
       "items": [
        {
         "assetId": "live",
-        "file": "pp-b-today.webp",
-        "w": 1600,
-        "h": 1000,
-        "alt": "",
-        "id": "g1bcb9f1",
+        "file": "pp-bdapp-today.webp",
+        "w": 900,
+        "h": 1708,
+        "alt": "Body Dept app, today screen",
+        "id": "gapptoday",
         "caption": ""
        },
        {
         "assetId": "live",
-        "file": "pp-b-month.webp",
-        "w": 1600,
-        "h": 1000,
-        "alt": "",
-        "id": "g84070c9",
+        "file": "pp-bdapp-month.webp",
+        "w": 900,
+        "h": 1708,
+        "alt": "Body Dept app, month screen",
+        "id": "gappmonth",
         "caption": ""
        }
       ],
@@ -7059,20 +7213,20 @@
       "items": [
        {
         "assetId": "live",
-        "file": "pp-b-clients.webp",
-        "w": 1600,
-        "h": 1000,
-        "alt": "",
-        "id": "g17ef759",
+        "file": "pp-bdapp-clients.webp",
+        "w": 900,
+        "h": 1708,
+        "alt": "Body Dept app, clients screen",
+        "id": "gappclients",
         "caption": ""
        },
        {
         "assetId": "live",
-        "file": "pp-b-ticket.webp",
-        "w": 1600,
-        "h": 1000,
-        "alt": "",
-        "id": "g1f745e0",
+        "file": "pp-bdapp-client.webp",
+        "w": 900,
+        "h": 1708,
+        "alt": "Body Dept app, client screen",
+        "id": "gappclient",
         "caption": ""
        }
       ],
@@ -7102,7 +7256,7 @@
      },
      "m": null,
      "props": {
-      "html": "<p>Money</p>",
+      "html": "<p>Money and hours</p>",
       "align": "left",
       "font": "sans",
       "indent": false,
@@ -7128,7 +7282,7 @@
      },
      "m": null,
      "props": {
-      "html": "<p>Received, owed and upcoming, against a goal for the month. Promo codes are made in the same place.</p>",
+      "html": "<p>Received, owed and upcoming, against a goal for the month. Promo codes and the working hours of each day are set in the same place.</p>",
       "align": "left",
       "font": "sans",
       "indent": false,
@@ -7161,20 +7315,29 @@
       "items": [
        {
         "assetId": "live",
-        "file": "pp-b-money.webp",
-        "w": 1600,
-        "h": 1000,
-        "alt": "",
-        "id": "g5773462",
+        "file": "pp-bdapp-money.webp",
+        "w": 900,
+        "h": 1708,
+        "alt": "Body Dept app, money screen",
+        "id": "gappmoney",
         "caption": ""
        },
        {
         "assetId": "live",
-        "file": "pp-b-promo.webp",
-        "w": 1600,
-        "h": 1000,
-        "alt": "",
-        "id": "gbaaeaf0",
+        "file": "pp-bdapp-promo.webp",
+        "w": 900,
+        "h": 1708,
+        "alt": "Body Dept app, promo screen",
+        "id": "gapppromo",
+        "caption": ""
+       },
+       {
+        "assetId": "live",
+        "file": "pp-bdapp-hours.webp",
+        "w": 900,
+        "h": 1708,
+        "alt": "Body Dept app, hours screen",
+        "id": "gapphours",
         "caption": ""
        }
       ],
@@ -7184,86 +7347,6 @@
       "counter": false,
       "auto": 0,
       "transition": "fade"
-     },
-     "own": {
-      "x": 0,
-      "w": 12,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
-     "id": "uc1a204c",
-     "type": "text",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 230,
-      "w": 12,
-      "h": 8
-     },
-     "m": null,
-     "props": {
-      "html": "<p>Plan</p>",
-      "align": "left",
-      "font": "sans",
-      "indent": false,
-      "size": "",
-      "style": "heading"
-     },
-     "own": {
-      "x": 0,
-      "w": 6,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
-     "id": "u56df9a6",
-     "type": "text",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 230,
-      "w": 12,
-      "h": 8
-     },
-     "m": null,
-     "props": {
-      "html": "<p>Working hours for each day, beside a map of when people really book.</p>",
-      "align": "left",
-      "font": "sans",
-      "indent": false,
-      "size": "",
-      "style": "body"
-     },
-     "own": {
-      "x": 0,
-      "w": 6,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
-     "id": "ubf44394",
-     "type": "image",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 240,
-      "w": 12,
-      "h": 8
-     },
-     "m": null,
-     "props": {
-      "assetId": "live",
-      "file": "pp-b-plan.webp",
-      "w": 1600,
-      "h": 1000,
-      "alt": "",
-      "fit": "",
-      "zoom": true,
-      "caption": ""
      },
      "own": {
       "x": 0,
@@ -7343,20 +7426,29 @@
       "items": [
        {
         "assetId": "live",
-        "file": "pp-b-email.webp",
-        "w": 1600,
-        "h": 1000,
-        "alt": "",
-        "id": "g8cc6f40",
+        "file": "pp-bdapp-write.webp",
+        "w": 900,
+        "h": 1708,
+        "alt": "Body Dept app, write screen",
+        "id": "gappwrite",
         "caption": ""
        },
        {
         "assetId": "live",
-        "file": "pp-b-studio.webp",
-        "w": 1600,
-        "h": 1000,
-        "alt": "",
-        "id": "gaa70c0a",
+        "file": "pp-bdapp-mail.webp",
+        "w": 900,
+        "h": 1708,
+        "alt": "Body Dept app, mail screen",
+        "id": "gappmail",
+        "caption": ""
+       },
+       {
+        "assetId": "live",
+        "file": "pp-bdapp-studio.webp",
+        "w": 900,
+        "h": 1708,
+        "alt": "Body Dept app, studio screen",
+        "id": "gappstudio",
         "caption": ""
        }
       ],
