@@ -4913,7 +4913,7 @@
      "col": 1,
      "d": {
       "x": 0,
-      "y": 40,
+      "y": 10,
       "w": 12,
       "h": 8
      },
@@ -4938,7 +4938,7 @@
      "type": "posts",
      "d": {
       "x": 0,
-      "y": 50,
+      "y": 20,
       "w": 12,
       "h": 8
      },
@@ -5014,7 +5014,7 @@
      "col": 1,
      "d": {
       "x": 0,
-      "y": 70,
+      "y": 30,
       "w": 12,
       "h": 8
      },
@@ -5040,7 +5040,7 @@
      "col": 1,
      "d": {
       "x": 0,
-      "y": 80,
+      "y": 40,
       "w": 12,
       "h": 8
      },
@@ -5116,7 +5116,7 @@
      "col": 1,
      "d": {
       "x": 0,
-      "y": 100,
+      "y": 50,
       "w": 12,
       "h": 8
      },
@@ -5142,7 +5142,7 @@
      "col": 1,
      "d": {
       "x": 0,
-      "y": 110,
+      "y": 60,
       "w": 12,
       "h": 8
      },
@@ -5168,7 +5168,7 @@
      "col": 1,
      "d": {
       "x": 0,
-      "y": 120,
+      "y": 70,
       "w": 12,
       "h": 8
      },
@@ -5196,7 +5196,7 @@
      "col": 1,
      "d": {
       "x": 0,
-      "y": 130,
+      "y": 80,
       "w": 12,
       "h": 8
      },
@@ -5222,7 +5222,7 @@
      "col": 1,
      "d": {
       "x": 0,
-      "y": 140,
+      "y": 90,
       "w": 12,
       "h": 8
      },
@@ -5248,7 +5248,7 @@
      "col": 1,
      "d": {
       "x": 0,
-      "y": 150,
+      "y": 100,
       "w": 12,
       "h": 8
      },
@@ -5279,14 +5279,18 @@
      "col": 1,
      "d": {
       "x": 0,
-      "y": 160,
+      "y": 110,
       "w": 12,
       "h": 8
      },
      "m": null,
      "props": {
-      "heading": "Professional Experience",
+      "heading": "Design Practice",
       "rows": [
+       [
+        "2026",
+        "Body Dept. Identity, film, website and booking system"
+       ],
        [
         "Sep 2018 – Present",
         "Founding Director, Samt for Art and Research"
@@ -5302,7 +5306,30 @@
        [
         "",
         "Leads the digital strategy and brand identity for the Bethlehem-based institution under the direction of Emily Jacir. Developed a contemporary web infrastructure that preserves the historical integrity of the center while ensuring its accessibility to an international digital audience."
-       ],
+       ]
+      ]
+     },
+     "own": {
+      "x": 0,
+      "w": 8,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "ucvart",
+     "type": "list",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 120,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "heading": "Art Practice",
+      "rows": [
        [
         "April 2019",
         "Guest Curator, Darat Al Funun (The Lab)"
@@ -5334,7 +5361,7 @@
      "col": 1,
      "d": {
       "x": 0,
-      "y": 170,
+      "y": 130,
       "w": 12,
       "h": 8
      },
@@ -5401,7 +5428,7 @@
      "col": 1,
      "d": {
       "x": 0,
-      "y": 180,
+      "y": 140,
       "w": 12,
       "h": 8
      },
@@ -5436,7 +5463,7 @@
      "col": 1,
      "d": {
       "x": 0,
-      "y": 190,
+      "y": 150,
       "w": 12,
       "h": 8
      },
@@ -5475,7 +5502,7 @@
      "col": 1,
      "d": {
       "x": 0,
-      "y": 200,
+      "y": 160,
       "w": 12,
       "h": 8
      },
@@ -5529,7 +5556,7 @@
      "col": 1,
      "d": {
       "x": 0,
-      "y": 210,
+      "y": 170,
       "w": 12,
       "h": 8
      },
@@ -5564,7 +5591,7 @@
      "col": 1,
      "d": {
       "x": 0,
-      "y": 220,
+      "y": 180,
       "w": 12,
       "h": 8
      },
@@ -5860,7 +5887,7 @@
      "col": 1,
      "d": {
       "x": 0,
-      "y": 0,
+      "y": 10,
       "w": 12,
       "h": 8
      },
@@ -5912,7 +5939,7 @@
      "col": 1,
      "d": {
       "x": 0,
-      "y": 20,
+      "y": 30,
       "w": 12,
       "h": 8
      },
@@ -5938,7 +5965,7 @@
      "col": 1,
      "d": {
       "x": 0,
-      "y": 30,
+      "y": 40,
       "w": 12,
       "h": 8
      },
@@ -6170,7 +6197,7 @@
      "col": 1,
      "d": {
       "x": 0,
-      "y": 50,
+      "y": 60,
       "w": 12,
       "h": 8
      },
@@ -6196,7 +6223,7 @@
      "col": 1,
      "d": {
       "x": 0,
-      "y": 60,
+      "y": 70,
       "w": 12,
       "h": 8
      },
@@ -6243,7 +6270,7 @@
      "col": 1,
      "d": {
       "x": 0,
-      "y": 80,
+      "y": 90,
       "w": 12,
       "h": 8
      },
@@ -6269,7 +6296,7 @@
      "col": 1,
      "d": {
       "x": 0,
-      "y": 90,
+      "y": 100,
       "w": 12,
       "h": 8
      },
@@ -6323,7 +6350,7 @@
      "col": 1,
      "d": {
       "x": 0,
-      "y": 110,
+      "y": 120,
       "w": 12,
       "h": 8
      },
@@ -6349,7 +6376,7 @@
      "col": 1,
      "d": {
       "x": 0,
-      "y": 120,
+      "y": 130,
       "w": 12,
       "h": 8
      },
@@ -6403,12 +6430,226 @@
      }
     },
     {
-     "id": "u5a2eefa",
+     "id": "usxh1",
      "type": "text",
      "col": 1,
      "d": {
       "x": 0,
       "y": 140,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p>Virtual Exhibition Template</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "heading"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "usxt1",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 150,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p>The website is a strict one-page view, helping the audience focus their attention into a singularity of space and avoiding the distractions of page navigation and links.</p><p>Artworks are carefully arranged in a linear format to construct a vertical narrative, controlling the view of the audience.</p><p>To preserve the integrity of video works, players are stripped of skip, rewind and play-speed buttons.</p><p>All artistic and curatorial credits are listed in the footer of the page, to allow the narrative of the exhibition to flow organically with no distraction of title.</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "body"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "usxi1",
+     "type": "image",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 160,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "assetId": "live",
+      "file": "pp-samt-template.webp",
+      "w": 1235,
+      "h": 3408,
+      "alt": "The exhibition template on a phone, with its parts labelled",
+      "fit": "",
+      "zoom": true,
+      "caption": ""
+     },
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "usxt2",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 170,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p>Two previous exhibitions from the archive.</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "body"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "usxi2",
+     "type": "image",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 180,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "assetId": "live",
+      "file": "pp-samt-archive.webp",
+      "w": 740,
+      "h": 880,
+      "alt": "Two previous virtual exhibitions",
+      "fit": "",
+      "zoom": true,
+      "caption": ""
+     },
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "usxh2",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 190,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p>Physical Exhibitions and Seminars</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "heading"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "usxt3",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 200,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p>Samt’s physical happenings take shape under the name Sawt. It strives to domesticate gallery spaces and intellectualise domestic ones.</p><p>Sawt events are curated in dialogue with the digital issue and perform as forums for free discussion and verbal feedback.</p><p>Sawt’s main target is to instigate a dialogue between the artist and their audience through seminars, public Q&amp;As and open discussions.</p><p>All events must be casual, low cost, not exceed 4 days and be in direct reference to the virtual exhibition.</p><p>Previous events happened in collaboration with Darat Al Funun, Amman / Tate Exchange, London / Grey Noise Gallery, Dubai / Satellite Art Space, Dubai. Curated by Walid Al Wawi.</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "body"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "usxi3",
+     "type": "image",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 210,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "assetId": "live",
+      "file": "pp-samt-sawt.webp",
+      "w": 1730,
+      "h": 1810,
+      "alt": "Posts from Grey Noise, Tate Exchange, Darat Al Funun and Samt",
+      "fit": "",
+      "zoom": true,
+      "caption": ""
+     },
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u5a2eefa",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 220,
       "w": 12,
       "h": 8
      },
@@ -6434,7 +6675,7 @@
      "col": 1,
      "d": {
       "x": 0,
-      "y": 140,
+      "y": 230,
       "w": 12,
       "h": 8
      },
@@ -6460,7 +6701,7 @@
      "col": 1,
      "d": {
       "x": 0,
-      "y": 150,
+      "y": 240,
       "w": 12,
       "h": 8
      },
