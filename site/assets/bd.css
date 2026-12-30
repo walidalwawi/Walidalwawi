@@ -1,4 +1,4 @@
-/* PUBLISHED myad722r */
+/* PUBLISHED myadegrz */
 /* FONTS */
 @import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:ital,wght@0,400;1,400&family=Inter:ital,wght@0,400;1,400&display=swap");
 
@@ -2584,6 +2584,9 @@ background: transparent;
 .bd-e-u32b06db .bd-i-gab96ce6 {
 --r: 1.333;
 }
+.bd-e-u32b06db .bd-i-2dfl28g3 {
+--r: 1.338;
+}
 .bd-site .bd-e-ufb1b93e .bd-gi {
 grid-template-columns: repeat(12, minmax(0, 1fr));
 }
@@ -4743,7 +4746,7 @@ overscroll-behavior-x: contain;
 scrollbar-width: none;
 }
 .bd-site .bd-pg-pp-body-dept .bd-el.bd-e-u32b06db.bd-gallery .bd-gi > figure {
-flex: 0 0 100% !important;
+flex: 0 0 calc((100% - var(--bd-gap)) / 2) !important;
 width: auto !important;
 min-width: 0;
 margin: 0;
@@ -4752,6 +4755,9 @@ margin: 0;
 width: 100% !important;
 max-width: 100% !important;
 height: auto !important;
+aspect-ratio: 1.3384 !important;
+object-fit: cover !important;
+object-position: 50% 0 !important;
 }
 .bd-site .bd-pg-pp-body-dept .bd-el.bd-e-ufb1b93e.bd-gallery .bd-gi {
 display: flex !important;

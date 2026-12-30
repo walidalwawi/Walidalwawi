@@ -932,7 +932,7 @@
   },
   "seeV1": true,
   "cssTidyV1": true,
-  "pubDot": 1,
+  "pubDot": 2,
   "home": "mnu0sh01",
   "sets": {},
   "stack": [
@@ -6522,6 +6522,18 @@
         "alt": "",
         "id": "gab96ce6",
         "caption": ""
+       },
+       {
+        "id": "2dfl28g3",
+        "assetId": "live",
+        "file": "img-0216.jpeg",
+        "alt": "IMG 0216",
+        "caption": "",
+        "w": 1317,
+        "h": 984,
+        "fx": 8,
+        "fy": 6,
+        "fw": 32
        }
       ],
       "captions": false,
@@ -7507,9 +7519,9 @@
    "listGap": 14,
    "cover": {
     "assetId": "live",
-    "file": "card-pp-body-dept-img-8813.png",
-    "w": 3180,
-    "h": 2384,
+    "file": "card-pp-body-dept-img-0215.jpeg",
+    "w": 1322,
+    "h": 993,
     "alt": "Body Dept"
    }
   },
