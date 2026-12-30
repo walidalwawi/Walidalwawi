@@ -932,7 +932,7 @@
   },
   "seeV1": true,
   "cssTidyV1": true,
-  "pubDot": 1,
+  "pubDot": 2,
   "home": "mnu0sh01",
   "sets": {},
   "stack": [
@@ -5163,6 +5163,37 @@
      }
     },
     {
+     "id": "u0e4cbdf",
+     "type": "list",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 190,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "heading": "Education",
+      "rows": [
+       [
+        "2017",
+        "Master’s in Fine Art, Central Saint Martins, London"
+       ],
+       [
+        "2015",
+        "Bachelor’s in Animation and Graphic Design"
+       ]
+      ]
+     },
+     "own": {
+      "x": 0,
+      "w": 8,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
      "id": "u8e372a2",
      "type": "list",
      "col": 1,
@@ -5179,14 +5210,6 @@
        [
         "2017 on",
         "Samt for Art and Research. Founding director. Exhibitions, programmes, journal and library."
-       ],
-       [
-        "2022 on",
-        "Samt Alternative Art School. Founder"
-       ],
-       [
-        "2019",
-        "Qala 0.8900, Darat al Funun, Amman. Curator"
        ]
       ],
       "pt": 0
@@ -5252,32 +5275,24 @@
         "Body Dept. Identity, film, website and booking system"
        ],
        [
-        "2026",
-        "Sheet system. Website engine and editor behind three sites"
+        "2021",
+        "Téng, night club. Identity and motion"
        ],
        [
-        "2019",
-        "Reem Kelani, Why Do I Love Her? Promotional video"
+        "2020",
+        "Dar Yusuf Nasri Jacir, art and cultural museum, Bethlehem. Identity and website"
        ],
        [
         "2016",
         "Holz. Identity"
        ],
        [
+        "2015",
+        "BOLD Bespoke Design. Identity"
+       ],
+       [
         "2009",
         "Kevin Abdulrahman, THE BOOK on What Ever You’re Into. Creative design"
-       ],
-       [
-        "",
-        "Dar Yusuf Nasri Jacir, art and cultural museum, Bethlehem. Identity and website"
-       ],
-       [
-        "",
-        "Téng, night club. Identity and motion"
-       ],
-       [
-        "",
-        "BOLD Bespoke Design. Identity"
        ]
       ]
      },
@@ -5305,37 +5320,6 @@
        [
         "",
         "Art direction, brand identity, visual storytelling, experience design, exhibition curation, artist mentorship, typography, video, installation"
-       ]
-      ]
-     },
-     "own": {
-      "x": 0,
-      "w": 8,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
-     "id": "u0e4cbdf",
-     "type": "list",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 190,
-      "w": 12,
-      "h": 8
-     },
-     "m": null,
-     "props": {
-      "heading": "Education",
-      "rows": [
-       [
-        "2017",
-        "Master’s in Fine Art, Central Saint Martins, London"
-       ],
-       [
-        "",
-        "Bachelor’s in Animation and Graphic Design"
        ]
       ]
      },

@@ -930,7 +930,7 @@ rwAll();
 if (!root.__bdRail) {
 root.__bdRail = true;
 var rail = null;
-var rlB = function () { return [].slice.call(rail.querySelectorAll("button:not(.is-top)")); };
+var rlB = function () { return [].slice.call(rail.querySelectorAll("button")); };
 var rlMax = function () { return Math.max(0, document.documentElement.scrollHeight - window.innerHeight); };
 var rlTop = function (b) { var c = b.getAttribute("data-to"), n = c && root.querySelector("." + c); return n ? Math.max(0, Math.min(rlMax(), n.getBoundingClientRect().top + window.scrollY - 48)) : 0; };
 var rlOn = null, rlRaf = 0;
@@ -947,7 +947,7 @@ window.addEventListener("scroll", function () { if (!rlRaf) rlRaf = requestAnima
 window.addEventListener("resize", rlSync);
 root.addEventListener("pointerdown", function (ev) {
 var n = ev.target.closest && ev.target.closest(".bd-rail");
-if (!n || ev.button || rlD || ev.target.closest("button.is-top")) return;
+if (!n || ev.button || rlD) return;
 rail = n;
 rlD = { id: ev.pointerId, y: ev.clientY, tops: rlB().map(rlTop), moved: false };
 clearTimeout(rlT); rail.classList.add("is-glide");
@@ -967,7 +967,7 @@ clearTimeout(rlT); rlT = setTimeout(function () { rail.classList.remove("is-glid
 };
 root.addEventListener("pointerup", rlEnd);
 root.addEventListener("pointercancel", rlEnd);
-root.addEventListener("click", function (ev) { var b = ev.target.closest && ev.target.closest(".bd-rail button"); if (b && (!ev.detail || b.classList.contains("is-top"))) { rail = b.parentNode; rlTo(b); } });
+root.addEventListener("click", function (ev) { var b = ev.target.closest && ev.target.closest(".bd-rail button"); if (b && !ev.detail) { rail = b.parentNode; rlTo(b); } });
 root.addEventListener("contextmenu", function (ev) { if (ev.target.closest && ev.target.closest(".bd-rail")) ev.preventDefault(); });
 rlSync();
 }
