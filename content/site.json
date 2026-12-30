@@ -932,7 +932,7 @@
   },
   "seeV1": true,
   "cssTidyV1": true,
-  "pubDot": 0,
+  "pubDot": 1,
   "home": "mnu0sh01",
   "sets": {},
   "stack": [
@@ -7669,32 +7669,6 @@
      }
     },
     {
-     "id": "u9bb842f",
-     "type": "text",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 80,
-      "w": 12,
-      "h": 8
-     },
-     "m": null,
-     "props": {
-      "html": "<p>Letters</p>",
-      "align": "left",
-      "font": "sans",
-      "indent": false,
-      "size": "",
-      "style": "heading"
-     },
-     "own": {
-      "x": 0,
-      "w": 6,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
      "id": "u02f7213",
      "type": "text",
      "col": 1,
@@ -7766,32 +7740,6 @@
      "own": {
       "x": 0,
       "w": 12,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
-     "id": "u5bae2cd",
-     "type": "text",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 110,
-      "w": 12,
-      "h": 8
-     },
-     "m": null,
-     "props": {
-      "html": "<p>Symbol</p>",
-      "align": "left",
-      "font": "sans",
-      "indent": false,
-      "size": "",
-      "style": "heading"
-     },
-     "own": {
-      "x": 0,
-      "w": 6,
       "xm": 0,
       "wm": 4
      }
@@ -7975,58 +7923,6 @@
      }
     },
     {
-     "id": "ud717119",
-     "type": "text",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 180,
-      "w": 12,
-      "h": 8
-     },
-     "m": null,
-     "props": {
-      "html": "<p>Line version</p>",
-      "align": "left",
-      "font": "sans",
-      "indent": false,
-      "size": "",
-      "style": "heading"
-     },
-     "own": {
-      "x": 0,
-      "w": 6,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
-     "id": "uca14ba1",
-     "type": "text",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 180,
-      "w": 12,
-      "h": 8
-     },
-     "m": null,
-     "props": {
-      "html": "<p>The same symbol cut into lines, with the letters set side by side.</p>",
-      "align": "left",
-      "font": "sans",
-      "indent": false,
-      "size": "",
-      "style": "body"
-     },
-     "own": {
-      "x": 0,
-      "w": 6,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
      "id": "uec8e0a8",
      "type": "image",
      "col": 1,
@@ -8096,79 +7992,6 @@
       "counter": false,
       "auto": 0,
       "transition": "fade"
-     },
-     "own": {
-      "x": 0,
-      "w": 12,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
-     "id": "u2ca13dc",
-     "type": "text",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 20,
-      "w": 12,
-      "h": 8
-     },
-     "m": null,
-     "props": {
-      "html": "<p>Film</p>",
-      "align": "left",
-      "font": "sans",
-      "indent": false,
-      "size": "",
-      "style": "heading"
-     },
-     "own": {
-      "x": 0,
-      "w": 6,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
-     "id": "u6585239",
-     "type": "text",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 20,
-      "w": 12,
-      "h": 8
-     },
-     "m": null,
-     "props": {
-      "html": "<p>The snake turns into the mark.</p>",
-      "align": "left",
-      "font": "sans",
-      "indent": false,
-      "size": "",
-      "style": "body"
-     },
-     "own": {
-      "x": 0,
-      "w": 6,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
-     "id": "u035c320",
-     "type": "html",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 30,
-      "w": 12,
-      "h": 8
-     },
-     "m": null,
-     "props": {
-      "code": "<video src=\"/files/pp-teng.mp4\" poster=\"/images/pp-teng-p.webp\" autoplay muted loop playsinline style=\"display:block;width:100%;height:auto\"></video>"
      },
      "own": {
       "x": 0,
@@ -8325,6 +8148,27 @@
       "counter": false,
       "auto": 0,
       "transition": "fade"
+     },
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u035c320",
+     "type": "html",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 30,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "code": "<video src=\"/files/pp-teng.mp4\" poster=\"/images/pp-teng-p.webp\" autoplay muted loop playsinline style=\"display:block;width:100%;height:auto\"></video>"
      },
      "own": {
       "x": 0,
