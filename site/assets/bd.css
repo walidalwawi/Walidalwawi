@@ -1,4 +1,4 @@
-/* PUBLISHED mya6co6x */
+/* PUBLISHED mya6h2gd */
 /* FONTS */
 @import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:ital,wght@0,400;1,400&family=Inter:ital,wght@0,400;1,400&display=swap");
 
@@ -3571,24 +3571,6 @@ grid-column: span 6;
 align-items: undefined;
 }
 
-/* PAGE: LINK ONLY */
-.bd-flow > .bd-e-u0b039e5 {
---x: 0;
---w: 6;
-}
-.bd-flow > .bd-e-u9c39d6c {
---x: 3;
---w: 6;
-}
-.bd-flow > .bd-e-u1288fb3 {
---x: 0;
---w: 6;
-}
-.bd-flow > .bd-e-u08c7c49 {
---x: 0;
---w: 6;
-}
-
 /* LAYERS */
 :root {
 --ly-dur: 400ms;
@@ -6544,23 +6526,6 @@ grid-column: span 4;
 --cols: 1;
 --gut: var(--bd-gap);
 --rowh: undefinedpx;
-}
-/* PAGE: LINK ONLY */
-.bd-flow > .bd-e-u0b039e5 {
---x: 0;
---w: 4;
-}
-.bd-flow > .bd-e-u9c39d6c {
---x: 0;
---w: 4;
-}
-.bd-flow > .bd-e-u1288fb3 {
---x: 0;
---w: 4;
-}
-.bd-flow > .bd-e-u08c7c49 {
---x: 0;
---w: 4;
 }
 /* LAYERS */
 .bd-ly-art > .bd-panel {
