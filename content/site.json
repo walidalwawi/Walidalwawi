@@ -932,7 +932,7 @@
   },
   "seeV1": true,
   "cssTidyV1": true,
-  "pubDot": 0,
+  "pubDot": 1,
   "home": "mnu0sh01",
   "sets": {},
   "stack": [
@@ -5268,7 +5268,7 @@
      },
      "m": null,
      "props": {
-      "heading": "Design",
+      "heading": "Design projects",
       "rows": [
        [
         "2026",
@@ -5304,33 +5304,6 @@
      }
     },
     {
-     "id": "u54f47f8",
-     "type": "list",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 170,
-      "w": 12,
-      "h": 8
-     },
-     "m": null,
-     "props": {
-      "heading": "Skills",
-      "rows": [
-       [
-        "",
-        "Art direction, brand identity, visual storytelling, experience design, exhibition curation, artist mentorship, typography, video, installation"
-       ]
-      ]
-     },
-     "own": {
-      "x": 0,
-      "w": 8,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
      "id": "u13ab3f6",
      "type": "list",
      "col": 1,
@@ -5342,7 +5315,7 @@
      },
      "m": null,
      "props": {
-      "heading": "Selected exhibitions",
+      "heading": "Art exhibitions",
       "rows": [
        [
         "2024",
@@ -5445,6 +5418,33 @@
      }
     },
     {
+     "id": "u54f47f8",
+     "type": "list",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 170,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "heading": "Skills",
+      "rows": [
+       [
+        "",
+        "Art direction, brand identity, visual storytelling, experience design, exhibition curation, artist mentorship, typography, video, installation"
+       ]
+      ]
+     },
+     "own": {
+      "x": 0,
+      "w": 8,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
      "id": "u2279b12",
      "type": "list",
      "col": 1,
@@ -5503,7 +5503,7 @@
      },
      "m": null,
      "props": {
-      "heading": "Collections",
+      "heading": "Art Collections",
       "rows": [
        [
         "2020",
@@ -7458,7 +7458,7 @@
    "num": "",
    "section": "",
    "slug": "pp-body-dept",
-   "title": "Body Dept",
+   "title": "Body Department",
    "layout": "master",
    "kind": "page",
    "stack": [],
