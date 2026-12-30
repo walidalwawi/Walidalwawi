@@ -932,7 +932,7 @@
   },
   "seeV1": true,
   "cssTidyV1": true,
-  "pubDot": 1,
+  "pubDot": 2,
   "home": "mnu0sh01",
   "sets": {},
   "stack": [
@@ -5910,6 +5910,47 @@
    "desc": "",
    "els": [
     {
+     "id": "u20017c1",
+     "type": "gallery",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 0,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "layout": "fill",
+      "cols": 1,
+      "colsM": 1,
+      "ratio": "auto",
+      "items": [
+       {
+        "assetId": "live",
+        "file": "pp-i21.webp",
+        "w": 1000,
+        "h": 662,
+        "alt": "",
+        "id": "g05089a7",
+        "caption": ""
+       }
+      ],
+      "captions": false,
+      "zoom": true,
+      "nav": "arrows",
+      "counter": false,
+      "auto": 0,
+      "transition": "fade"
+     },
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
      "id": "u29c1a54",
      "type": "text",
      "col": 1,
@@ -6210,15 +6251,6 @@
         "h": 878,
         "alt": "",
         "id": "g63ebbf5",
-        "caption": ""
-       },
-       {
-        "assetId": "live",
-        "file": "pp-i21.webp",
-        "w": 1000,
-        "h": 662,
-        "alt": "",
-        "id": "g05089a7",
         "caption": ""
        },
        {
@@ -6776,6 +6808,47 @@
    "desc": "",
    "els": [
     {
+     "id": "u32b06db",
+     "type": "gallery",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 0,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "layout": "fill",
+      "cols": 1,
+      "colsM": 1,
+      "ratio": "auto",
+      "items": [
+       {
+        "assetId": "live",
+        "file": "pp-bd6.webp",
+        "w": 1200,
+        "h": 900,
+        "alt": "",
+        "id": "gab96ce6",
+        "caption": ""
+       }
+      ],
+      "captions": false,
+      "zoom": true,
+      "nav": "arrows",
+      "counter": false,
+      "auto": 0,
+      "transition": "fade"
+     },
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
      "id": "u383887d",
      "type": "text",
      "col": 1,
@@ -7123,34 +7196,6 @@
      "m": null,
      "props": {
       "code": "<video src=\"/files/pp-body.mp4\" poster=\"/images/pp-body-p.webp\" autoplay muted loop playsinline style=\"display:block;width:100%;height:auto\"></video>"
-     },
-     "own": {
-      "x": 0,
-      "w": 12,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
-     "id": "ud274fbd",
-     "type": "image",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 100,
-      "w": 12,
-      "h": 8
-     },
-     "m": null,
-     "props": {
-      "assetId": "live",
-      "file": "pp-bd6.webp",
-      "w": 1200,
-      "h": 900,
-      "alt": "",
-      "fit": "",
-      "zoom": true,
-      "caption": ""
      },
      "own": {
       "x": 0,
@@ -7909,6 +7954,47 @@
    "desc": "",
    "els": [
     {
+     "id": "u88da3d9",
+     "type": "gallery",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 0,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "layout": "fill",
+      "cols": 1,
+      "colsM": 1,
+      "ratio": "auto",
+      "items": [
+       {
+        "assetId": "live",
+        "file": "pp-t17.webp",
+        "w": 1600,
+        "h": 1200,
+        "alt": "",
+        "id": "g0850de3",
+        "caption": ""
+       }
+      ],
+      "captions": false,
+      "zoom": true,
+      "nav": "arrows",
+      "counter": false,
+      "auto": 0,
+      "transition": "fade"
+     },
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
      "id": "uad7f3fa",
      "type": "text",
      "col": 1,
@@ -7930,98 +8016,6 @@
      "own": {
       "x": 0,
       "w": 6,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
-     "id": "u42fb63c",
-     "type": "spacer",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 10,
-      "w": 12,
-      "h": 4
-     },
-     "m": null,
-     "props": {},
-     "own": {
-      "x": 0,
-      "w": 12,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
-     "id": "u2ca13dc",
-     "type": "text",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 20,
-      "w": 12,
-      "h": 8
-     },
-     "m": null,
-     "props": {
-      "html": "<p>Film</p>",
-      "align": "left",
-      "font": "sans",
-      "indent": false,
-      "size": "",
-      "style": "heading"
-     },
-     "own": {
-      "x": 0,
-      "w": 6,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
-     "id": "u6585239",
-     "type": "text",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 20,
-      "w": 12,
-      "h": 8
-     },
-     "m": null,
-     "props": {
-      "html": "<p>The snake turns into the mark.</p>",
-      "align": "left",
-      "font": "sans",
-      "indent": false,
-      "size": "",
-      "style": "body"
-     },
-     "own": {
-      "x": 0,
-      "w": 6,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
-     "id": "u035c320",
-     "type": "html",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 30,
-      "w": 12,
-      "h": 8
-     },
-     "m": null,
-     "props": {
-      "code": "<video src=\"/files/pp-teng.mp4\" poster=\"/images/pp-teng-p.webp\" autoplay muted loop playsinline style=\"display:block;width:100%;height:auto\"></video>"
-     },
-     "own": {
-      "x": 0,
-      "w": 12,
       "xm": 0,
       "wm": 4
      }
@@ -8439,34 +8433,6 @@
      }
     },
     {
-     "id": "u0042616",
-     "type": "image",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 150,
-      "w": 12,
-      "h": 8
-     },
-     "m": null,
-     "props": {
-      "assetId": "live",
-      "file": "pp-t17.webp",
-      "w": 1600,
-      "h": 1200,
-      "alt": "",
-      "fit": "",
-      "zoom": true,
-      "caption": ""
-     },
-     "own": {
-      "x": 0,
-      "w": 12,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
      "id": "u6544802",
      "type": "gallery",
      "col": 1,
@@ -8657,6 +8623,98 @@
       "counter": false,
       "auto": 0,
       "transition": "fade"
+     },
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u42fb63c",
+     "type": "spacer",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 10,
+      "w": 12,
+      "h": 4
+     },
+     "m": null,
+     "props": {},
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u2ca13dc",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 20,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p>Film</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "heading"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u6585239",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 20,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p>The snake turns into the mark.</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "body"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u035c320",
+     "type": "html",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 30,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "code": "<video src=\"/files/pp-teng.mp4\" poster=\"/images/pp-teng-p.webp\" autoplay muted loop playsinline style=\"display:block;width:100%;height:auto\"></video>"
      },
      "own": {
       "x": 0,
@@ -8941,6 +8999,56 @@
    "desc": "",
    "els": [
     {
+     "id": "u27c421d",
+     "type": "gallery",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 0,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "layout": "fill",
+      "cols": 2,
+      "colsM": 2,
+      "ratio": "auto",
+      "items": [
+       {
+        "assetId": "live",
+        "file": "pp-dar-use-house-old.webp",
+        "w": 2000,
+        "h": 1530,
+        "alt": "The house, an old photograph",
+        "id": "g1e274e9",
+        "caption": ""
+       },
+       {
+        "assetId": "live",
+        "file": "pp-dar-use-archive.webp",
+        "w": 984,
+        "h": 656,
+        "alt": "Newspapers from the archive",
+        "id": "g247d533",
+        "caption": ""
+       }
+      ],
+      "captions": false,
+      "zoom": true,
+      "nav": "arrows",
+      "counter": false,
+      "auto": 0,
+      "transition": "fade"
+     },
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
      "id": "u1183a91",
      "type": "text",
      "col": 1,
@@ -8952,7 +9060,7 @@
      },
      "m": null,
      "props": {
-      "html": "<p>Dar Yusuf Nasri Jacir is an art and cultural museum in Bethlehem. The identity starts from the house itself.</p>",
+      "html": "<p>Dar Yusuf Nasri Jacir is an art and cultural museum in Bethlehem. The identity starts from the house itself.</p><p>Its green is taken from the original paint on the walls of the house. Old houses used to be painted this green to keep lizards out.</p><p>The house also keeps a collection of old newspapers. Archive photograph by Emily Jacir, 2018.</p>",
       "align": "left",
       "font": "sans",
       "indent": false,
@@ -9038,34 +9146,6 @@
      }
     },
     {
-     "id": "u2210c1f",
-     "type": "image",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 30,
-      "w": 12,
-      "h": 8
-     },
-     "m": null,
-     "props": {
-      "assetId": "live",
-      "file": "pp-dar-use-house-old.webp",
-      "w": 2000,
-      "h": 1530,
-      "alt": "The house, an old photograph",
-      "fit": "",
-      "zoom": true,
-      "caption": ""
-     },
-     "own": {
-      "x": 0,
-      "w": 12,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
      "id": "u75a05d5",
      "type": "gallery",
      "col": 1,
@@ -9116,12 +9196,12 @@
      }
     },
     {
-     "id": "ud7acc07",
+     "id": "u5cd6ec7",
      "type": "spacer",
      "col": 1,
      "d": {
       "x": 0,
-      "y": 50,
+      "y": 110,
       "w": 12,
       "h": 4
      },
@@ -9135,18 +9215,18 @@
      }
     },
     {
-     "id": "udb59b1c",
+     "id": "ub109772",
      "type": "text",
      "col": 1,
      "d": {
       "x": 0,
-      "y": 60,
+      "y": 120,
       "w": 12,
       "h": 8
      },
      "m": null,
      "props": {
-      "html": "<p>Logo</p>",
+      "html": "<p>Structure</p>",
       "align": "left",
       "font": "sans",
       "indent": false,
@@ -9161,18 +9241,18 @@
      }
     },
     {
-     "id": "ub90ebe9",
+     "id": "u53e7599",
      "type": "text",
      "col": 1,
      "d": {
       "x": 0,
-      "y": 60,
+      "y": 120,
       "w": 12,
       "h": 8
      },
      "m": null,
      "props": {
-      "html": "<p>The front of the house, its name in Arabic calligraphy, and what it does.</p>",
+      "html": "<p>The spaces between the parts are measured from the drawing.</p>",
       "align": "left",
       "font": "sans",
       "indent": false,
@@ -9187,21 +9267,21 @@
      }
     },
     {
-     "id": "u4df1c3b",
+     "id": "u12be659",
      "type": "image",
      "col": 1,
      "d": {
       "x": 0,
-      "y": 70,
+      "y": 130,
       "w": 12,
       "h": 8
      },
      "m": null,
      "props": {
       "assetId": "live",
-      "file": "pp-dar5.webp",
-      "w": 842,
-      "h": 632,
+      "file": "pp-dar6.webp",
+      "w": 1097,
+      "h": 636,
       "alt": "",
       "fit": "",
       "zoom": true,
@@ -9336,12 +9416,12 @@
      }
     },
     {
-     "id": "u5cd6ec7",
+     "id": "ud7acc07",
      "type": "spacer",
      "col": 1,
      "d": {
       "x": 0,
-      "y": 110,
+      "y": 50,
       "w": 12,
       "h": 4
      },
@@ -9355,18 +9435,18 @@
      }
     },
     {
-     "id": "ub109772",
+     "id": "udb59b1c",
      "type": "text",
      "col": 1,
      "d": {
       "x": 0,
-      "y": 120,
+      "y": 60,
       "w": 12,
       "h": 8
      },
      "m": null,
      "props": {
-      "html": "<p>Structure</p>",
+      "html": "<p>Logo</p>",
       "align": "left",
       "font": "sans",
       "indent": false,
@@ -9381,18 +9461,18 @@
      }
     },
     {
-     "id": "u53e7599",
+     "id": "ub90ebe9",
      "type": "text",
      "col": 1,
      "d": {
       "x": 0,
-      "y": 120,
+      "y": 60,
       "w": 12,
       "h": 8
      },
      "m": null,
      "props": {
-      "html": "<p>The spaces between the parts are measured from the drawing.</p>",
+      "html": "<p>The front of the house, its name in Arabic calligraphy, and what it does.</p>",
       "align": "left",
       "font": "sans",
       "indent": false,
@@ -9407,21 +9487,21 @@
      }
     },
     {
-     "id": "u12be659",
+     "id": "u4df1c3b",
      "type": "image",
      "col": 1,
      "d": {
       "x": 0,
-      "y": 130,
+      "y": 70,
       "w": 12,
       "h": 8
      },
      "m": null,
      "props": {
       "assetId": "live",
-      "file": "pp-dar6.webp",
-      "w": 1097,
-      "h": 636,
+      "file": "pp-dar5.webp",
+      "w": 842,
+      "h": 632,
       "alt": "",
       "fit": "",
       "zoom": true,
@@ -10115,105 +10195,6 @@
      }
     },
     {
-     "id": "u4db3efd",
-     "type": "spacer",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 310,
-      "w": 12,
-      "h": 4
-     },
-     "m": null,
-     "props": {},
-     "own": {
-      "x": 0,
-      "w": 12,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
-     "id": "u88571e3",
-     "type": "text",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 320,
-      "w": 12,
-      "h": 8
-     },
-     "m": null,
-     "props": {
-      "html": "<p>Archive</p>",
-      "align": "left",
-      "font": "sans",
-      "indent": false,
-      "size": "",
-      "style": "heading"
-     },
-     "own": {
-      "x": 0,
-      "w": 6,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
-     "id": "u0c2936c",
-     "type": "text",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 320,
-      "w": 12,
-      "h": 8
-     },
-     "m": null,
-     "props": {
-      "html": "<p>The house keeps a collection of old newspapers. Photograph by Emily Jacir, 2018.</p>",
-      "align": "left",
-      "font": "sans",
-      "indent": false,
-      "size": "",
-      "style": "body"
-     },
-     "own": {
-      "x": 0,
-      "w": 6,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
-     "id": "u680ae4e",
-     "type": "image",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 330,
-      "w": 12,
-      "h": 8
-     },
-     "m": null,
-     "props": {
-      "assetId": "live",
-      "file": "pp-dar-use-archive.webp",
-      "w": 984,
-      "h": 656,
-      "alt": "Newspapers from the archive",
-      "fit": "",
-      "zoom": true,
-      "caption": ""
-     },
-     "own": {
-      "x": 0,
-      "w": 12,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
      "id": "u22a9e65",
      "type": "spacer",
      "col": 1,
@@ -10504,6 +10485,47 @@
    "css": "",
    "desc": "",
    "els": [
+    {
+     "id": "udcb8e6c",
+     "type": "gallery",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 0,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "layout": "fill",
+      "cols": 1,
+      "colsM": 1,
+      "ratio": "auto",
+      "items": [
+       {
+        "assetId": "live",
+        "file": "pp-hb6.webp",
+        "w": 1600,
+        "h": 1132,
+        "alt": "",
+        "id": "g1e92895",
+        "caption": ""
+       }
+      ],
+      "captions": false,
+      "zoom": true,
+      "nav": "arrows",
+      "counter": false,
+      "auto": 0,
+      "transition": "fade"
+     },
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
     {
      "id": "u042d643",
      "type": "text",
@@ -11002,34 +11024,6 @@
      "props": {
       "assetId": "live",
       "file": "pp-hb7.webp",
-      "w": 1600,
-      "h": 1132,
-      "alt": "",
-      "fit": "",
-      "zoom": true,
-      "caption": ""
-     },
-     "own": {
-      "x": 0,
-      "w": 12,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
-     "id": "u4bcceaf",
-     "type": "image",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 140,
-      "w": 12,
-      "h": 8
-     },
-     "m": null,
-     "props": {
-      "assetId": "live",
-      "file": "pp-hb6.webp",
       "w": 1600,
       "h": 1132,
       "alt": "",
