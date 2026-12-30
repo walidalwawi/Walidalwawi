@@ -5163,34 +5163,6 @@
      }
     },
     {
-     "id": "ucvphoto",
-     "type": "image",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 70,
-      "w": 12,
-      "h": 8
-     },
-     "m": null,
-     "props": {
-      "assetId": "live",
-      "file": "pp-cv-portrait.jpg",
-      "w": 431,
-      "h": 567,
-      "alt": "Walid Al Wawi",
-      "fit": "",
-      "zoom": false,
-      "caption": ""
-     },
-     "own": {
-      "x": 0,
-      "w": 2,
-      "xm": 0,
-      "wm": 2
-     }
-    },
-    {
      "id": "u04db369",
      "type": "text",
      "col": 1,
@@ -5203,32 +5175,6 @@
      "m": null,
      "props": {
       "html": "<p>Palestinian artist, designer, curator, educator, and cultural practitioner with over a decade of experience in contemporary art, curatorial research, and cultural programming across the SWANA region. Founder and Director of Samt for Art and Research, with expertise in alternative arts education, artist mentorship, cultural strategy, and interdisciplinary collaborations with regional and international institutions.</p>",
-      "align": "left",
-      "font": "sans",
-      "indent": false,
-      "size": "",
-      "style": "body"
-     },
-     "own": {
-      "x": 0,
-      "w": 6,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
-     "id": "ucvcont",
-     "type": "text",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 90,
-      "w": 12,
-      "h": 8
-     },
-     "m": null,
-     "props": {
-      "html": "<p>+971 52 262 2848<br>walid@walidalwawi.com<br>www.walidalwawi.com<br>Dubai, UAE</p>",
       "align": "left",
       "font": "sans",
       "indent": false,
@@ -5597,37 +5543,6 @@
        [
         "",
         "Technical Production: Project Management, Web Development, Brand Identity, Digital Media."
-       ]
-      ]
-     },
-     "own": {
-      "x": 0,
-      "w": 8,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
-     "id": "u2052173",
-     "type": "list",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 180,
-      "w": 12,
-      "h": 8
-     },
-     "m": null,
-     "props": {
-      "heading": "References",
-      "rows": [
-       [
-        "",
-        "Doctor Sultan Saud Al Qasimi"
-       ],
-       [
-        "",
-        "Artist Emily Jacir"
        ]
       ]
      },
