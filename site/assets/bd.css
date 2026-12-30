@@ -1,4 +1,4 @@
-/* PUBLISHED mya20dck */
+/* PUBLISHED mya2f9jp */
 /* FONTS */
 @import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:ital,wght@0,400;1,400&family=Inter:ital,wght@0,400;1,400&display=swap");
 
@@ -3179,6 +3179,22 @@ align-items: undefined;
 --x: 0;
 --w: 8;
 }
+.bd-flow > .bd-e-u549dcde {
+--x: 0;
+--w: 12;
+}
+.bd-flow > .bd-e-u284ae53 {
+--x: 0;
+--w: 6;
+}
+.bd-flow > .bd-e-u2210c1f {
+--x: 0;
+--w: 12;
+}
+.bd-flow > .bd-e-u75a05d5 {
+--x: 0;
+--w: 12;
+}
 .bd-flow > .bd-e-ud7acc07 {
 --x: 0;
 --w: 12;
@@ -3231,6 +3247,74 @@ align-items: undefined;
 --x: 0;
 --w: 12;
 }
+.bd-flow > .bd-e-u3c3ec4c {
+--x: 0;
+--w: 12;
+}
+.bd-flow > .bd-e-ucb3696b {
+--x: 0;
+--w: 6;
+}
+.bd-flow > .bd-e-u804062a {
+--x: 0;
+--w: 12;
+}
+.bd-flow > .bd-e-ubd50eed {
+--x: 0;
+--w: 12;
+}
+.bd-flow > .bd-e-ue7ee558 {
+--x: 0;
+--w: 6;
+}
+.bd-flow > .bd-e-ub3ffc31 {
+--x: 0;
+--w: 12;
+}
+.bd-flow > .bd-e-u289b11b {
+--x: 0;
+--w: 12;
+}
+.bd-flow > .bd-e-u9b4dac8 {
+--x: 0;
+--w: 6;
+}
+.bd-flow > .bd-e-uab4437d {
+--x: 0;
+--w: 12;
+}
+.bd-flow > .bd-e-uf2d8e9b {
+--x: 0;
+--w: 6;
+}
+.bd-flow > .bd-e-u5632191 {
+--x: 3;
+--w: 6;
+}
+.bd-flow > .bd-e-u7eaab97 {
+--x: 0;
+--w: 12;
+}
+.bd-flow > .bd-e-uf18b578 {
+--x: 0;
+--w: 6;
+}
+.bd-flow > .bd-e-u9410aef {
+--x: 0;
+--w: 12;
+}
+.bd-flow > .bd-e-u4db3efd {
+--x: 0;
+--w: 12;
+}
+.bd-flow > .bd-e-u0c2936c {
+--x: 0;
+--w: 6;
+}
+.bd-flow > .bd-e-u680ae4e {
+--x: 2;
+--w: 8;
+}
 .bd-flow > .bd-e-u22a9e65 {
 --x: 0;
 --w: 12;
@@ -3259,6 +3343,18 @@ align-items: undefined;
 --x: 0;
 --w: 6;
 }
+.bd-site .bd-e-u75a05d5 .bd-gi {
+grid-template-columns: repeat(12, minmax(0, 1fr));
+}
+.bd-site .bd-e-u75a05d5 .bd-gi > figure {
+grid-column: span 6;
+}
+.bd-e-u75a05d5 .bd-gi {
+--cols: 2;
+--gut: var(--bd-gap);
+--rowh: undefinedpx;
+align-items: undefined;
+}
 .bd-site .bd-e-u8486309 .bd-gi {
 grid-template-columns: repeat(12, minmax(0, 1fr));
 }
@@ -3278,6 +3374,18 @@ grid-template-columns: repeat(12, minmax(0, 1fr));
 grid-column: span 6;
 }
 .bd-e-uf005eee .bd-gi {
+--cols: 2;
+--gut: var(--bd-gap);
+--rowh: undefinedpx;
+align-items: undefined;
+}
+.bd-site .bd-e-u9410aef .bd-gi {
+grid-template-columns: repeat(12, minmax(0, 1fr));
+}
+.bd-site .bd-e-u9410aef .bd-gi > figure {
+grid-column: span 6;
+}
+.bd-e-u9410aef .bd-gi {
 --cols: 2;
 --gut: var(--bd-gap);
 --rowh: undefinedpx;
@@ -6039,6 +6147,22 @@ grid-column: span 4;
 --x: 0;
 --w: 4;
 }
+.bd-flow > .bd-e-u549dcde {
+--x: 0;
+--w: 4;
+}
+.bd-flow > .bd-e-u284ae53 {
+--x: 0;
+--w: 4;
+}
+.bd-flow > .bd-e-u2210c1f {
+--x: 0;
+--w: 4;
+}
+.bd-flow > .bd-e-u75a05d5 {
+--x: 0;
+--w: 4;
+}
 .bd-flow > .bd-e-ud7acc07 {
 --x: 0;
 --w: 4;
@@ -6091,6 +6215,74 @@ grid-column: span 4;
 --x: 0;
 --w: 4;
 }
+.bd-flow > .bd-e-u3c3ec4c {
+--x: 0;
+--w: 4;
+}
+.bd-flow > .bd-e-ucb3696b {
+--x: 0;
+--w: 4;
+}
+.bd-flow > .bd-e-u804062a {
+--x: 0;
+--w: 4;
+}
+.bd-flow > .bd-e-ubd50eed {
+--x: 0;
+--w: 4;
+}
+.bd-flow > .bd-e-ue7ee558 {
+--x: 0;
+--w: 4;
+}
+.bd-flow > .bd-e-ub3ffc31 {
+--x: 0;
+--w: 4;
+}
+.bd-flow > .bd-e-u289b11b {
+--x: 0;
+--w: 4;
+}
+.bd-flow > .bd-e-u9b4dac8 {
+--x: 0;
+--w: 4;
+}
+.bd-flow > .bd-e-uab4437d {
+--x: 0;
+--w: 4;
+}
+.bd-flow > .bd-e-uf2d8e9b {
+--x: 0;
+--w: 4;
+}
+.bd-flow > .bd-e-u5632191 {
+--x: 0;
+--w: 4;
+}
+.bd-flow > .bd-e-u7eaab97 {
+--x: 0;
+--w: 4;
+}
+.bd-flow > .bd-e-uf18b578 {
+--x: 0;
+--w: 4;
+}
+.bd-flow > .bd-e-u9410aef {
+--x: 0;
+--w: 4;
+}
+.bd-flow > .bd-e-u4db3efd {
+--x: 0;
+--w: 4;
+}
+.bd-flow > .bd-e-u0c2936c {
+--x: 0;
+--w: 4;
+}
+.bd-flow > .bd-e-u680ae4e {
+--x: 0;
+--w: 4;
+}
 .bd-flow > .bd-e-u22a9e65 {
 --x: 0;
 --w: 4;
@@ -6119,6 +6311,17 @@ grid-column: span 4;
 --x: 0;
 --w: 4;
 }
+.bd-site .bd-e-u75a05d5 .bd-gi {
+grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.bd-site .bd-e-u75a05d5 .bd-gi > figure {
+grid-column: span 4;
+}
+.bd-e-u75a05d5 .bd-gi {
+--cols: 1;
+--gut: var(--bd-gap);
+--rowh: undefinedpx;
+}
 .bd-site .bd-e-u8486309 .bd-gi {
 grid-template-columns: repeat(4, minmax(0, 1fr));
 }
@@ -6137,6 +6340,17 @@ grid-template-columns: repeat(4, minmax(0, 1fr));
 grid-column: span 4;
 }
 .bd-e-uf005eee .bd-gi {
+--cols: 1;
+--gut: var(--bd-gap);
+--rowh: undefinedpx;
+}
+.bd-site .bd-e-u9410aef .bd-gi {
+grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.bd-site .bd-e-u9410aef .bd-gi > figure {
+grid-column: span 4;
+}
+.bd-e-u9410aef .bd-gi {
 --cols: 1;
 --gut: var(--bd-gap);
 --rowh: undefinedpx;

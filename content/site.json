@@ -932,7 +932,7 @@
   },
   "seeV1": true,
   "cssTidyV1": true,
-  "pubDot": 0,
+  "pubDot": 1,
   "home": "mnu0sh01",
   "sets": {},
   "stack": [
@@ -9534,7 +9534,7 @@
      }
     },
     {
-     "id": "ud7acc07",
+     "id": "u549dcde",
      "type": "spacer",
      "col": 1,
      "d": {
@@ -9553,12 +9553,135 @@
      }
     },
     {
-     "id": "ub90ebe9",
+     "id": "u284ae53",
      "type": "text",
      "col": 1,
      "d": {
       "x": 0,
       "y": 40,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p><strong>House</strong></p><p>The front of this house became the logo.</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "body"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u2210c1f",
+     "type": "image",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 50,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "assetId": "live",
+      "file": "pp-dar-house-old.webp",
+      "w": 2000,
+      "h": 1530,
+      "alt": "The house, an old photograph",
+      "fit": "",
+      "zoom": true,
+      "caption": ""
+     },
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u75a05d5",
+     "type": "gallery",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 60,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "layout": "grid",
+      "cols": 2,
+      "colsM": 1,
+      "ratio": "auto",
+      "items": [
+       {
+        "assetId": "live",
+        "file": "pp-dar-house-now.webp",
+        "w": 1945,
+        "h": 1954,
+        "alt": "The house today",
+        "id": "g0ed3210",
+        "caption": ""
+       },
+       {
+        "assetId": "live",
+        "file": "pp-dar-house-drawing.webp",
+        "w": 1764,
+        "h": 1342,
+        "alt": "A drawing of the house",
+        "id": "ga20c449",
+        "caption": ""
+       }
+      ],
+      "captions": false,
+      "zoom": true,
+      "nav": "arrows",
+      "counter": false,
+      "auto": 0,
+      "transition": "fade"
+     },
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "ud7acc07",
+     "type": "spacer",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 70,
+      "w": 12,
+      "h": 4
+     },
+     "m": null,
+     "props": {},
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "ub90ebe9",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 80,
       "w": 12,
       "h": 8
      },
@@ -9584,7 +9707,7 @@
      "col": 1,
      "d": {
       "x": 0,
-      "y": 50,
+      "y": 90,
       "w": 12,
       "h": 8
      },
@@ -9612,7 +9735,7 @@
      "col": 1,
      "d": {
       "x": 0,
-      "y": 60,
+      "y": 100,
       "w": 12,
       "h": 4
      },
@@ -9631,7 +9754,7 @@
      "col": 1,
      "d": {
       "x": 0,
-      "y": 70,
+      "y": 110,
       "w": 12,
       "h": 8
      },
@@ -9657,7 +9780,7 @@
      "col": 1,
      "d": {
       "x": 0,
-      "y": 80,
+      "y": 120,
       "w": 12,
       "h": 8
      },
@@ -9707,7 +9830,7 @@
      "col": 1,
      "d": {
       "x": 0,
-      "y": 90,
+      "y": 130,
       "w": 12,
       "h": 4
      },
@@ -9726,7 +9849,7 @@
      "col": 1,
      "d": {
       "x": 0,
-      "y": 100,
+      "y": 140,
       "w": 12,
       "h": 8
      },
@@ -9752,7 +9875,7 @@
      "col": 1,
      "d": {
       "x": 0,
-      "y": 110,
+      "y": 150,
       "w": 12,
       "h": 8
      },
@@ -9780,7 +9903,7 @@
      "col": 1,
      "d": {
       "x": 0,
-      "y": 120,
+      "y": 160,
       "w": 12,
       "h": 4
      },
@@ -9799,7 +9922,7 @@
      "col": 1,
      "d": {
       "x": 0,
-      "y": 130,
+      "y": 170,
       "w": 12,
       "h": 8
      },
@@ -9825,7 +9948,7 @@
      "col": 1,
      "d": {
       "x": 0,
-      "y": 140,
+      "y": 180,
       "w": 12,
       "h": 8
      },
@@ -9853,7 +9976,7 @@
      "col": 1,
      "d": {
       "x": 0,
-      "y": 150,
+      "y": 190,
       "w": 12,
       "h": 8
      },
@@ -9898,12 +10021,451 @@
      }
     },
     {
+     "id": "u3c3ec4c",
+     "type": "spacer",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 200,
+      "w": 12,
+      "h": 4
+     },
+     "m": null,
+     "props": {},
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "ucb3696b",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 210,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p><strong>Plaque</strong></p><p>The logo cut into bronze and steel, at the entrance. Made by Tai Pomara, 2019.</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "body"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u804062a",
+     "type": "image",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 220,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "assetId": "live",
+      "file": "pp-dar-plaque.webp",
+      "w": 2000,
+      "h": 1500,
+      "alt": "The plaque at the entrance",
+      "fit": "",
+      "zoom": true,
+      "caption": ""
+     },
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "ubd50eed",
+     "type": "spacer",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 230,
+      "w": 12,
+      "h": 4
+     },
+     "m": null,
+     "props": {},
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "ue7ee558",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 240,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p><strong>Car</strong></p><p>A Peugeot painted in the green, with the logo stencilled on it. Nothing Impossible, by Duncan Campbell and Samer Barbari, 2018.</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "body"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "ub3ffc31",
+     "type": "image",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 250,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "assetId": "live",
+      "file": "pp-dar-car.webp",
+      "w": 2000,
+      "h": 1498,
+      "alt": "The car in the garden",
+      "fit": "",
+      "zoom": true,
+      "caption": ""
+     },
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u289b11b",
+     "type": "image",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 260,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "assetId": "live",
+      "file": "pp-dar-car-film.webp",
+      "w": 1416,
+      "h": 499,
+      "alt": "The car being painted, from the film",
+      "fit": "",
+      "zoom": true,
+      "caption": ""
+     },
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u9b4dac8",
+     "type": "link",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 270,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "text": "Watch the film on darjacir.com",
+      "href": "https://darjacir.com/Nothing-Impossible-Duncan-Campbell-and-Samer-Barbari",
+      "newTab": true,
+      "style": "underline"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "uab4437d",
+     "type": "spacer",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 280,
+      "w": 12,
+      "h": 4
+     },
+     "m": null,
+     "props": {},
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "uf2d8e9b",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 290,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p><strong>Door</strong></p><p>The door and the shutters are in the same green.</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "body"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u5632191",
+     "type": "image",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 300,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "assetId": "live",
+      "file": "pp-dar-door.webp",
+      "w": 1190,
+      "h": 1584,
+      "alt": "The green door",
+      "fit": "",
+      "zoom": true,
+      "caption": ""
+     },
+     "own": {
+      "x": 3,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u7eaab97",
+     "type": "spacer",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 310,
+      "w": 12,
+      "h": 4
+     },
+     "m": null,
+     "props": {},
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "uf18b578",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 320,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p><strong>Announcements</strong></p><p>The logo and the green on the museum’s posts.</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "body"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u9410aef",
+     "type": "gallery",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 330,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "layout": "grid",
+      "cols": 2,
+      "colsM": 1,
+      "ratio": "auto",
+      "items": [
+       {
+        "assetId": "live",
+        "file": "pp-dar-poster-listening.webp",
+        "w": 1600,
+        "h": 1600,
+        "alt": "(Un)building Listenings",
+        "id": "g6b7b5ea",
+        "caption": ""
+       },
+       {
+        "assetId": "live",
+        "file": "pp-dar-poster-giving.webp",
+        "w": 1941,
+        "h": 1940,
+        "alt": "Giving Tuesday",
+        "id": "gc2dc60d",
+        "caption": ""
+       }
+      ],
+      "captions": false,
+      "zoom": true,
+      "nav": "arrows",
+      "counter": false,
+      "auto": 0,
+      "transition": "fade"
+     },
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u4db3efd",
+     "type": "spacer",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 340,
+      "w": 12,
+      "h": 4
+     },
+     "m": null,
+     "props": {},
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u0c2936c",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 350,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p><strong>Archive</strong></p><p>The house keeps a collection of old newspapers. Photograph by Emily Jacir, 2018.</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "body"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u680ae4e",
+     "type": "image",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 360,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "assetId": "live",
+      "file": "pp-dar-archive.webp",
+      "w": 984,
+      "h": 656,
+      "alt": "Newspapers from the archive",
+      "fit": "",
+      "zoom": true,
+      "caption": ""
+     },
+     "own": {
+      "x": 2,
+      "w": 8,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
      "id": "u22a9e65",
      "type": "spacer",
      "col": 1,
      "d": {
       "x": 0,
-      "y": 160,
+      "y": 370,
       "w": 12,
       "h": 4
      },
@@ -9922,7 +10484,7 @@
      "col": 1,
      "d": {
       "x": 0,
-      "y": 170,
+      "y": 380,
       "w": 12,
       "h": 8
      },
@@ -9948,7 +10510,7 @@
      "col": 1,
      "d": {
       "x": 0,
-      "y": 180,
+      "y": 390,
       "w": 12,
       "h": 8
      },
@@ -9976,7 +10538,7 @@
      "col": 1,
      "d": {
       "x": 0,
-      "y": 190,
+      "y": 400,
       "w": 12,
       "h": 8
      },
@@ -10044,7 +10606,7 @@
      "col": 1,
      "d": {
       "x": 0,
-      "y": 200,
+      "y": 410,
       "w": 12,
       "h": 8
      },
@@ -10068,7 +10630,7 @@
      "col": 1,
      "d": {
       "x": 0,
-      "y": 210,
+      "y": 420,
       "w": 12,
       "h": 8
      },
@@ -10092,7 +10654,7 @@
      "col": 1,
      "d": {
       "x": 0,
-      "y": 220,
+      "y": 430,
       "w": 12,
       "h": 8
      },
