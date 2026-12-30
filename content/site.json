@@ -932,7 +932,7 @@
   },
   "seeV1": true,
   "cssTidyV1": true,
-  "pubDot": 0,
+  "pubDot": 1,
   "home": "mnu0sh01",
   "sets": {},
   "stack": [
@@ -6013,10 +6013,10 @@
      },
      "m": null,
      "props": {
-      "layout": "slides",
-      "cols": 1,
+      "layout": "strip",
+      "cols": 3,
       "colsM": 1,
-      "ratio": "auto",
+      "ratio": "16/9",
       "items": [
        {
         "assetId": "live",
@@ -6243,8 +6243,8 @@
       "transition": "fade"
      },
      "own": {
-      "x": 2,
-      "w": 8,
+      "x": 0,
+      "w": 12,
       "xm": 0,
       "wm": 4
      }
@@ -6383,7 +6383,7 @@
      },
      "own": {
       "x": 0,
-      "w": 12,
+      "w": 8,
       "xm": 0,
       "wm": 4
      }
@@ -6560,7 +6560,7 @@
      },
      "own": {
       "x": 0,
-      "w": 12,
+      "w": 9,
       "xm": 0,
       "wm": 4
      }
