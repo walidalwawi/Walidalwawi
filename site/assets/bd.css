@@ -1,4 +1,4 @@
-/* PUBLISHED mya97job */
+/* PUBLISHED myab9gn8 */
 /* FONTS */
 @import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:ital,wght@0,400;1,400&family=Inter:ital,wght@0,400;1,400&display=swap");
 
@@ -4427,11 +4427,10 @@ display: none;
 .bd-rail {
 position: fixed;
 left: 16px;
-top: 50%;
+top: var(--bd-wt, 50px);
 z-index: 30;
 display: flex;
 flex-direction: column;
-transform: translateY(-50%);
 font-size: var(--bd-ms);
 line-height: 1;
 touch-action: none;
@@ -4497,6 +4496,7 @@ transition: none;
 @media (max-width: 999px) {
 .bd-rail {
 left: 0;
+top: calc(var(--bd-wt, 50px) - 8px);
 padding: 8px 4px;
 }
 .bd-rail button {
