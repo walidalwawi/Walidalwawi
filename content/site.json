@@ -932,7 +932,7 @@
   },
   "seeV1": true,
   "cssTidyV1": true,
-  "pubDot": 2,
+  "pubDot": 0,
   "home": "mnu0sh01",
   "sets": {},
   "stack": [
@@ -5769,7 +5769,8 @@
         "h": 1772,
         "fx": 8,
         "fy": 6,
-        "fw": 32
+        "fw": 32,
+        "focus": "top"
        },
        {
         "id": "x7vy1lfg",
@@ -5781,7 +5782,8 @@
         "h": 1334,
         "fx": 16,
         "fy": 12,
-        "fw": 32
+        "fw": 32,
+        "focus": "center"
        }
       ],
       "captions": false,
@@ -5918,7 +5920,8 @@
         "h": 900,
         "alt": "",
         "id": "g8a292f0",
-        "caption": ""
+        "caption": "",
+        "focus": "bottom"
        },
        {
         "assetId": "live",
@@ -5954,7 +5957,8 @@
         "h": 900,
         "alt": "",
         "id": "g14bf149",
-        "caption": ""
+        "caption": "",
+        "focus": "center"
        },
        {
         "assetId": "live",
@@ -5981,7 +5985,8 @@
         "h": 900,
         "alt": "",
         "id": "g08f03cf",
-        "caption": ""
+        "caption": "",
+        "focus": "center"
        },
        {
         "assetId": "live",
