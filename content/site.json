@@ -4908,25 +4908,6 @@
      }
     },
     {
-     "id": "u784e409",
-     "type": "spacer",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 30,
-      "w": 12,
-      "h": 4
-     },
-     "m": null,
-     "props": {},
-     "own": {
-      "x": 0,
-      "w": 12,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
      "id": "u23005b4",
      "type": "text",
      "col": 1,
@@ -4939,51 +4920,6 @@
      "m": null,
      "props": {
       "html": "<p>Ongoing</p>",
-      "align": "left",
-      "font": "sans",
-      "indent": false,
-      "size": "",
-      "style": "heading"
-     },
-     "own": {
-      "x": 0,
-      "w": 6,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
-     "id": "u611a404",
-     "type": "spacer",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 60,
-      "w": 12,
-      "h": 4
-     },
-     "m": null,
-     "props": {},
-     "own": {
-      "x": 0,
-      "w": 12,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
-     "id": "u4e430c6",
-     "type": "text",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 70,
-      "w": 12,
-      "h": 8
-     },
-     "m": null,
-     "props": {
-      "html": "<p>Other</p>",
       "align": "left",
       "font": "sans",
       "indent": false,
@@ -5073,6 +5009,32 @@
      }
     },
     {
+     "id": "u4e430c6",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 70,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p>Other</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "heading"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
      "id": "uab94d11",
      "type": "posts",
      "col": 1,
@@ -5149,25 +5111,6 @@
      }
     },
     {
-     "id": "ufde4b86",
-     "type": "spacer",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 90,
-      "w": 12,
-      "h": 4
-     },
-     "m": null,
-     "props": {},
-     "own": {
-      "x": 0,
-      "w": 6,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
      "id": "u4ee5ab3",
      "type": "text",
      "col": 1,
@@ -5215,25 +5158,6 @@
      "own": {
       "x": 0,
       "w": 6,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
-     "id": "ube1122e",
-     "type": "spacer",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 120,
-      "w": 12,
-      "h": 4
-     },
-     "m": null,
-     "props": {},
-     "own": {
-      "x": 0,
-      "w": 12,
       "xm": 0,
       "wm": 4
      }
@@ -5308,25 +5232,6 @@
       "xm": 0,
       "wm": 4,
       "beside": true
-     }
-    },
-    {
-     "id": "u94b7e08",
-     "type": "spacer",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 150,
-      "w": 12,
-      "h": 4
-     },
-     "m": null,
-     "props": {},
-     "own": {
-      "x": 0,
-      "w": 12,
-      "xm": 0,
-      "wm": 4
      }
     },
     {
@@ -5410,25 +5315,6 @@
       "xm": 0,
       "wm": 4,
       "beside": true
-     }
-    },
-    {
-     "id": "u744728c",
-     "type": "spacer",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 180,
-      "w": 12,
-      "h": 4
-     },
-     "m": null,
-     "props": {},
-     "own": {
-      "x": 0,
-      "w": 12,
-      "xm": 0,
-      "wm": 4
      }
     },
     {
@@ -5531,25 +5417,6 @@
      }
     },
     {
-     "id": "u5f5bd8f",
-     "type": "spacer",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 210,
-      "w": 12,
-      "h": 4
-     },
-     "m": null,
-     "props": {},
-     "own": {
-      "x": 0,
-      "w": 12,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
      "id": "ue209708",
      "type": "list",
      "col": 1,
@@ -5645,25 +5512,6 @@
      }
     },
     {
-     "id": "u93b3a4f",
-     "type": "spacer",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 240,
-      "w": 12,
-      "h": 4
-     },
-     "m": null,
-     "props": {},
-     "own": {
-      "x": 0,
-      "w": 12,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
      "id": "ud6bb6d2",
      "type": "list",
      "col": 1,
@@ -5697,18 +5545,6 @@
       "xm": 0,
       "wm": 4
      }
-    },
-    {
-     "id": "q2efk7e5",
-     "type": "spacer",
-     "d": {
-      "x": 0,
-      "y": 261,
-      "w": 12,
-      "h": 4
-     },
-     "m": null,
-     "props": {}
     }
    ],
    "h1": "",
@@ -5972,25 +5808,6 @@
      "own": {
       "x": 0,
       "w": 6,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
-     "id": "u7660b4a",
-     "type": "spacer",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 10,
-      "w": 12,
-      "h": 4
-     },
-     "m": null,
-     "props": {},
-     "own": {
-      "x": 0,
-      "w": 12,
       "xm": 0,
       "wm": 4
      }
@@ -6287,25 +6104,6 @@
      }
     },
     {
-     "id": "u6fa4988",
-     "type": "spacer",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 40,
-      "w": 12,
-      "h": 4
-     },
-     "m": null,
-     "props": {},
-     "own": {
-      "x": 0,
-      "w": 12,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
      "id": "u21e0db8",
      "type": "text",
      "col": 1,
@@ -6371,25 +6169,6 @@
      "props": {
       "code": "<video src=\"/files/pp-v-site.mp4\" poster=\"/images/pp-v-site-p.webp\" autoplay muted loop playsinline style=\"display:block;width:100%;height:auto\"></video>"
      },
-     "own": {
-      "x": 0,
-      "w": 12,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
-     "id": "ufa817ae",
-     "type": "spacer",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 70,
-      "w": 12,
-      "h": 4
-     },
-     "m": null,
-     "props": {},
      "own": {
       "x": 0,
       "w": 12,
@@ -6470,25 +6249,6 @@
       "zoom": true,
       "caption": ""
      },
-     "own": {
-      "x": 0,
-      "w": 12,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
-     "id": "uf0f5e9b",
-     "type": "spacer",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 100,
-      "w": 12,
-      "h": 4
-     },
-     "m": null,
-     "props": {},
      "own": {
       "x": 0,
       "w": 12,
@@ -6608,25 +6368,6 @@
      }
     },
     {
-     "id": "uafb428e",
-     "type": "spacer",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 130,
-      "w": 12,
-      "h": 4
-     },
-     "m": null,
-     "props": {},
-     "own": {
-      "x": 0,
-      "w": 12,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
      "id": "u5a2eefa",
      "type": "text",
      "col": 1,
@@ -6702,54 +6443,6 @@
      "own": {
       "x": 0,
       "w": 12,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
-     "id": "u9ed5a1e",
-     "type": "link",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 160,
-      "w": 12,
-      "h": 8
-     },
-     "m": null,
-     "props": {
-      "text": "Practical Practice",
-      "href": "/pp",
-      "newTab": false,
-      "style": "underline"
-     },
-     "own": {
-      "x": 0,
-      "w": 6,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
-     "id": "u171168e",
-     "type": "link",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 170,
-      "w": 12,
-      "h": 8
-     },
-     "m": null,
-     "props": {
-      "text": "Back to top",
-      "href": "#",
-      "newTab": false,
-      "style": "underline"
-     },
-     "own": {
-      "x": 0,
-      "w": 6,
       "xm": 0,
       "wm": 4
      }
@@ -6875,25 +6568,6 @@
      }
     },
     {
-     "id": "ub8a9830",
-     "type": "spacer",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 10,
-      "w": 12,
-      "h": 4
-     },
-     "m": null,
-     "props": {},
-     "own": {
-      "x": 0,
-      "w": 12,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
      "id": "uf3ac592",
      "type": "text",
      "col": 1,
@@ -6966,25 +6640,6 @@
       "zoom": true,
       "caption": ""
      },
-     "own": {
-      "x": 0,
-      "w": 12,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
-     "id": "ua0a87aa",
-     "type": "spacer",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 40,
-      "w": 12,
-      "h": 4
-     },
-     "m": null,
-     "props": {},
      "own": {
       "x": 0,
       "w": 12,
@@ -7113,25 +6768,6 @@
      }
     },
     {
-     "id": "u2bdadc2",
-     "type": "spacer",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 70,
-      "w": 12,
-      "h": 4
-     },
-     "m": null,
-     "props": {},
-     "own": {
-      "x": 0,
-      "w": 12,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
      "id": "u6c38ff3",
      "type": "text",
      "col": 1,
@@ -7205,25 +6841,6 @@
      }
     },
     {
-     "id": "u65a70f6",
-     "type": "spacer",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 110,
-      "w": 12,
-      "h": 4
-     },
-     "m": null,
-     "props": {},
-     "own": {
-      "x": 0,
-      "w": 12,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
      "id": "u10e97ca",
      "type": "list",
      "col": 1,
@@ -7266,25 +6883,6 @@
      "own": {
       "x": 0,
       "w": 8,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
-     "id": "ua4e1255",
-     "type": "spacer",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 130,
-      "w": 12,
-      "h": 4
-     },
-     "m": null,
-     "props": {},
-     "own": {
-      "x": 0,
-      "w": 12,
       "xm": 0,
       "wm": 4
      }
@@ -7384,25 +6982,6 @@
       "auto": 0,
       "transition": "fade"
      },
-     "own": {
-      "x": 0,
-      "w": 12,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
-     "id": "ub10bb19",
-     "type": "spacer",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 160,
-      "w": 12,
-      "h": 4
-     },
-     "m": null,
-     "props": {},
      "own": {
       "x": 0,
       "w": 12,
@@ -7513,25 +7092,6 @@
      }
     },
     {
-     "id": "u23fdb46",
-     "type": "spacer",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 190,
-      "w": 12,
-      "h": 4
-     },
-     "m": null,
-     "props": {},
-     "own": {
-      "x": 0,
-      "w": 12,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
      "id": "u4e2904a",
      "type": "text",
      "col": 1,
@@ -7634,25 +7194,6 @@
      }
     },
     {
-     "id": "u189fbd0",
-     "type": "spacer",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 220,
-      "w": 12,
-      "h": 4
-     },
-     "m": null,
-     "props": {},
-     "own": {
-      "x": 0,
-      "w": 12,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
      "id": "uc1a204c",
      "type": "text",
      "col": 1,
@@ -7725,25 +7266,6 @@
       "zoom": true,
       "caption": ""
      },
-     "own": {
-      "x": 0,
-      "w": 12,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
-     "id": "u1f593e1",
-     "type": "spacer",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 250,
-      "w": 12,
-      "h": 4
-     },
-     "m": null,
-     "props": {},
      "own": {
       "x": 0,
       "w": 12,
@@ -7849,54 +7371,6 @@
      "own": {
       "x": 0,
       "w": 12,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
-     "id": "u9555fd1",
-     "type": "link",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 280,
-      "w": 12,
-      "h": 8
-     },
-     "m": null,
-     "props": {
-      "text": "Practical Practice",
-      "href": "/pp",
-      "newTab": false,
-      "style": "underline"
-     },
-     "own": {
-      "x": 0,
-      "w": 6,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
-     "id": "u7506f47",
-     "type": "link",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 290,
-      "w": 12,
-      "h": 8
-     },
-     "m": null,
-     "props": {
-      "text": "Back to top",
-      "href": "#",
-      "newTab": false,
-      "style": "underline"
-     },
-     "own": {
-      "x": 0,
-      "w": 6,
       "xm": 0,
       "wm": 4
      }
@@ -8021,25 +7495,6 @@
      }
     },
     {
-     "id": "ub89f93a",
-     "type": "spacer",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 40,
-      "w": 12,
-      "h": 4
-     },
-     "m": null,
-     "props": {},
-     "own": {
-      "x": 0,
-      "w": 12,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
      "id": "u948ce0b",
      "type": "text",
      "col": 1,
@@ -8112,25 +7567,6 @@
       "zoom": true,
       "caption": ""
      },
-     "own": {
-      "x": 0,
-      "w": 12,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
-     "id": "u743703a",
-     "type": "spacer",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 70,
-      "w": 12,
-      "h": 4
-     },
-     "m": null,
-     "props": {},
      "own": {
       "x": 0,
       "w": 12,
@@ -8241,25 +7677,6 @@
      }
     },
     {
-     "id": "u594d97d",
-     "type": "spacer",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 100,
-      "w": 12,
-      "h": 4
-     },
-     "m": null,
-     "props": {},
-     "own": {
-      "x": 0,
-      "w": 12,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
      "id": "u5bae2cd",
      "type": "text",
      "col": 1,
@@ -8362,25 +7779,6 @@
      }
     },
     {
-     "id": "u05938bf",
-     "type": "spacer",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 130,
-      "w": 12,
-      "h": 4
-     },
-     "m": null,
-     "props": {},
-     "own": {
-      "x": 0,
-      "w": 12,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
      "id": "uff2eedf",
      "type": "text",
      "col": 1,
@@ -8475,25 +7873,6 @@
       "auto": 0,
       "transition": "fade"
      },
-     "own": {
-      "x": 0,
-      "w": 12,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
-     "id": "uee1f198",
-     "type": "spacer",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 170,
-      "w": 12,
-      "h": 4
-     },
-     "m": null,
-     "props": {},
      "own": {
       "x": 0,
       "w": 12,
@@ -8632,25 +8011,6 @@
      }
     },
     {
-     "id": "u42fb63c",
-     "type": "spacer",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 10,
-      "w": 12,
-      "h": 4
-     },
-     "m": null,
-     "props": {},
-     "own": {
-      "x": 0,
-      "w": 12,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
      "id": "u2ca13dc",
      "type": "text",
      "col": 1,
@@ -8716,25 +8076,6 @@
      "props": {
       "code": "<video src=\"/files/pp-teng.mp4\" poster=\"/images/pp-teng-p.webp\" autoplay muted loop playsinline style=\"display:block;width:100%;height:auto\"></video>"
      },
-     "own": {
-      "x": 0,
-      "w": 12,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
-     "id": "u97367f0",
-     "type": "spacer",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 210,
-      "w": 12,
-      "h": 4
-     },
-     "m": null,
-     "props": {},
      "own": {
       "x": 0,
       "w": 12,
@@ -8897,54 +8238,6 @@
       "xm": 0,
       "wm": 4
      }
-    },
-    {
-     "id": "u4b4d9a6",
-     "type": "link",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 240,
-      "w": 12,
-      "h": 8
-     },
-     "m": null,
-     "props": {
-      "text": "Practical Practice",
-      "href": "/pp",
-      "newTab": false,
-      "style": "underline"
-     },
-     "own": {
-      "x": 0,
-      "w": 6,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
-     "id": "u931ef29",
-     "type": "link",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 250,
-      "w": 12,
-      "h": 8
-     },
-     "m": null,
-     "props": {
-      "text": "Back to top",
-      "href": "#",
-      "newTab": false,
-      "style": "underline"
-     },
-     "own": {
-      "x": 0,
-      "w": 6,
-      "xm": 0,
-      "wm": 4
-     }
     }
    ],
    "h1": "",
@@ -9075,25 +8368,6 @@
      }
     },
     {
-     "id": "u549dcde",
-     "type": "spacer",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 10,
-      "w": 12,
-      "h": 4
-     },
-     "m": null,
-     "props": {},
-     "own": {
-      "x": 0,
-      "w": 12,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
      "id": "ud6bcc47",
      "type": "text",
      "col": 1,
@@ -9196,25 +8470,6 @@
      }
     },
     {
-     "id": "u5cd6ec7",
-     "type": "spacer",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 110,
-      "w": 12,
-      "h": 4
-     },
-     "m": null,
-     "props": {},
-     "own": {
-      "x": 0,
-      "w": 12,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
      "id": "ub109772",
      "type": "text",
      "col": 1,
@@ -9287,25 +8542,6 @@
       "zoom": true,
       "caption": ""
      },
-     "own": {
-      "x": 0,
-      "w": 12,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
-     "id": "u28c8a69",
-     "type": "spacer",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 80,
-      "w": 12,
-      "h": 4
-     },
-     "m": null,
-     "props": {},
      "own": {
       "x": 0,
       "w": 12,
@@ -9416,25 +8652,6 @@
      }
     },
     {
-     "id": "ud7acc07",
-     "type": "spacer",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 50,
-      "w": 12,
-      "h": 4
-     },
-     "m": null,
-     "props": {},
-     "own": {
-      "x": 0,
-      "w": 12,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
      "id": "udb59b1c",
      "type": "text",
      "col": 1,
@@ -9507,25 +8724,6 @@
       "zoom": true,
       "caption": ""
      },
-     "own": {
-      "x": 0,
-      "w": 12,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
-     "id": "u6a4ef0c",
-     "type": "spacer",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 140,
-      "w": 12,
-      "h": 4
-     },
-     "m": null,
-     "props": {},
      "own": {
       "x": 0,
       "w": 12,
@@ -9664,25 +8862,6 @@
      }
     },
     {
-     "id": "u3c3ec4c",
-     "type": "spacer",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 180,
-      "w": 12,
-      "h": 4
-     },
-     "m": null,
-     "props": {},
-     "own": {
-      "x": 0,
-      "w": 12,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
      "id": "ua3de2cf",
      "type": "text",
      "col": 1,
@@ -9795,25 +8974,6 @@
       "auto": 0,
       "transition": "fade"
      },
-     "own": {
-      "x": 0,
-      "w": 12,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
-     "id": "ubd50eed",
-     "type": "spacer",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 210,
-      "w": 12,
-      "h": 4
-     },
-     "m": null,
-     "props": {},
      "own": {
       "x": 0,
       "w": 12,
@@ -9975,25 +9135,6 @@
      }
     },
     {
-     "id": "uab4437d",
-     "type": "spacer",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 250,
-      "w": 12,
-      "h": 4
-     },
-     "m": null,
-     "props": {},
-     "own": {
-      "x": 0,
-      "w": 12,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
      "id": "u369eae9",
      "type": "text",
      "col": 1,
@@ -10066,25 +9207,6 @@
       "zoom": true,
       "caption": ""
      },
-     "own": {
-      "x": 0,
-      "w": 12,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
-     "id": "u7eaab97",
-     "type": "spacer",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 280,
-      "w": 12,
-      "h": 4
-     },
-     "m": null,
-     "props": {},
      "own": {
       "x": 0,
       "w": 12,
@@ -10187,25 +9309,6 @@
       "auto": 0,
       "transition": "fade"
      },
-     "own": {
-      "x": 0,
-      "w": 12,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
-     "id": "u22a9e65",
-     "type": "spacer",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 340,
-      "w": 12,
-      "h": 4
-     },
-     "m": null,
-     "props": {},
      "own": {
       "x": 0,
       "w": 12,
@@ -10360,78 +9463,6 @@
       "xm": 0,
       "wm": 4
      }
-    },
-    {
-     "id": "ud367d93",
-     "type": "link",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 380,
-      "w": 12,
-      "h": 8
-     },
-     "m": null,
-     "props": {
-      "text": "darjacir.com",
-      "href": "https://darjacir.com",
-      "newTab": true,
-      "style": "underline"
-     },
-     "own": {
-      "x": 0,
-      "w": 6,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
-     "id": "u369cc51",
-     "type": "link",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 390,
-      "w": 12,
-      "h": 8
-     },
-     "m": null,
-     "props": {
-      "text": "Practical Practice",
-      "href": "/pp",
-      "newTab": false,
-      "style": "underline"
-     },
-     "own": {
-      "x": 0,
-      "w": 6,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
-     "id": "ue574738",
-     "type": "link",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 400,
-      "w": 12,
-      "h": 8
-     },
-     "m": null,
-     "props": {
-      "text": "Back to top",
-      "href": "#",
-      "newTab": false,
-      "style": "underline"
-     },
-     "own": {
-      "x": 0,
-      "w": 6,
-      "xm": 0,
-      "wm": 4
-     }
     }
    ],
    "h1": "",
@@ -10553,25 +9584,6 @@
      }
     },
     {
-     "id": "u5c08206",
-     "type": "spacer",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 10,
-      "w": 12,
-      "h": 4
-     },
-     "m": null,
-     "props": {},
-     "own": {
-      "x": 0,
-      "w": 12,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
      "id": "u00808a0",
      "type": "text",
      "col": 1,
@@ -10666,25 +9678,6 @@
       "auto": 0,
       "transition": "fade"
      },
-     "own": {
-      "x": 0,
-      "w": 12,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
-     "id": "u1c1dd99",
-     "type": "spacer",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 40,
-      "w": 12,
-      "h": 4
-     },
-     "m": null,
-     "props": {},
      "own": {
       "x": 0,
       "w": 12,
@@ -10793,25 +9786,6 @@
       "zoom": true,
       "caption": ""
      },
-     "own": {
-      "x": 0,
-      "w": 12,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
-     "id": "u5c6499a",
-     "type": "spacer",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 80,
-      "w": 12,
-      "h": 4
-     },
-     "m": null,
-     "props": {},
      "own": {
       "x": 0,
       "w": 12,
@@ -10932,25 +9906,6 @@
       "auto": 0,
       "transition": "fade"
      },
-     "own": {
-      "x": 0,
-      "w": 12,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
-     "id": "u25891f4",
-     "type": "spacer",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 110,
-      "w": 12,
-      "h": 4
-     },
-     "m": null,
-     "props": {},
      "own": {
       "x": 0,
       "w": 12,
@@ -11125,25 +10080,6 @@
      }
     },
     {
-     "id": "ue73ee93",
-     "type": "spacer",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 160,
-      "w": 12,
-      "h": 4
-     },
-     "m": null,
-     "props": {},
-     "own": {
-      "x": 0,
-      "w": 12,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
      "id": "u9ee911c",
      "type": "text",
      "col": 1,
@@ -11277,54 +10213,6 @@
      "own": {
       "x": 0,
       "w": 12,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
-     "id": "u5b193db",
-     "type": "link",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 190,
-      "w": 12,
-      "h": 8
-     },
-     "m": null,
-     "props": {
-      "text": "Practical Practice",
-      "href": "/pp",
-      "newTab": false,
-      "style": "underline"
-     },
-     "own": {
-      "x": 0,
-      "w": 6,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
-     "id": "u362b3ee",
-     "type": "link",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 200,
-      "w": 12,
-      "h": 8
-     },
-     "m": null,
-     "props": {
-      "text": "Back to top",
-      "href": "#",
-      "newTab": false,
-      "style": "underline"
-     },
-     "own": {
-      "x": 0,
-      "w": 6,
       "xm": 0,
       "wm": 4
      }
