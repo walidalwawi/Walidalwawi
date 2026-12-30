@@ -932,7 +932,7 @@
   },
   "seeV1": true,
   "cssTidyV1": true,
-  "pubDot": 2,
+  "pubDot": 0,
   "home": "mnu0sh01",
   "sets": {},
   "stack": [
@@ -5813,8 +5813,24 @@
    "unlisted": true,
    "postInfo": false,
    "postArrows": false,
-   "titleMode": "name",
-   "postTitleMode": "name"
+   "postTitleMode": "name",
+   "ov": {
+    "styles": {
+     "body": {
+      "size": 13,
+      "lh": 19,
+      "pg": 13
+     },
+     "heading": {
+      "size": 16,
+      "pg": 20,
+      "lh": 22
+     }
+    },
+    "space": 35
+   },
+   "titleAt": "top",
+   "titleMode": "name"
   },
   "pp-other": {
    "css": "",
