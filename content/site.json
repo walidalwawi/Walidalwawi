@@ -932,7 +932,7 @@
   },
   "seeV1": true,
   "cssTidyV1": true,
-  "pubDot": 1,
+  "pubDot": 2,
   "home": "mnu0sh01",
   "sets": {},
   "stack": [
@@ -5526,14 +5526,6 @@
         "https://www.khaleejtimes.com/uae/abu-dhabi-admaf-launches-two-books-documenting-the-uae-art-scene"
        ],
        [
-        "2020",
-        "Artist Talks. Curators’ Panel"
-       ],
-       [
-        "2019",
-        "artmejo. Qala 0.8900: Language, Memory and Identity"
-       ],
-       [
         "2015",
         "The New York Times, T Magazine. Hoor Al Qasimi and the Sharjah Biennial",
         "https://www.nytimes.com/2015/02/09/t-magazine/hoor-al-qasimi-sharjah-biennial.html"
@@ -5542,14 +5534,6 @@
         "2014",
         "TV5MONDE. Maghreb-Orient Express, interview",
         "https://www.youtube.com/watch?v=F9JusrHHC2Y"
-       ],
-       [
-        "2013",
-        "The National. Comfy outside comfort zone"
-       ],
-       [
-        "2012",
-        "The National. Nine honoured with Sheikha Manal Young Artist Award"
        ]
       ]
      },
@@ -6340,32 +6324,6 @@
      "m": null,
      "props": {
       "html": "<p>Volumes</p>",
-      "align": "left",
-      "font": "sans",
-      "indent": false,
-      "size": "",
-      "style": "heading"
-     },
-     "own": {
-      "x": 0,
-      "w": 6,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
-     "id": "usxh1",
-     "type": "text",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 140,
-      "w": 12,
-      "h": 8
-     },
-     "m": null,
-     "props": {
-      "html": "<p>Virtual Exhibition Template</p>",
       "align": "left",
       "font": "sans",
       "indent": false,
