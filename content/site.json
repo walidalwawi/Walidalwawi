@@ -932,7 +932,7 @@
   },
   "seeV1": true,
   "cssTidyV1": true,
-  "pubDot": 0,
+  "pubDot": 1,
   "home": "mnu0sh01",
   "sets": {},
   "stack": [
@@ -5861,6 +5861,18 @@
         "fy": 6,
         "fw": 32,
         "focus": "top"
+       },
+       {
+        "id": "egu26vk7",
+        "assetId": "live",
+        "file": "greynoise-8012.jpg",
+        "alt": "GreyNoise 8012",
+        "caption": "",
+        "w": 1179,
+        "h": 1179,
+        "fx": 8,
+        "fy": 6,
+        "fw": 32
        }
       ],
       "captions": false,
@@ -5873,7 +5885,7 @@
      },
      "own": {
       "x": 0,
-      "w": 6,
+      "w": 12,
       "xm": 0,
       "wm": 4
      }
@@ -6506,7 +6518,7 @@
     },
     {
      "id": "usxi3",
-     "type": "image",
+     "type": "gallery",
      "col": 1,
      "d": {
       "x": 0,
@@ -6516,18 +6528,40 @@
      },
      "m": null,
      "props": {
-      "assetId": "live",
-      "file": "pp-samt-sawt.webp",
-      "w": 1730,
-      "h": 1810,
-      "alt": "Posts from Grey Noise, Tate Exchange, Darat Al Funun and Samt",
-      "fit": "",
-      "zoom": true,
-      "caption": ""
+      "layout": "grid",
+      "items": [
+       {
+        "id": "jauq4amu",
+        "assetId": "live",
+        "file": "pp-samt-sawt.webp",
+        "alt": "Posts from Grey Noise, Tate Exchange, Darat Al Funun and Samt",
+        "caption": "",
+        "w": 1730,
+        "h": 1810,
+        "fx": 0,
+        "fy": 0,
+        "fw": 32
+       },
+       {
+        "id": "s1bldnam",
+        "assetId": "live",
+        "file": "satellite.jpg",
+        "alt": "Satellite",
+        "caption": "",
+        "w": 5472,
+        "h": 3648,
+        "fx": 8,
+        "fy": 6,
+        "fw": 32
+       }
+      ],
+      "cols": 3,
+      "colsM": 2,
+      "lead": "jauq4amu"
      },
      "own": {
       "x": 0,
-      "w": 7,
+      "w": 12,
       "xm": 0,
       "wm": 4
      }
