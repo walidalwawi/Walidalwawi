@@ -932,7 +932,7 @@
   },
   "seeV1": true,
   "cssTidyV1": true,
-  "pubDot": 2,
+  "pubDot": 0,
   "home": "mnu0sh01",
   "sets": {},
   "stack": [
@@ -6047,42 +6047,6 @@
         "h": 900,
         "alt": "",
         "id": "ge4b8e54",
-        "caption": ""
-       },
-       {
-        "assetId": "live",
-        "file": "pp-i19.webp",
-        "w": 944,
-        "h": 900,
-        "alt": "",
-        "id": "g67298af",
-        "caption": ""
-       },
-       {
-        "assetId": "live",
-        "file": "pp-i20.webp",
-        "w": 1000,
-        "h": 878,
-        "alt": "",
-        "id": "g63ebbf5",
-        "caption": ""
-       },
-       {
-        "assetId": "live",
-        "file": "pp-i22.webp",
-        "w": 1000,
-        "h": 853,
-        "alt": "",
-        "id": "g6088b8e",
-        "caption": ""
-       },
-       {
-        "assetId": "live",
-        "file": "pp-i23.webp",
-        "w": 1000,
-        "h": 698,
-        "alt": "",
-        "id": "g3506fb8",
         "caption": ""
        }
       ],
