@@ -1,4 +1,4 @@
-/* PUBLISHED mya6a4a7 */
+/* PUBLISHED mya6bfx3 */
 /* FONTS */
 @import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:ital,wght@0,400;1,400&family=Inter:ital,wght@0,400;1,400&display=swap");
 
@@ -2350,8 +2350,8 @@ grid-row: 20;
 margin-left: 0;
 width: auto;
 }
-.bd-flow > .bd-e-u98100d9 {
-grid-column: 1 / span 6;
+.bd-flow > .bd-e-q2efk7e5 {
+grid-column: 1 / span 12;
 grid-row: 21;
 margin-left: 0;
 width: auto;
@@ -2449,10 +2449,6 @@ width: auto;
 --w: 12;
 }
 .bd-flow > .bd-e-ud6bb6d2 {
---x: 0;
---w: 6;
-}
-.bd-flow > .bd-e-u98100d9 {
 --x: 0;
 --w: 6;
 }
@@ -5402,7 +5398,7 @@ grid-row: 24;
 margin-left: 0;
 width: auto;
 }
-.bd-flow > .bd-e-u98100d9 {
+.bd-flow > .bd-e-q2efk7e5 {
 grid-column: 1 / span 4;
 grid-row: 25;
 margin-left: 0;
@@ -5501,10 +5497,6 @@ width: auto;
 --w: 4;
 }
 .bd-flow > .bd-e-ud6bb6d2 {
---x: 0;
---w: 4;
-}
-.bd-flow > .bd-e-u98100d9 {
 --x: 0;
 --w: 4;
 }

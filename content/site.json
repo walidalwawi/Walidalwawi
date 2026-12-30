@@ -932,7 +932,7 @@
   },
   "seeV1": true,
   "cssTidyV1": true,
-  "pubDot": 2,
+  "pubDot": 0,
   "home": "mnu0sh01",
   "sets": {},
   "stack": [
@@ -5701,28 +5701,16 @@
      }
     },
     {
-     "id": "u98100d9",
-     "type": "link",
-     "col": 1,
+     "id": "q2efk7e5",
+     "type": "spacer",
      "d": {
       "x": 0,
-      "y": 260,
+      "y": 261,
       "w": 12,
-      "h": 8
+      "h": 4
      },
      "m": null,
-     "props": {
-      "text": "Back to top",
-      "href": "#",
-      "newTab": false,
-      "style": "underline"
-     },
-     "own": {
-      "x": 0,
-      "w": 6,
-      "xm": 0,
-      "wm": 4
-     }
+     "props": {}
     }
    ],
    "h1": "",
