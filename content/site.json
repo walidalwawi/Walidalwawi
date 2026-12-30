@@ -932,7 +932,7 @@
   },
   "seeV1": true,
   "cssTidyV1": true,
-  "pubDot": 0,
+  "pubDot": 1,
   "home": "mnu0sh01",
   "sets": {},
   "stack": [
@@ -5772,7 +5772,8 @@
     "width": 70,
     "picH": 420,
     "picHM": 230,
-    "picLine": "1"
+    "picLine": "1",
+    "rail": "1"
    },
    "titleAt": "top",
    "titleMode": "name"
@@ -5954,6 +5955,32 @@
      }
     },
     {
+     "id": "u5608c67",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 20,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p>Illustrations</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "heading"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
      "id": "u086f728",
      "type": "text",
      "col": 1,
@@ -5965,7 +5992,7 @@
      },
      "m": null,
      "props": {
-      "html": "<p><strong>Illustrations</strong></p><p>Every drawing made for the journal. One black line, no colour and no shading, so a drawing can sit beside a paragraph and carry its own part of the argument.</p>",
+      "html": "<p>Every drawing made for the journal. One black line, no colour and no shading, so a drawing can sit beside a paragraph and carry its own part of the argument.</p>",
       "align": "left",
       "font": "sans",
       "indent": false,
@@ -6247,6 +6274,32 @@
      }
     },
     {
+     "id": "u21e0db8",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 50,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p>Journal</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "heading"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
      "id": "u5e79894",
      "type": "text",
      "col": 1,
@@ -6258,7 +6311,7 @@
      },
      "m": null,
      "props": {
-      "html": "<p><strong>Journal</strong></p><p>Essays on art, politics and protest. Each one is written and drawn by the same hand, and the drawings come between the paragraphs.</p>",
+      "html": "<p>Essays on art, politics and protest. Each one is written and drawn by the same hand, and the drawings come between the paragraphs.</p>",
       "align": "left",
       "font": "sans",
       "indent": false,
@@ -6313,6 +6366,32 @@
      }
     },
     {
+     "id": "u3b3f994",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 80,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p>Library</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "heading"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
      "id": "u8f5d3fb",
      "type": "text",
      "col": 1,
@@ -6324,7 +6403,7 @@
      },
      "m": null,
      "props": {
-      "html": "<p><strong>Library</strong></p><p>108 books on art, politics, poetry and healing, free to read. The covers lie under tracing paper, so the shelf stays quiet and only the titles speak.</p>",
+      "html": "<p>108 books on art, politics, poetry and healing, free to read. The covers lie under tracing paper, so the shelf stays quiet and only the titles speak.</p>",
       "align": "left",
       "font": "sans",
       "indent": false,
@@ -6386,6 +6465,32 @@
      }
     },
     {
+     "id": "u1cc3e22",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 110,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p>Volumes</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "heading"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
      "id": "u81af969",
      "type": "text",
      "col": 1,
@@ -6397,7 +6502,7 @@
      },
      "m": null,
      "props": {
-      "html": "<p><strong>Volumes</strong></p><p>The first volumes were exhibitions made as one long page. Works by many artists share a single scroll in place of a room.</p>",
+      "html": "<p>The first volumes were exhibitions made as one long page. Works by many artists share a single scroll in place of a room.</p>",
       "align": "left",
       "font": "sans",
       "indent": false,
@@ -6490,6 +6595,32 @@
      }
     },
     {
+     "id": "u5a2eefa",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 140,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p>School</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "heading"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
      "id": "u8aed3c4",
      "type": "text",
      "col": 1,
@@ -6501,7 +6632,7 @@
      },
      "m": null,
      "props": {
-      "html": "<p><strong>School</strong></p><p>Samt Alternative Art School opened in 2022. It treats resistance as a way of making work, outside the usual academy.</p>",
+      "html": "<p>Samt Alternative Art School opened in 2022. It treats resistance as a way of making work, outside the usual academy.</p>",
       "align": "left",
       "font": "sans",
       "indent": false,
@@ -6690,6 +6821,32 @@
      }
     },
     {
+     "id": "uf3ac592",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 20,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p>Website</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "heading"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
      "id": "u248d0fc",
      "type": "text",
      "col": 1,
@@ -6701,7 +6858,7 @@
      },
      "m": null,
      "props": {
-      "html": "<p><strong>Website</strong></p><p>One screen that opens on the film. There are no pages to search through. The booking begins where the visitor already is.</p>",
+      "html": "<p>One screen that opens on the film. There are no pages to search through. The booking begins where the visitor already is.</p>",
       "align": "left",
       "font": "sans",
       "indent": false,
@@ -6763,6 +6920,32 @@
      }
     },
     {
+     "id": "u0b0f956",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 50,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p>Booking</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "heading"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
      "id": "ud2ec563",
      "type": "text",
      "col": 1,
@@ -6774,7 +6957,7 @@
      },
      "m": null,
      "props": {
-      "html": "<p><strong>Booking</strong></p><p>Treatment, length, day, time, name. Each answer stays on the screen as the next one opens, and the price moves with the length.</p>",
+      "html": "<p>Treatment, length, day, time, name. Each answer stays on the screen as the next one opens, and the price moves with the length.</p>",
       "align": "left",
       "font": "sans",
       "indent": false,
@@ -6876,6 +7059,32 @@
      }
     },
     {
+     "id": "u6c38ff3",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 80,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p>Film</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "heading"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
      "id": "u4c99743",
      "type": "text",
      "col": 1,
@@ -6887,7 +7096,7 @@
      },
      "m": null,
      "props": {
-      "html": "<p><strong>Film</strong></p><p>A scan reads the body while the hands work. Points, lines and pressure are drawn over the footage.</p>",
+      "html": "<p>A scan reads the body while the hands work. Points, lines and pressure are drawn over the footage.</p>",
       "align": "left",
       "font": "sans",
       "indent": false,
@@ -7036,6 +7245,32 @@
      }
     },
     {
+     "id": "ufab958f",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 140,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p>Today</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "heading"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
      "id": "uda18be0",
      "type": "text",
      "col": 1,
@@ -7047,7 +7282,7 @@
      },
      "m": null,
      "props": {
-      "html": "<p><strong>Today</strong></p><p>The day as a line of time. The session that is running is open as a ticket, and what needs doing waits under it.</p>",
+      "html": "<p>The day as a line of time. The session that is running is open as a ticket, and what needs doing waits under it.</p>",
       "align": "left",
       "font": "sans",
       "indent": false,
@@ -7131,6 +7366,32 @@
      }
     },
     {
+     "id": "u6738830",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 170,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p>Clients</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "heading"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
      "id": "ucb6cca3",
      "type": "text",
      "col": 1,
@@ -7142,7 +7403,7 @@
      },
      "m": null,
      "props": {
-      "html": "<p><strong>Clients</strong></p><p>Every person with their sessions, address, notes and emails in one place.</p>",
+      "html": "<p>Every person with their sessions, address, notes and emails in one place.</p>",
       "align": "left",
       "font": "sans",
       "indent": false,
@@ -7226,6 +7487,32 @@
      }
     },
     {
+     "id": "u4e2904a",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 200,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p>Money</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "heading"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
      "id": "ud832546",
      "type": "text",
      "col": 1,
@@ -7237,7 +7524,7 @@
      },
      "m": null,
      "props": {
-      "html": "<p><strong>Money</strong></p><p>Received, owed and upcoming, against a goal for the month. Promo codes are made in the same place.</p>",
+      "html": "<p>Received, owed and upcoming, against a goal for the month. Promo codes are made in the same place.</p>",
       "align": "left",
       "font": "sans",
       "indent": false,
@@ -7321,6 +7608,32 @@
      }
     },
     {
+     "id": "uc1a204c",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 230,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p>Plan</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "heading"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
      "id": "u56df9a6",
      "type": "text",
      "col": 1,
@@ -7332,7 +7645,7 @@
      },
      "m": null,
      "props": {
-      "html": "<p><strong>Plan</strong></p><p>Working hours for each day, beside a map of when people really book.</p>",
+      "html": "<p>Working hours for each day, beside a map of when people really book.</p>",
       "align": "left",
       "font": "sans",
       "indent": false,
@@ -7394,6 +7707,32 @@
      }
     },
     {
+     "id": "ucb0a5b6",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 260,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p>Email and studio</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "heading"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
      "id": "ue118cf7",
      "type": "text",
      "col": 1,
@@ -7405,7 +7744,7 @@
      },
      "m": null,
      "props": {
-      "html": "<p><strong>Email and studio</strong></p><p>Emails are written from the booking they belong to. The studio makes the posts and films in the same scan language.</p>",
+      "html": "<p>Emails are written from the booking they belong to. The studio makes the posts and films in the same scan language.</p>",
       "align": "left",
       "font": "sans",
       "indent": false,
@@ -7615,6 +7954,32 @@
      }
     },
     {
+     "id": "u2ca13dc",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 20,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p>Film</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "heading"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
      "id": "u6585239",
      "type": "text",
      "col": 1,
@@ -7626,7 +7991,7 @@
      },
      "m": null,
      "props": {
-      "html": "<p><strong>Film</strong></p><p>The snake turns into the mark.</p>",
+      "html": "<p>The snake turns into the mark.</p>",
       "align": "left",
       "font": "sans",
       "indent": false,
@@ -7681,6 +8046,32 @@
      }
     },
     {
+     "id": "u948ce0b",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 50,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p>Name</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "heading"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
      "id": "u2cb87f6",
      "type": "text",
      "col": 1,
@@ -7692,7 +8083,7 @@
      },
      "m": null,
      "props": {
-      "html": "<p><strong>Name</strong></p><p>Téng is the soaring snake of Chinese mythology, a dragon with no legs and no wings.</p>",
+      "html": "<p>Téng is the soaring snake of Chinese mythology, a dragon with no legs and no wings.</p>",
       "align": "left",
       "font": "sans",
       "indent": false,
@@ -7754,6 +8145,32 @@
      }
     },
     {
+     "id": "u9bb842f",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 80,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p>Letters</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "heading"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
      "id": "u02f7213",
      "type": "text",
      "col": 1,
@@ -7765,7 +8182,7 @@
      },
      "m": null,
      "props": {
-      "html": "<p><strong>Letters</strong></p><p>Four Latin letters, redrawn with the strokes of a Chinese character and stacked into one.</p>",
+      "html": "<p>Four Latin letters, redrawn with the strokes of a Chinese character and stacked into one.</p>",
       "align": "left",
       "font": "sans",
       "indent": false,
@@ -7849,6 +8266,32 @@
      }
     },
     {
+     "id": "u5bae2cd",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 110,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p>Symbol</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "heading"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
      "id": "u8af2af4",
      "type": "text",
      "col": 1,
@@ -7860,7 +8303,7 @@
      },
      "m": null,
      "props": {
-      "html": "<p><strong>Symbol</strong></p><p>A snake and a brush stroke in one line, drawn on a grid of circles.</p>",
+      "html": "<p>A snake and a brush stroke in one line, drawn on a grid of circles.</p>",
       "align": "left",
       "font": "sans",
       "indent": false,
@@ -7944,6 +8387,32 @@
      }
     },
     {
+     "id": "uff2eedf",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 140,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p>Logo</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "heading"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
      "id": "u7db3dfa",
      "type": "text",
      "col": 1,
@@ -7955,7 +8424,7 @@
      },
      "m": null,
      "props": {
-      "html": "<p><strong>Logo</strong></p><p>Ink and letters together, on white, on red and into black.</p>",
+      "html": "<p>Ink and letters together, on white, on red and into black.</p>",
       "align": "left",
       "font": "sans",
       "indent": false,
@@ -8067,6 +8536,32 @@
      }
     },
     {
+     "id": "ud717119",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 180,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p>Line version</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "heading"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
      "id": "uca14ba1",
      "type": "text",
      "col": 1,
@@ -8078,7 +8573,7 @@
      },
      "m": null,
      "props": {
-      "html": "<p><strong>Line version</strong></p><p>The same symbol cut into lines, with the letters set side by side.</p>",
+      "html": "<p>The same symbol cut into lines, with the letters set side by side.</p>",
       "align": "left",
       "font": "sans",
       "indent": false,
@@ -8190,6 +8685,32 @@
      }
     },
     {
+     "id": "u7df21ed",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 220,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p>Interiors</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "heading"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
      "id": "ue2242e9",
      "type": "text",
      "col": 1,
@@ -8201,7 +8722,7 @@
      },
      "m": null,
      "props": {
-      "html": "<p><strong>Interiors</strong></p><p>Reference images that set the direction for the rooms: tiled red, lit ceilings, neon corridors.</p>",
+      "html": "<p>Reference images that set the direction for the rooms: tiled red, lit ceilings, neon corridors.</p>",
       "align": "left",
       "font": "sans",
       "indent": false,
@@ -8465,6 +8986,32 @@
      }
     },
     {
+     "id": "ud6bcc47",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 20,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p>House</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "heading"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
      "id": "u284ae53",
      "type": "text",
      "col": 1,
@@ -8476,7 +9023,7 @@
      },
      "m": null,
      "props": {
-      "html": "<p><strong>House</strong></p><p>The front of this house became the logo.</p>",
+      "html": "<p>The front of this house became the logo.</p>",
       "align": "left",
       "font": "sans",
       "indent": false,
@@ -8588,6 +9135,32 @@
      }
     },
     {
+     "id": "udb59b1c",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 60,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p>Logo</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "heading"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
      "id": "ub90ebe9",
      "type": "text",
      "col": 1,
@@ -8599,7 +9172,7 @@
      },
      "m": null,
      "props": {
-      "html": "<p><strong>Logo</strong></p><p>The front of the house, its name in Arabic calligraphy, and what it does.</p>",
+      "html": "<p>The front of the house, its name in Arabic calligraphy, and what it does.</p>",
       "align": "left",
       "font": "sans",
       "indent": false,
@@ -8661,6 +9234,32 @@
      }
     },
     {
+     "id": "uc07c0aa",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 90,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p>Parts</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "heading"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
      "id": "u8618471",
      "type": "text",
      "col": 1,
@@ -8672,7 +9271,7 @@
      },
      "m": null,
      "props": {
-      "html": "<p><strong>Parts</strong></p><p>House, name and line can each be used alone, under set conditions.</p>",
+      "html": "<p>House, name and line can each be used alone, under set conditions.</p>",
       "align": "left",
       "font": "sans",
       "indent": false,
@@ -8756,6 +9355,32 @@
      }
     },
     {
+     "id": "ub109772",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 120,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p>Structure</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "heading"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
      "id": "u53e7599",
      "type": "text",
      "col": 1,
@@ -8767,7 +9392,7 @@
      },
      "m": null,
      "props": {
-      "html": "<p><strong>Structure</strong></p><p>The spaces between the parts are measured from the drawing.</p>",
+      "html": "<p>The spaces between the parts are measured from the drawing.</p>",
       "align": "left",
       "font": "sans",
       "indent": false,
@@ -8829,6 +9454,32 @@
      }
     },
     {
+     "id": "udd8ff99",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 150,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p>Colour</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "heading"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
      "id": "ue9db214",
      "type": "text",
      "col": 1,
@@ -8840,7 +9491,7 @@
      },
      "m": null,
      "props": {
-      "html": "<p><strong>Colour</strong></p><p>One green, called Punk Green, with black and white.</p>",
+      "html": "<p>One green, called Punk Green, with black and white.</p>",
       "align": "left",
       "font": "sans",
       "indent": false,
@@ -8952,6 +9603,32 @@
      }
     },
     {
+     "id": "ua3de2cf",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 190,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p>Plaque</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "heading"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
      "id": "ucb3696b",
      "type": "text",
      "col": 1,
@@ -8963,7 +9640,7 @@
      },
      "m": null,
      "props": {
-      "html": "<p><strong>Plaque</strong></p><p>The logo cut into bronze and steel, at the entrance. Made by Tai Pomara, 2019.</p>",
+      "html": "<p>The logo cut into bronze and steel, at the entrance. Made by Tai Pomara, 2019.</p>",
       "align": "left",
       "font": "sans",
       "indent": false,
@@ -9065,6 +9742,32 @@
      }
     },
     {
+     "id": "uad6850e",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 220,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p>Car</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "heading"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
      "id": "ue7ee558",
      "type": "text",
      "col": 1,
@@ -9076,7 +9779,7 @@
      },
      "m": null,
      "props": {
-      "html": "<p><strong>Car</strong></p><p>A Peugeot painted in the green, with the logo stencilled on it. Nothing Impossible, by Duncan Campbell and Samer Barbari, 2018.</p>",
+      "html": "<p>A Peugeot painted in the green, with the logo stencilled on it. Nothing Impossible, by Duncan Campbell and Samer Barbari, 2018.</p>",
       "align": "left",
       "font": "sans",
       "indent": false,
@@ -9211,6 +9914,32 @@
      }
     },
     {
+     "id": "u369eae9",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 260,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p>Door</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "heading"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
      "id": "uf2d8e9b",
      "type": "text",
      "col": 1,
@@ -9222,7 +9951,7 @@
      },
      "m": null,
      "props": {
-      "html": "<p><strong>Door</strong></p><p>The door and the shutters are in the same green.</p>",
+      "html": "<p>The door and the shutters are in the same green.</p>",
       "align": "left",
       "font": "sans",
       "indent": false,
@@ -9284,6 +10013,32 @@
      }
     },
     {
+     "id": "u5f48016",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 290,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p>Announcements</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "heading"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
      "id": "uf18b578",
      "type": "text",
      "col": 1,
@@ -9295,7 +10050,7 @@
      },
      "m": null,
      "props": {
-      "html": "<p><strong>Announcements</strong></p><p>The logo and the green on the museum’s posts.</p>",
+      "html": "<p>The logo and the green on the museum’s posts.</p>",
       "align": "left",
       "font": "sans",
       "indent": false,
@@ -9379,6 +10134,32 @@
      }
     },
     {
+     "id": "u88571e3",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 320,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p>Archive</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "heading"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
      "id": "u0c2936c",
      "type": "text",
      "col": 1,
@@ -9390,7 +10171,7 @@
      },
      "m": null,
      "props": {
-      "html": "<p><strong>Archive</strong></p><p>The house keeps a collection of old newspapers. Photograph by Emily Jacir, 2018.</p>",
+      "html": "<p>The house keeps a collection of old newspapers. Photograph by Emily Jacir, 2018.</p>",
       "align": "left",
       "font": "sans",
       "indent": false,
@@ -9452,6 +10233,32 @@
      }
     },
     {
+     "id": "u8118335",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 350,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p>Website</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "heading"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
      "id": "u6f148ac",
      "type": "text",
      "col": 1,
@@ -9463,7 +10270,7 @@
      },
      "m": null,
      "props": {
-      "html": "<p><strong>Website</strong></p><p>darjacir.com, in English, Arabic and Spanish.</p>",
+      "html": "<p>darjacir.com, in English, Arabic and Spanish.</p>",
       "align": "left",
       "font": "sans",
       "indent": false,
@@ -9743,6 +10550,32 @@
      }
     },
     {
+     "id": "u00808a0",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 20,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p>Idea</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "heading"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
      "id": "u3aac359",
      "type": "text",
      "col": 1,
@@ -9754,7 +10587,7 @@
      },
      "m": null,
      "props": {
-      "html": "<p><strong>Idea</strong></p><p>The rings of a tree are like a fingerprint. No two are the same, and each one holds a story.</p>",
+      "html": "<p>The rings of a tree are like a fingerprint. No two are the same, and each one holds a story.</p>",
       "align": "left",
       "font": "sans",
       "indent": false,
@@ -9838,6 +10671,32 @@
      }
     },
     {
+     "id": "u3f0b330",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 50,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p>Mark</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "heading"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
      "id": "uc939d33",
      "type": "text",
      "col": 1,
@@ -9849,7 +10708,7 @@
      },
      "m": null,
      "props": {
-      "html": "<p><strong>Mark</strong></p><p>The two drawn as one: the edge of a cut trunk, filled with the lines of a finger.</p>",
+      "html": "<p>The two drawn as one: the edge of a cut trunk, filled with the lines of a finger.</p>",
       "align": "left",
       "font": "sans",
       "indent": false,
@@ -9939,6 +10798,32 @@
      }
     },
     {
+     "id": "ub73b427",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 90,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p>Letters</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "heading"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
      "id": "ue961904",
      "type": "text",
      "col": 1,
@@ -9950,7 +10835,7 @@
      },
      "m": null,
      "props": {
-      "html": "<p><strong>Letters</strong></p><p>Built on a grid and cut like joints. The mark can stand in for the O.</p>",
+      "html": "<p>Built on a grid and cut like joints. The mark can stand in for the O.</p>",
       "align": "left",
       "font": "sans",
       "indent": false,
@@ -10052,6 +10937,32 @@
      }
     },
     {
+     "id": "u5ed53d1",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 120,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p>Stationery</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "heading"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
      "id": "u5ddc0a3",
      "type": "text",
      "col": 1,
@@ -10063,7 +10974,7 @@
      },
      "m": null,
      "props": {
-      "html": "<p><strong>Stationery</strong></p><p>The grain runs across every sheet, so each piece looks cut from the same block.</p>",
+      "html": "<p>The grain runs across every sheet, so each piece looks cut from the same block.</p>",
       "align": "left",
       "font": "sans",
       "indent": false,
@@ -10239,6 +11150,32 @@
      }
     },
     {
+     "id": "u9ee911c",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 170,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p>Second version</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "heading"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
      "id": "u9484fd5",
      "type": "text",
      "col": 1,
@@ -10250,7 +11187,7 @@
      },
      "m": null,
      "props": {
-      "html": "<p><strong>Second version</strong></p><p>Four letters, two rows, one line of the hand.</p>",
+      "html": "<p>Four letters, two rows, one line of the hand.</p>",
       "align": "left",
       "font": "sans",
       "indent": false,

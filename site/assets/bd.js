@@ -878,6 +878,99 @@ panel.appendChild(pager);
 /* GALLERIES */
 function bdGalleries(root) {
 var host = root.querySelector(".bd-site") || (root.classList && root.classList.contains("bd-site") ? root : document.body);
+/* THE LINE UNDER A ROW OF PICTURES: AS LONG AS THE PART THAT SHOWS, DRAGGED OR TAPPED TO SCROLL; NONE WHERE EVERYTHING FITS */
+if (!root.__bdRows) {
+root.__bdRows = true;
+var rwOf = function (bar) { return bar && bar.previousElementSibling; };
+var rwDraw = function (bar) {
+var r = rwOf(bar), w = r ? r.clientWidth : 0, s = r ? r.scrollWidth : 0, k = bar.firstElementChild;
+if (!w || !k) return;
+bar.hidden = s <= w + 1;
+if (bar.hidden) return;
+var t = Math.max(32, w * w / s);
+k.style.width = t + "px";
+k.style.transform = "translateX(" + (w - t) * Math.max(0, Math.min(1, r.scrollLeft / (s - w))) + "px)";
+};
+var rwAll = function () { [].forEach.call(root.querySelectorAll(".bd-rowbar"), rwDraw); };
+root.addEventListener("scroll", function (ev) { var n = ev.target && ev.target.nextElementSibling; if (n && n.classList.contains("bd-rowbar")) rwDraw(n); }, true);
+root.addEventListener("load", function (ev) { var g = ev.target && ev.target.closest && ev.target.closest(".bd-gi"), n = g && g.nextElementSibling; if (n && n.classList.contains("bd-rowbar")) rwDraw(n); }, true);
+window.addEventListener("resize", rwAll);
+if (window.ResizeObserver) { var rwRO = new ResizeObserver(rwAll); [].forEach.call(root.querySelectorAll(".bd-rowbar"), function (b) { rwRO.observe(rwOf(b)); }); }
+var rwD = null;
+var rwEnd = function (ev) {
+if (!rwD || (ev && ev.pointerId !== rwD.id)) return;
+var d = rwD; rwD = null;
+d.bar.classList.remove("is-drag");
+d.r.style.scrollSnapType = "";
+};
+root.addEventListener("pointerdown", function (ev) {
+var bar = ev.target.closest && ev.target.closest(".bd-rowbar");
+if (!bar || ev.button || rwD) return;
+var r = rwOf(bar), w = r.clientWidth, s = r.scrollWidth, t = bar.firstElementChild.offsetWidth, x = ev.clientX - bar.getBoundingClientRect().left, at = (w - t) * r.scrollLeft / (s - w);
+var still = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+rwD = { id: ev.pointerId, bar: bar, r: r, x: ev.clientX, on: x >= at - 12 && x <= at + t + 12, from: r.scrollLeft, k: (s - w) / Math.max(1, w - t), to: (x - t / 2) * (s - w) / Math.max(1, w - t), still: still, moved: false };
+try { bar.setPointerCapture(ev.pointerId); } catch (er) {}
+if (ev.pointerType === "mouse") ev.preventDefault();
+});
+root.addEventListener("pointermove", function (ev) {
+if (!rwD || ev.pointerId !== rwD.id) return;
+var dx = ev.clientX - rwD.x;
+if (!rwD.moved && Math.abs(dx) < 3) return;
+if (!rwD.moved) { rwD.moved = true; rwD.bar.classList.add("is-drag"); rwD.r.style.scrollSnapType = "none"; if (!rwD.on) rwD.from = rwD.to; }
+rwD.r.scrollLeft = rwD.from + dx * rwD.k;
+});
+root.addEventListener("pointerup", function (ev) {
+if (rwD && ev.pointerId === rwD.id && !rwD.moved && !rwD.on) rwD.r.scrollTo({ left: rwD.to, behavior: rwD.still ? "auto" : "smooth" });
+rwEnd(ev);
+});
+root.addEventListener("pointercancel", rwEnd);
+rwAll();
+}
+/* THE SECTION LINE: THE SECTION ON THE SCREEN HAS THE LONG TICK; A TAP GOES TO A SECTION, A GLIDE ALONG THE LINE MOVES THE PAGE WITH THE FINGER */
+if (!root.__bdRail) {
+root.__bdRail = true;
+var rail = null;
+var rlB = function () { return [].slice.call(rail.querySelectorAll("button")); };
+var rlMax = function () { return Math.max(0, document.documentElement.scrollHeight - window.innerHeight); };
+var rlTop = function (b) { var c = b.getAttribute("data-to"), n = c && root.querySelector("." + c); return n ? Math.max(0, Math.min(rlMax(), n.getBoundingClientRect().top + window.scrollY - 48)) : 0; };
+var rlOn = null, rlRaf = 0;
+var rlMark = function (b) { if (b === rlOn && b.classList.contains("is-on")) return; if (rlOn) { rlOn.classList.remove("is-on"); rlOn.removeAttribute("aria-current"); } rlOn = b; if (b) { b.classList.add("is-on"); b.setAttribute("aria-current", "true"); } };
+var rlSync = function () { rlRaf = 0; if (rlD && rlD.moved) return; rail = root.querySelector(".bd-rail"); if (!rail) return; var L = rlB(), y = window.scrollY, at = L[0]; if (!L.length) return; if (rlMax() - y < 2 && y > 0) at = L[L.length - 1]; else L.forEach(function (b) { if (rlTop(b) <= y + Math.min(y, window.innerHeight * 0.3)) at = b; }); rlMark(rlGo || at); };
+var rlD = null, rlGo = null, rlT = 0, rlS = 0;
+var rlTo = function (b) {
+rlGo = b; rlMark(b);
+clearTimeout(rlS); rlS = setTimeout(function () { rlGo = null; }, 1200);
+window.scrollTo({ top: rlTop(b), behavior: window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+};
+var rlAt = function (y) { var L = rlB(), c = L.map(function (b) { var r = b.getBoundingClientRect(); return r.top + r.height / 2; }), i = 0; while (i < L.length - 1 && y > c[i + 1]) i++; var f = i < L.length - 1 ? Math.max(0, Math.min(1, (y - c[i]) / (c[i + 1] - c[i]))) : 0; return { b: L[f > 0.5 ? i + 1 : i], y: f ? rlD.tops[i] + (rlD.tops[i + 1] - rlD.tops[i]) * f : rlD.tops[i] }; };
+window.addEventListener("scroll", function () { if (!rlRaf) rlRaf = requestAnimationFrame(rlSync); }, { passive: true });
+window.addEventListener("resize", rlSync);
+root.addEventListener("pointerdown", function (ev) {
+var n = ev.target.closest && ev.target.closest(".bd-rail");
+if (!n || ev.button || rlD) return;
+rail = n;
+rlD = { id: ev.pointerId, y: ev.clientY, tops: rlB().map(rlTop), moved: false };
+clearTimeout(rlT); rail.classList.add("is-glide");
+try { rail.setPointerCapture(ev.pointerId); } catch (er) {}
+});
+root.addEventListener("pointermove", function (ev) {
+if (!rlD || ev.pointerId !== rlD.id) return;
+if (!rlD.moved && Math.abs(ev.clientY - rlD.y) < 5) return;
+rlD.moved = true; rlGo = null;
+var g = rlAt(ev.clientY); rlMark(g.b); window.scrollTo(0, g.y);
+});
+var rlEnd = function (ev) {
+if (!rlD || ev.pointerId !== rlD.id) return;
+var g = rlAt(ev.clientY), mv = rlD.moved; rlD = null;
+if (!mv && ev.type === "pointerup") rlTo(g.b);
+clearTimeout(rlT); rlT = setTimeout(function () { rail.classList.remove("is-glide"); }, 900);
+};
+root.addEventListener("pointerup", rlEnd);
+root.addEventListener("pointercancel", rlEnd);
+root.addEventListener("click", function (ev) { var b = ev.target.closest && ev.target.closest(".bd-rail button"); if (b && !ev.detail) { rail = b.parentNode; rlTo(b); } });
+root.addEventListener("contextmenu", function (ev) { if (ev.target.closest && ev.target.closest(".bd-rail")) ev.preventDefault(); });
+rlSync();
+}
 /* GESTURES — HOVER TEASES, A TAP OR CLICK PLAYS THE FULL MOVE, THEN THE LINK OPENS */
 if (!root.__bdGesture) {
 root.__bdGesture = true;
