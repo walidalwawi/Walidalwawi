@@ -5168,7 +5168,7 @@
      "col": 1,
      "d": {
       "x": 0,
-      "y": 80,
+      "y": 70,
       "w": 12,
       "h": 8
      },
@@ -5194,7 +5194,7 @@
      "col": 1,
      "d": {
       "x": 0,
-      "y": 100,
+      "y": 80,
       "w": 12,
       "h": 8
      },
@@ -5225,7 +5225,7 @@
      "col": 1,
      "d": {
       "x": 0,
-      "y": 110,
+      "y": 90,
       "w": 12,
       "h": 8
      },
@@ -5296,7 +5296,7 @@
      "col": 1,
      "d": {
       "x": 0,
-      "y": 120,
+      "y": 100,
       "w": 12,
       "h": 8
      },
@@ -5335,7 +5335,7 @@
      "col": 1,
      "d": {
       "x": 0,
-      "y": 130,
+      "y": 110,
       "w": 12,
       "h": 8
      },
@@ -5397,47 +5397,12 @@
      }
     },
     {
-     "id": "ud6bb6d2",
-     "type": "list",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 140,
-      "w": 12,
-      "h": 8
-     },
-     "m": null,
-     "props": {
-      "heading": "Collections",
-      "rows": [
-       [
-        "",
-        "Barjeel Art Foundation, Sharjah"
-       ],
-       [
-        "",
-        "Private Collection of Sheikh Zayed Bin Sultan Al Nahyan, Abu Dhabi"
-       ],
-       [
-        "",
-        "Maraya Art Center, Sharjah"
-       ]
-      ]
-     },
-     "own": {
-      "x": 0,
-      "w": 8,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
      "id": "ue209708",
      "type": "list",
      "col": 1,
      "d": {
       "x": 0,
-      "y": 150,
+      "y": 120,
       "w": 12,
       "h": 8
      },
@@ -5476,7 +5441,7 @@
      "col": 1,
      "d": {
       "x": 0,
-      "y": 160,
+      "y": 130,
       "w": 12,
       "h": 8
      },
@@ -5519,12 +5484,47 @@
      }
     },
     {
+     "id": "ud6bb6d2",
+     "type": "list",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 140,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "heading": "Collections",
+      "rows": [
+       [
+        "",
+        "Barjeel Art Foundation, Sharjah"
+       ],
+       [
+        "",
+        "Private Collection of Sheikh Zayed Bin Sultan Al Nahyan, Abu Dhabi"
+       ],
+       [
+        "",
+        "Maraya Art Center, Sharjah"
+       ]
+      ]
+     },
+     "own": {
+      "x": 0,
+      "w": 8,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
      "id": "u54f47f8",
      "type": "list",
      "col": 1,
      "d": {
       "x": 0,
-      "y": 170,
+      "y": 150,
       "w": 12,
       "h": 8
      },
