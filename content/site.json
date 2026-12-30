@@ -805,6 +805,78 @@
     "main": "6nqav62x",
     "hover": "",
     "card": true
+   },
+   {
+    "id": "cpp",
+    "name": "Practical Practice",
+    "pages": [
+     "pp"
+    ],
+    "restPage": "",
+    "edge": "bottom",
+    "edgeM": "bottom",
+    "rest": "hidden",
+    "peek": 200,
+    "peekM": 52,
+    "sliver": 44,
+    "sliverM": 14,
+    "axis": "y",
+    "covers": "all",
+    "coverPages": [],
+    "color": "#ffffff",
+    "alpha": 0,
+    "blur": 0,
+    "shadow": "none",
+    "grain": 0,
+    "nudge": 0,
+    "dur": "",
+    "box": {},
+    "pattern": "",
+    "patColor": "#000000",
+    "patSize": 28,
+    "patAlpha": 14,
+    "out": "hide",
+    "lv": "",
+    "arrive": "slide",
+    "main": "pp",
+    "hover": "",
+    "card": true
+   },
+   {
+    "id": "cpp-other",
+    "name": "Other work",
+    "pages": [
+     "pp-other"
+    ],
+    "restPage": "",
+    "edge": "bottom",
+    "edgeM": "bottom",
+    "rest": "hidden",
+    "peek": 200,
+    "peekM": 52,
+    "sliver": 44,
+    "sliverM": 14,
+    "axis": "y",
+    "covers": "all",
+    "coverPages": [],
+    "color": "#ffffff",
+    "alpha": 0,
+    "blur": 0,
+    "shadow": "none",
+    "grain": 0,
+    "nudge": 0,
+    "dur": "",
+    "box": {},
+    "pattern": "",
+    "patColor": "#000000",
+    "patSize": 28,
+    "patAlpha": 14,
+    "out": "hide",
+    "lv": "",
+    "arrive": "slide",
+    "main": "pp-other",
+    "hover": "",
+    "card": true
    }
   ],
   "pinV1": true,
@@ -932,7 +1004,7 @@
   },
   "seeV1": true,
   "cssTidyV1": true,
-  "pubDot": 1,
+  "pubDot": 2,
   "home": "mnu0sh01",
   "sets": {},
   "stack": [
@@ -5789,10 +5861,7 @@
     "gap": "",
     "gapM": ""
    },
-   "box": {
-    "shadow": "none",
-    "card": "none"
-   },
+   "box": {},
    "parent": "",
    "date": "",
    "excerpt": "",
@@ -5814,7 +5883,8 @@
    "postInfo": false,
    "postArrows": false,
    "titleMode": "name",
-   "postTitleMode": "name"
+   "postTitleMode": "name",
+   "mode": "sheet"
   },
   "pp-other": {
    "css": "",
@@ -5940,10 +6010,7 @@
     "gap": "",
     "gapM": ""
    },
-   "box": {
-    "shadow": "none",
-    "card": "none"
-   },
+   "box": {},
    "parent": "",
    "date": "",
    "excerpt": "",
@@ -5965,7 +6032,8 @@
    "postInfo": false,
    "postArrows": false,
    "titleMode": "name",
-   "postTitleMode": "name"
+   "postTitleMode": "name",
+   "mode": "sheet"
   },
   "pp-samt": {
    "css": "",

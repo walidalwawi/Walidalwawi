@@ -726,7 +726,16 @@ var BD_DATA = {"site":"Walid Al Wawi","menu":false,"groups":[{"label":"","items"
 {"section":"","slug":"south-north-palestine","num":"","title":"South, North, Palestine"},
 {"section":"","slug":"israels-co-opting","num":"","title":"“Israel’s” Co-Opting Of Indigenous Struggle."},
 {"section":"","slug":"al-thawabit","num":"","title":"Al Thawabit"},
-{"section":"","slug":"sheet-3","num":"","title":"Walid Al Wawi"}],"externals":[{"section":"e","title":"Samt for Art and Research","url":"https://samt.co"},
+{"section":"","slug":"sheet-3","num":"","title":"Walid Al Wawi"},
+{"section":"","slug":"pp","num":"","title":"Practical Practice"},
+{"section":"","slug":"pp-other","num":"","title":"Other work"},
+{"section":"","slug":"pp-samt","num":"","title":"Samt"},
+{"section":"","slug":"pp-body-dept","num":"","title":"Body Dept"},
+{"section":"","slug":"pp-sheet-system","num":"","title":"Sheet system"},
+{"section":"","slug":"pp-teng","num":"","title":"Téng"},
+{"section":"","slug":"pp-dar-jacir","num":"","title":"Dar Yusuf Nasri Jacir"},
+{"section":"","slug":"pp-holz","num":"","title":"Holz"},
+{"section":"","slug":"pp-bold","num":"","title":"BOLD Bespoke Design"}],"externals":[{"section":"e","title":"Samt for Art and Research","url":"https://samt.co"},
 {"section":"e","title":"@walidalwawi","url":"https://www.instagram.com/walidalwawi/"}],"gDur":450};
 
 /* CHROME */
