@@ -932,7 +932,7 @@
   },
   "seeV1": true,
   "cssTidyV1": true,
-  "pubDot": 2,
+  "pubDot": 1,
   "home": "mnu0sh01",
   "sets": {},
   "stack": [
@@ -6826,53 +6826,6 @@
      "own": {
       "x": 0,
       "w": 12,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
-     "id": "u10e97ca",
-     "type": "list",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 120,
-      "w": 12,
-      "h": 8
-     },
-     "m": null,
-     "props": {
-      "heading": "One booking",
-      "rows": [
-       [
-        "The client",
-        "Picks a treatment and a time, gets a confirmation, can cancel from it, pays from a link"
-       ],
-       [
-        "The calendar",
-        "The time closes on the website, and the day fills in the office"
-       ],
-       [
-        "The day",
-        "On my way, start, done, each one tap"
-       ],
-       [
-        "The payment",
-        "Paid by card, cash or transfer, and counted in the month"
-       ],
-       [
-        "The record",
-        "Address, parking, past sessions and notes stay with the client"
-       ],
-       [
-        "The return",
-        "A reward code after repeat visits"
-       ]
-      ]
-     },
-     "own": {
-      "x": 0,
-      "w": 8,
       "xm": 0,
       "wm": 4
      }
