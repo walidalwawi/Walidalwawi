@@ -932,7 +932,7 @@
   },
   "seeV1": true,
   "cssTidyV1": true,
-  "pubDot": 2,
+  "pubDot": 0,
   "home": "mnu0sh01",
   "sets": {},
   "stack": [
@@ -6466,13 +6466,14 @@
    },
    "header": true,
    "titleAt": "top",
-   "cover": {
+   "coverWas": {
     "assetId": "live",
     "file": "card-pp-samt-img-5156.png",
     "w": 1773,
     "h": 1772,
     "alt": "Samt"
-   }
+   },
+   "thumb": "u20017c1:egu26vk7"
   },
   "pp-body-dept": {
    "css": "",
