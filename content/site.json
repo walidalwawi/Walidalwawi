@@ -932,7 +932,7 @@
   },
   "seeV1": true,
   "cssTidyV1": true,
-  "pubDot": 2,
+  "pubDot": 0,
   "home": "mnu0sh01",
   "sets": {},
   "stack": [
@@ -4893,7 +4893,7 @@
      },
      "m": null,
      "props": {
-      "html": "<p>Practical Practice is Walid Al Wawi's portfolio of art direction, design and cultural experience. The same idea is carried through every part of a project: the mark, the room, the performance and the website.</p><p>All images, projects and names on this page are confidential and intended solely for the recipient of this page link.</p>",
+      "html": "<p>Practical Practice is Walid Al Wawi's portfolio of art direction, design and cultural experience. All images, projects and names on this page are confidential and intended solely for the recipient of this page link.</p>",
       "align": "left",
       "font": "sans",
       "indent": false,
