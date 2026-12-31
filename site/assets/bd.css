@@ -1,4 +1,4 @@
-/* PUBLISHED mybb99c9 */
+/* PUBLISHED mybbcqjb */
 /* FONTS */
 @import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:ital,wght@0,400;1,400&family=Inter:ital,wght@0,400;1,400&display=swap");
 
@@ -4476,6 +4476,7 @@ height: 12px;
 /* OWN LOOKS */
 :where(.bd-pg-pp) {
 --bd-space: 35px;
+--bd-head-x: 0.5;
 --bd-fs: 13px;
 --bd-lh: 19px;
 --bd-ls: 16px;
@@ -4542,6 +4543,7 @@ margin-top: var(--bd-space);
 }
 :where(.bd-pg-pp-other) {
 --bd-space: 35px;
+--bd-head-x: 0.5;
 --bd-fs: 13px;
 --bd-lh: 19px;
 --bd-ls: 16px;
@@ -4590,6 +4592,7 @@ margin-top: var(--bd-space);
 }
 :where(.bd-pg-pp-body-dept) {
 --bd-space: 35px;
+--bd-head-x: 0.5;
 --bd-fs: 13px;
 --bd-lh: 19px;
 --bd-ls: 16px;
@@ -4823,6 +4826,7 @@ margin-top: var(--bd-space);
 }
 :where(.bd-pg-pp-samt) {
 --bd-space: 35px;
+--bd-head-x: 0.5;
 --bd-fs: 13px;
 --bd-lh: 19px;
 --bd-ls: 16px;
@@ -4975,6 +4979,7 @@ margin-top: var(--bd-space);
 }
 :where(.bd-pg-pp-teng) {
 --bd-space: 35px;
+--bd-head-x: 0.5;
 --bd-fs: 13px;
 --bd-lh: 19px;
 --bd-ls: 16px;
@@ -5176,6 +5181,7 @@ margin-top: var(--bd-space);
 }
 :where(.bd-pg-pp-dar-jacir) {
 --bd-space: 35px;
+--bd-head-x: 0.5;
 --bd-fs: 13px;
 --bd-lh: 19px;
 --bd-ls: 16px;
@@ -5432,6 +5438,7 @@ margin-top: var(--bd-space);
 }
 :where(.bd-pg-pp-holz) {
 --bd-space: 35px;
+--bd-head-x: 0.5;
 --bd-fs: 13px;
 --bd-lh: 19px;
 --bd-ls: 16px;

@@ -5577,7 +5577,8 @@
     "width": 70,
     "picLine": "1",
     "rail": "1",
-    "full": "1"
+    "full": "1",
+    "headX": 0.5
    },
    "titleAt": "top",
    "titleMode": "name",
