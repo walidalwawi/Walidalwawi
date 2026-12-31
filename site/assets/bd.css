@@ -1,4 +1,4 @@
-/* PUBLISHED mybb7mcf */
+/* PUBLISHED mybb99c9 */
 /* FONTS */
 @import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:ital,wght@0,400;1,400&family=Inter:ital,wght@0,400;1,400&display=swap");
 
@@ -7809,7 +7809,7 @@ padding-left: var(--bd-wl);
 --bd-lh: 17px;
 --bd-ls: 13px;
 --bd-ll: 22px;
---bd-ms: 9px;
+--bd-ms: 12px;
 }
 :where(.bd-pg-pp),
 :where(.bd-pg-pp) .bd-ts-body,
@@ -7844,7 +7844,7 @@ line-height: 22px;
 :where(.bd-pg-pp) .bd-ts-mono,
 :where(.bd-pg-pp) .bd-notes,
 :where(.bd-pg-pp) .bd-list.is-mono ul {
-font-size: 9px;
+font-size: 12px;
 }
 .bd-pg-pp > .bd-main {
 box-sizing: border-box;
@@ -7859,7 +7859,7 @@ margin-right: auto;
 --bd-lh: 17px;
 --bd-ls: 13px;
 --bd-ll: 22px;
---bd-ms: 9px;
+--bd-ms: 12px;
 }
 :where(.bd-pg-pp-other),
 :where(.bd-pg-pp-other) .bd-ts-body,
@@ -7894,7 +7894,7 @@ line-height: 22px;
 :where(.bd-pg-pp-other) .bd-ts-mono,
 :where(.bd-pg-pp-other) .bd-notes,
 :where(.bd-pg-pp-other) .bd-list.is-mono ul {
-font-size: 9px;
+font-size: 12px;
 }
 .bd-pg-pp-other > .bd-main {
 box-sizing: border-box;
@@ -7909,7 +7909,7 @@ margin-right: auto;
 --bd-lh: 17px;
 --bd-ls: 13px;
 --bd-ll: 22px;
---bd-ms: 9px;
+--bd-ms: 12px;
 }
 :where(.bd-pg-pp-body-dept),
 :where(.bd-pg-pp-body-dept) .bd-ts-body,
@@ -7944,7 +7944,7 @@ line-height: 22px;
 :where(.bd-pg-pp-body-dept) .bd-ts-mono,
 :where(.bd-pg-pp-body-dept) .bd-notes,
 :where(.bd-pg-pp-body-dept) .bd-list.is-mono ul {
-font-size: 9px;
+font-size: 12px;
 }
 .bd-pg-pp-body-dept > .bd-main {
 box-sizing: border-box;
@@ -7959,7 +7959,7 @@ margin-right: auto;
 --bd-lh: 17px;
 --bd-ls: 13px;
 --bd-ll: 22px;
---bd-ms: 9px;
+--bd-ms: 12px;
 }
 :where(.bd-pg-pp-samt),
 :where(.bd-pg-pp-samt) .bd-ts-body,
@@ -7994,7 +7994,7 @@ line-height: 22px;
 :where(.bd-pg-pp-samt) .bd-ts-mono,
 :where(.bd-pg-pp-samt) .bd-notes,
 :where(.bd-pg-pp-samt) .bd-list.is-mono ul {
-font-size: 9px;
+font-size: 12px;
 }
 .bd-pg-pp-samt > .bd-main {
 box-sizing: border-box;
@@ -8009,7 +8009,7 @@ margin-right: auto;
 --bd-lh: 17px;
 --bd-ls: 13px;
 --bd-ll: 22px;
---bd-ms: 9px;
+--bd-ms: 12px;
 }
 :where(.bd-pg-pp-teng),
 :where(.bd-pg-pp-teng) .bd-ts-body,
@@ -8044,7 +8044,7 @@ line-height: 22px;
 :where(.bd-pg-pp-teng) .bd-ts-mono,
 :where(.bd-pg-pp-teng) .bd-notes,
 :where(.bd-pg-pp-teng) .bd-list.is-mono ul {
-font-size: 9px;
+font-size: 12px;
 }
 .bd-pg-pp-teng > .bd-main {
 box-sizing: border-box;
@@ -8059,7 +8059,7 @@ margin-right: auto;
 --bd-lh: 17px;
 --bd-ls: 13px;
 --bd-ll: 22px;
---bd-ms: 9px;
+--bd-ms: 12px;
 }
 :where(.bd-pg-pp-dar-jacir),
 :where(.bd-pg-pp-dar-jacir) .bd-ts-body,
@@ -8094,7 +8094,7 @@ line-height: 22px;
 :where(.bd-pg-pp-dar-jacir) .bd-ts-mono,
 :where(.bd-pg-pp-dar-jacir) .bd-notes,
 :where(.bd-pg-pp-dar-jacir) .bd-list.is-mono ul {
-font-size: 9px;
+font-size: 12px;
 }
 .bd-pg-pp-dar-jacir > .bd-main {
 box-sizing: border-box;
@@ -8109,7 +8109,7 @@ margin-right: auto;
 --bd-lh: 17px;
 --bd-ls: 13px;
 --bd-ll: 22px;
---bd-ms: 9px;
+--bd-ms: 12px;
 }
 :where(.bd-pg-pp-holz),
 :where(.bd-pg-pp-holz) .bd-ts-body,
@@ -8144,7 +8144,7 @@ line-height: 22px;
 :where(.bd-pg-pp-holz) .bd-ts-mono,
 :where(.bd-pg-pp-holz) .bd-notes,
 :where(.bd-pg-pp-holz) .bd-list.is-mono ul {
-font-size: 9px;
+font-size: 12px;
 }
 .bd-pg-pp-holz > .bd-main {
 box-sizing: border-box;
