@@ -646,7 +646,7 @@
     "id": "menu",
     "name": "Cover",
     "pages": [
-     "mnu0sh01",
+     "blgcom01",
      "wt3x1lay"
     ],
     "restPage": "",
@@ -699,7 +699,7 @@
     "name": "Work",
     "pages": [
      "blgart01",
-     "blgcom01"
+     "mnu0sh01"
     ],
     "restPage": "",
     "edge": "right",
@@ -932,7 +932,7 @@
   },
   "seeV1": true,
   "cssTidyV1": true,
-  "pubDot": 1,
+  "pubDot": 2,
   "home": "mnu0sh01",
   "sets": {},
   "stack": [
@@ -5765,7 +5765,8 @@
       "counter": false,
       "auto": 0,
       "transition": "fade",
-      "lead": "r5np02gg"
+      "lead": "r5np02gg",
+      "tone": "color"
      },
      "own": {
       "x": 0,
