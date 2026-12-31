@@ -932,7 +932,7 @@
   },
   "seeV1": true,
   "cssTidyV1": true,
-  "pubDot": 0,
+  "pubDot": 1,
   "home": "mnu0sh01",
   "sets": {},
   "stack": [
@@ -4908,32 +4908,6 @@
      }
     },
     {
-     "id": "u4ee5ab3",
-     "type": "text",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 10,
-      "w": 12,
-      "h": 8
-     },
-     "m": null,
-     "props": {
-      "html": "<p>Resume</p>",
-      "align": "left",
-      "font": "sans",
-      "indent": false,
-      "size": "",
-      "style": "heading"
-     },
-     "own": {
-      "x": 0,
-      "w": 6,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
      "id": "u04db369",
      "type": "text",
      "col": 1,
@@ -4951,6 +4925,32 @@
       "indent": false,
       "size": "",
       "style": "body"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u4ee5ab3",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 10,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p>Resume</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "heading"
      },
      "own": {
       "x": 0,
