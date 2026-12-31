@@ -932,7 +932,7 @@
   },
   "seeV1": true,
   "cssTidyV1": true,
-  "pubDot": 0,
+  "pubDot": 2,
   "home": "mnu0sh01",
   "sets": {},
   "stack": [
@@ -4934,32 +4934,6 @@
      }
     },
     {
-     "id": "ucvname",
-     "type": "text",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 20,
-      "w": 12,
-      "h": 8
-     },
-     "m": null,
-     "props": {
-      "html": "<p>Walid Al Wawi, Resume<br>Cultural Practitioner, Artist, Designer, Educator</p>",
-      "align": "left",
-      "font": "sans",
-      "indent": false,
-      "size": "",
-      "style": "body"
-     },
-     "own": {
-      "x": 0,
-      "w": 6,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
      "id": "u04db369",
      "type": "text",
      "col": 1,
@@ -4971,7 +4945,7 @@
      },
      "m": null,
      "props": {
-      "html": "<p>Palestinian artist, designer, curator, educator, and cultural practitioner with over a decade of experience in contemporary art, curatorial research, and cultural programming across the SWANA region. Founder and Director of Samt for Art and Research, with expertise in alternative arts education, artist mentorship, cultural strategy, and interdisciplinary collaborations with regional and international institutions.</p>",
+      "html": "<p>Al Wawi is an artist, designer, curator, educator, and cultural practitioner with over a decade of experience in contemporary art, curatorial research, and cultural programming across the SWANA region. Founder and Director of Samt for Art and Research, with expertise in alternative arts education, artist mentorship, cultural strategy, and interdisciplinary collaborations with regional and international institutions.</p>",
       "align": "left",
       "font": "sans",
       "indent": false,
