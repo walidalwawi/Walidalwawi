@@ -4908,12 +4908,423 @@
      }
     },
     {
-     "id": "u23005b4",
+     "id": "u4ee5ab3",
      "type": "text",
      "col": 1,
      "d": {
       "x": 0,
       "y": 10,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p>Resume</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "heading"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "ucvname",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 20,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p>Walid Al Wawi, Resume<br>Cultural Practitioner, Artist, Designer, Educator</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "body"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u04db369",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 30,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "html": "<p>Palestinian artist, designer, curator, educator, and cultural practitioner with over a decade of experience in contemporary art, curatorial research, and cultural programming across the SWANA region. Founder and Director of Samt for Art and Research, with expertise in alternative arts education, artist mentorship, cultural strategy, and interdisciplinary collaborations with regional and international institutions.</p>",
+      "align": "left",
+      "font": "sans",
+      "indent": false,
+      "size": "",
+      "style": "body"
+     },
+     "own": {
+      "x": 0,
+      "w": 6,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u0e4cbdf",
+     "type": "list",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 40,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "heading": "Education",
+      "rows": [
+       [
+        "2017",
+        "MA Fine Art, Central Saint Martins, London"
+       ],
+       [
+        "2015",
+        "Salama bint Hamdan Emerging Artists Fellowship (SEAF), Abu Dhabi"
+       ]
+      ]
+     },
+     "own": {
+      "x": 0,
+      "w": 8,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u33a57e9",
+     "type": "list",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 50,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "heading": "Design Practice",
+      "rows": [
+       [
+        "2026 – Present",
+        "Design &amp; Development, Body Dept<br><br>Leads the brand identity, film and digital product for the Dubai-based mobile bodywork service. Developed a one-screen website, and a booking system and phone app that run the business from bookings and clients to payments, email and studio."
+       ],
+       [
+        "Nov 2019 – Present",
+        "Design Consultant &amp; Developer, Dar Jacir for Art and Research<br><br>Leads the digital strategy and brand identity for the Bethlehem-based institution under the direction of Emily Jacir. Developed a contemporary web infrastructure that preserves the historical integrity of the center while ensuring its accessibility to an international digital audience."
+       ],
+       [
+        "Sep 2018 – Present",
+        "Design &amp; Development, Samt for Art and Research<br><br>Leads the visual identity and digital development for the independent platform for art and research. Developed the website, its virtual exhibition template, the journal and its illustrations, and an online library, arranged so that each work is read without distraction."
+       ],
+       [
+        "2020",
+        "Dubai Fashion Week, DFYN x VY<br><br>Creative and design collaboration on the fashion event."
+       ],
+       [
+        "2020",
+        "Museum of Candy, Dubai<br><br>Experience design contribution to the immersive visitor attraction."
+       ]
+      ]
+     },
+     "own": {
+      "x": 0,
+      "w": 8,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "ucvart",
+     "type": "list",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 60,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "heading": "Art Practice",
+      "rows": [
+       [
+        "April 2019",
+        "Guest Curator, Darat Al Funun (The Lab)<br><br>Curated Qala 0.89003, a research-based exhibition investigating the socio-political impact of religious and political chants in the Levant. Commissioned new works by 7 artists from the Samt mentorship program, culminating in a public seminar and performance series."
+       ],
+       [
+        "March 2018",
+        "Guest Curator, Grey Noise (The Losers Club)"
+       ],
+       [
+        "",
+        "Directed a gallery takeover program, curating Qala 0.89002, which featured 5 emerging artists dealing with themes of historical programming and intersectionality."
+       ]
+      ]
+     },
+     "own": {
+      "x": 0,
+      "w": 8,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u13ab3f6",
+     "type": "list",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 70,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "heading": "Selected Exhibitions & Commissions",
+      "rows": [
+       [
+        "2022",
+        "Global Positioning, Public Art Fund, New York / Chicago / Boston"
+       ],
+       [
+        "2019",
+        "EOUP (Embassy of Unofficial Palestine), Jameel Arts Centre, Dubai"
+       ],
+       [
+        "2019",
+        "Qala, Darat Al Funun, Amman"
+       ],
+       [
+        "2018",
+        "We Shall Be Monsters, A.M. Qattan Foundation, Ramallah"
+       ],
+       [
+        "2017",
+        "May God Teach You English, MMCA, Seoul"
+       ],
+       [
+        "2017",
+        "The Rationaliser, XX Bienal, Santa Cruz"
+       ],
+       [
+        "2017",
+        "Dialectic, Tate Exchange, London"
+       ],
+       [
+        "2017",
+        "Portrait Patriot, Momentum, Berlin"
+       ],
+       [
+        "2016",
+        "Fe Alharaka Baraka, Maraya Art Center, Sharjah"
+       ],
+       [
+        "2014",
+        "The Grasshopper, FIAC (In Process), Paris"
+       ],
+       [
+        "2013",
+        "Flood System, Abu Dhabi Art / Maraya Art Center"
+       ]
+      ]
+     },
+     "own": {
+      "x": 0,
+      "w": 8,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "ue209708",
+     "type": "list",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 80,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "heading": "Awards & Honours",
+      "rows": [
+       [
+        "2018",
+        "Finalist (Top 10), Young Artist of the Year Award (YAYA), A.M. Qattan Foundation"
+       ],
+       [
+        "2016",
+        "Finalist (Top 50), Sovereign Middle East & North Africa Art Prize"
+       ],
+       [
+        "2013",
+        "Winner (Kunooz Art Prize), Ayyam Gallery"
+       ],
+       [
+        "2011",
+        "First Place (Fine Arts), Sheikha Manal Young Artist Award"
+       ]
+      ]
+     },
+     "own": {
+      "x": 0,
+      "w": 8,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u2279b12",
+     "type": "list",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 90,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "heading": "Press and Talks",
+      "rows": [
+       [
+        "2025",
+        "The Native Informant. Art in the Time of Crisis, podcast",
+        "https://podcasts.apple.com/ae/podcast/walid-al-wawi-art-in-the-time-of-crisis/id1762053090?i=1000719444826"
+       ],
+       [
+        "2023",
+        "421, Abu Dhabi. Studio visit",
+        "https://www.facebook.com/warehouse421/videos/studiovisit-walid-al-wawi-is-an-artist-and-cultural-practitioner-passionate-abou/394239132481592/"
+       ],
+       [
+        "2022",
+        "Khaleej Times. Abu Dhabi: ADMAF launches two books documenting the UAE art scene",
+        "https://www.khaleejtimes.com/uae/abu-dhabi-admaf-launches-two-books-documenting-the-uae-art-scene"
+       ],
+       [
+        "2015",
+        "The New York Times, T Magazine. Hoor Al Qasimi and the Sharjah Biennial",
+        "https://www.nytimes.com/2015/02/09/t-magazine/hoor-al-qasimi-sharjah-biennial.html"
+       ],
+       [
+        "2014",
+        "TV5MONDE. Maghreb-Orient Express, interview",
+        "https://www.youtube.com/watch?v=F9JusrHHC2Y"
+       ]
+      ]
+     },
+     "own": {
+      "x": 0,
+      "w": 8,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "ud6bb6d2",
+     "type": "list",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 100,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "heading": "Collections",
+      "rows": [
+       [
+        "",
+        "Barjeel Art Foundation, Sharjah"
+       ],
+       [
+        "",
+        "Private Collection of Sheikh Zayed Bin Sultan Al Nahyan, Abu Dhabi"
+       ],
+       [
+        "",
+        "Maraya Art Center, Sharjah"
+       ]
+      ]
+     },
+     "own": {
+      "x": 0,
+      "w": 8,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u54f47f8",
+     "type": "list",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 110,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "heading": "Competencies",
+      "rows": [
+       [
+        "",
+        "Cultural Strategy: Institution Building, Curatorial Logic, Non-Profit Management."
+       ],
+       [
+        "",
+        "Research & Education: Alternative Pedagogies, Art History (SWANA), Academic Writing."
+       ],
+       [
+        "",
+        "Technical Production: Project Management, Web Development, Brand Identity, Digital Media."
+       ]
+      ]
+     },
+     "own": {
+      "x": 0,
+      "w": 8,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
+     "id": "u23005b4",
+     "type": "text",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 120,
       "w": 12,
       "h": 8
      },
@@ -4938,7 +5349,7 @@
      "type": "posts",
      "d": {
       "x": 0,
-      "y": 20,
+      "y": 130,
       "w": 12,
       "h": 8
      },
@@ -5014,7 +5425,7 @@
      "col": 1,
      "d": {
       "x": 0,
-      "y": 30,
+      "y": 140,
       "w": 12,
       "h": 8
      },
@@ -5040,7 +5451,7 @@
      "col": 1,
      "d": {
       "x": 0,
-      "y": 40,
+      "y": 150,
       "w": 12,
       "h": 8
      },
@@ -5106,417 +5517,6 @@
      "own": {
       "x": 0,
       "w": 12,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
-     "id": "u4ee5ab3",
-     "type": "text",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 50,
-      "w": 12,
-      "h": 8
-     },
-     "m": null,
-     "props": {
-      "html": "<p>Resume</p>",
-      "align": "left",
-      "font": "sans",
-      "indent": false,
-      "size": "",
-      "style": "heading"
-     },
-     "own": {
-      "x": 0,
-      "w": 6,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
-     "id": "ucvname",
-     "type": "text",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 60,
-      "w": 12,
-      "h": 8
-     },
-     "m": null,
-     "props": {
-      "html": "<p>Walid Al Wawi, Resume<br>Cultural Practitioner, Artist, Designer, Educator</p>",
-      "align": "left",
-      "font": "sans",
-      "indent": false,
-      "size": "",
-      "style": "body"
-     },
-     "own": {
-      "x": 0,
-      "w": 6,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
-     "id": "u04db369",
-     "type": "text",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 70,
-      "w": 12,
-      "h": 8
-     },
-     "m": null,
-     "props": {
-      "html": "<p>Palestinian artist, designer, curator, educator, and cultural practitioner with over a decade of experience in contemporary art, curatorial research, and cultural programming across the SWANA region. Founder and Director of Samt for Art and Research, with expertise in alternative arts education, artist mentorship, cultural strategy, and interdisciplinary collaborations with regional and international institutions.</p>",
-      "align": "left",
-      "font": "sans",
-      "indent": false,
-      "size": "",
-      "style": "body"
-     },
-     "own": {
-      "x": 0,
-      "w": 6,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
-     "id": "u0e4cbdf",
-     "type": "list",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 80,
-      "w": 12,
-      "h": 8
-     },
-     "m": null,
-     "props": {
-      "heading": "Education",
-      "rows": [
-       [
-        "2017",
-        "MA Fine Art, Central Saint Martins, London"
-       ],
-       [
-        "2015",
-        "Salama bint Hamdan Emerging Artists Fellowship (SEAF), Abu Dhabi"
-       ]
-      ]
-     },
-     "own": {
-      "x": 0,
-      "w": 8,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
-     "id": "u33a57e9",
-     "type": "list",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 90,
-      "w": 12,
-      "h": 8
-     },
-     "m": null,
-     "props": {
-      "heading": "Design Practice",
-      "rows": [
-       [
-        "2026 – Present",
-        "Design &amp; Development, Body Dept<br><br>Leads the brand identity, film and digital product for the Dubai-based mobile bodywork service. Developed a one-screen website, and a booking system and phone app that run the business from bookings and clients to payments, email and studio."
-       ],
-       [
-        "Nov 2019 – Present",
-        "Design Consultant &amp; Developer, Dar Jacir for Art and Research<br><br>Leads the digital strategy and brand identity for the Bethlehem-based institution under the direction of Emily Jacir. Developed a contemporary web infrastructure that preserves the historical integrity of the center while ensuring its accessibility to an international digital audience."
-       ],
-       [
-        "Sep 2018 – Present",
-        "Design &amp; Development, Samt for Art and Research<br><br>Leads the visual identity and digital development for the independent platform for art and research. Developed the website, its virtual exhibition template, the journal and its illustrations, and an online library, arranged so that each work is read without distraction."
-       ],
-       [
-        "2020",
-        "Dubai Fashion Week, DFYN x VY<br><br>Creative and design collaboration on the fashion event."
-       ],
-       [
-        "2020",
-        "Museum of Candy, Dubai<br><br>Experience design contribution to the immersive visitor attraction."
-       ]
-      ]
-     },
-     "own": {
-      "x": 0,
-      "w": 8,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
-     "id": "ucvart",
-     "type": "list",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 100,
-      "w": 12,
-      "h": 8
-     },
-     "m": null,
-     "props": {
-      "heading": "Art Practice",
-      "rows": [
-       [
-        "April 2019",
-        "Guest Curator, Darat Al Funun (The Lab)<br><br>Curated Qala 0.89003, a research-based exhibition investigating the socio-political impact of religious and political chants in the Levant. Commissioned new works by 7 artists from the Samt mentorship program, culminating in a public seminar and performance series."
-       ],
-       [
-        "March 2018",
-        "Guest Curator, Grey Noise (The Losers Club)"
-       ],
-       [
-        "",
-        "Directed a gallery takeover program, curating Qala 0.89002, which featured 5 emerging artists dealing with themes of historical programming and intersectionality."
-       ]
-      ]
-     },
-     "own": {
-      "x": 0,
-      "w": 8,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
-     "id": "u13ab3f6",
-     "type": "list",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 110,
-      "w": 12,
-      "h": 8
-     },
-     "m": null,
-     "props": {
-      "heading": "Selected Exhibitions & Commissions",
-      "rows": [
-       [
-        "2022",
-        "Global Positioning, Public Art Fund, New York / Chicago / Boston"
-       ],
-       [
-        "2019",
-        "EOUP (Embassy of Unofficial Palestine), Jameel Arts Centre, Dubai"
-       ],
-       [
-        "2019",
-        "Qala, Darat Al Funun, Amman"
-       ],
-       [
-        "2018",
-        "We Shall Be Monsters, A.M. Qattan Foundation, Ramallah"
-       ],
-       [
-        "2017",
-        "May God Teach You English, MMCA, Seoul"
-       ],
-       [
-        "2017",
-        "The Rationaliser, XX Bienal, Santa Cruz"
-       ],
-       [
-        "2017",
-        "Dialectic, Tate Exchange, London"
-       ],
-       [
-        "2017",
-        "Portrait Patriot, Momentum, Berlin"
-       ],
-       [
-        "2016",
-        "Fe Alharaka Baraka, Maraya Art Center, Sharjah"
-       ],
-       [
-        "2014",
-        "The Grasshopper, FIAC (In Process), Paris"
-       ],
-       [
-        "2013",
-        "Flood System, Abu Dhabi Art / Maraya Art Center"
-       ]
-      ]
-     },
-     "own": {
-      "x": 0,
-      "w": 8,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
-     "id": "ue209708",
-     "type": "list",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 120,
-      "w": 12,
-      "h": 8
-     },
-     "m": null,
-     "props": {
-      "heading": "Awards & Honours",
-      "rows": [
-       [
-        "2018",
-        "Finalist (Top 10), Young Artist of the Year Award (YAYA), A.M. Qattan Foundation"
-       ],
-       [
-        "2016",
-        "Finalist (Top 50), Sovereign Middle East & North Africa Art Prize"
-       ],
-       [
-        "2013",
-        "Winner (Kunooz Art Prize), Ayyam Gallery"
-       ],
-       [
-        "2011",
-        "First Place (Fine Arts), Sheikha Manal Young Artist Award"
-       ]
-      ]
-     },
-     "own": {
-      "x": 0,
-      "w": 8,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
-     "id": "u2279b12",
-     "type": "list",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 130,
-      "w": 12,
-      "h": 8
-     },
-     "m": null,
-     "props": {
-      "heading": "Press and Talks",
-      "rows": [
-       [
-        "2025",
-        "The Native Informant. Art in the Time of Crisis, podcast",
-        "https://podcasts.apple.com/ae/podcast/walid-al-wawi-art-in-the-time-of-crisis/id1762053090?i=1000719444826"
-       ],
-       [
-        "2023",
-        "421, Abu Dhabi. Studio visit",
-        "https://www.facebook.com/warehouse421/videos/studiovisit-walid-al-wawi-is-an-artist-and-cultural-practitioner-passionate-abou/394239132481592/"
-       ],
-       [
-        "2022",
-        "Khaleej Times. Abu Dhabi: ADMAF launches two books documenting the UAE art scene",
-        "https://www.khaleejtimes.com/uae/abu-dhabi-admaf-launches-two-books-documenting-the-uae-art-scene"
-       ],
-       [
-        "2015",
-        "The New York Times, T Magazine. Hoor Al Qasimi and the Sharjah Biennial",
-        "https://www.nytimes.com/2015/02/09/t-magazine/hoor-al-qasimi-sharjah-biennial.html"
-       ],
-       [
-        "2014",
-        "TV5MONDE. Maghreb-Orient Express, interview",
-        "https://www.youtube.com/watch?v=F9JusrHHC2Y"
-       ]
-      ]
-     },
-     "own": {
-      "x": 0,
-      "w": 8,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
-     "id": "ud6bb6d2",
-     "type": "list",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 140,
-      "w": 12,
-      "h": 8
-     },
-     "m": null,
-     "props": {
-      "heading": "Collections",
-      "rows": [
-       [
-        "",
-        "Barjeel Art Foundation, Sharjah"
-       ],
-       [
-        "",
-        "Private Collection of Sheikh Zayed Bin Sultan Al Nahyan, Abu Dhabi"
-       ],
-       [
-        "",
-        "Maraya Art Center, Sharjah"
-       ]
-      ]
-     },
-     "own": {
-      "x": 0,
-      "w": 8,
-      "xm": 0,
-      "wm": 4
-     }
-    },
-    {
-     "id": "u54f47f8",
-     "type": "list",
-     "col": 1,
-     "d": {
-      "x": 0,
-      "y": 150,
-      "w": 12,
-      "h": 8
-     },
-     "m": null,
-     "props": {
-      "heading": "Competencies",
-      "rows": [
-       [
-        "",
-        "Cultural Strategy: Institution Building, Curatorial Logic, Non-Profit Management."
-       ],
-       [
-        "",
-        "Research & Education: Alternative Pedagogies, Art History (SWANA), Academic Writing."
-       ],
-       [
-        "",
-        "Technical Production: Project Management, Web Development, Brand Identity, Digital Media."
-       ]
-      ]
-     },
-     "own": {
-      "x": 0,
-      "w": 8,
       "xm": 0,
       "wm": 4
      }
