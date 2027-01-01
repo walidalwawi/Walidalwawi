@@ -6885,6 +6885,27 @@
      }
     },
     {
+     "id": "uappvid",
+     "type": "html",
+     "col": 1,
+     "d": {
+      "x": 0,
+      "y": 140,
+      "w": 12,
+      "h": 8
+     },
+     "m": null,
+     "props": {
+      "code": "<video src=\"/files/pp-app.mp4\" poster=\"/images/pp-app-p.webp\" autoplay muted loop playsinline style=\"display:block;width:100%;height:auto\"></video>"
+     },
+     "own": {
+      "x": 0,
+      "w": 12,
+      "xm": 0,
+      "wm": 4
+     }
+    },
+    {
      "id": "uapph2",
      "type": "text",
      "col": 1,

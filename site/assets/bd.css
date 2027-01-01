@@ -1,4 +1,4 @@
-/* PUBLISHED mybccknf */
+/* PUBLISHED mycu6060 */
 /* FONTS */
 @import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:ital,wght@0,400;1,400&family=Inter:ital,wght@0,400;1,400&display=swap");
 
@@ -2386,6 +2386,10 @@ background: transparent;
 .bd-flow > .bd-e-uappt1 {
 --x: 0;
 --w: 6;
+}
+.bd-flow > .bd-e-uappvid {
+--x: 0;
+--w: 12;
 }
 .bd-flow > .bd-e-uapph2 {
 --x: 0;
@@ -6359,6 +6363,10 @@ padding-left: 40px;
 --w: 4;
 }
 .bd-flow > .bd-e-uappt1 {
+--x: 0;
+--w: 4;
+}
+.bd-flow > .bd-e-uappvid {
 --x: 0;
 --w: 4;
 }
